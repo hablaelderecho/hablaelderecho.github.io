@@ -63,6 +63,7 @@ La polémica se hace con ideas, no con personas. Se puede discutir con fuerza un
 - **Política partidista fuera de la marca.** Se analizan normas y decisiones del Estado; no se toma partido por candidatos ni partidos.
 - **Toda afirmación jurídica lleva fuente:** norma con número y artículo, o sentencia con su radicado (C-, T-, SU-, Consejo de Estado, Corte Suprema) y fecha.
 - **Vigencia verificada.** Antes de publicar se confirma que la norma no esté derogada ni declarada inexequible. Las piezas que dependen de algo que puede cambiar llevan `vigente_hasta` o `verificar_norma`.
+- **Arriendo: di a qué tipo aplica.** Toda pieza sobre arrendamiento aclara si la regla es para vivienda urbana (Ley 820 de 2003) o para locales comerciales (Código de Comercio), en el guion o en las láminas y en el caption. Instrucción de Juan Camilo, 29-nov-2026.
 - **No es asesoría.** Se enseña la regla general; nunca se resuelve en público el caso de alguien. Si en comentarios alguien trae un caso concreto, se responde con la regla general y se le invita a escribir por mensaje directo. Las piezas de casos tipo cierran con "cada caso es distinto".
 - **Ética profesional.** Se respeta el Código Disciplinario del Abogado (Ley 1123 de 2007): nada de prometer resultados ni de captar clientes con publicidad engañosa.
 - **Confidencialidad.** Nunca se usan casos, documentos ni datos de clientes, de GECOLSA o de Relianz, ni siquiera anonimizados si son reconocibles.
