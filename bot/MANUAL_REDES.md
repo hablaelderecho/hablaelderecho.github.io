@@ -79,6 +79,8 @@ El robot de temas revisa cada madrugada los comunicados de la Corte Constitucion
 
 ## 8. Cómo se trabaja cada pieza
 
+Ganchos, guion, carrusel y cierre se escriben con `bot/GUIONES.md` (tipos de gancho permitidos, estructura por segundos, cierres que consiguen guardados y cómo probar). Léelo antes de proponer piezas.
+
 1. Elegir el tema según la serie del día y el análisis de la semana anterior.
 2. Escribir tres ganchos y quedarse con el más fuerte (problema cotidiano + tensión + promesa clara).
 3. Producir la pieza: reel de 25 a 40 segundos o carrusel de 6 a 8 láminas de 1080×1350.
