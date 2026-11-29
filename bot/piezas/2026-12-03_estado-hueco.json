@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-03_estado-hueco",
+ "tipo": "reel",
+ "serie": "EL ESTADO TE DEBE",
+ "titular": [
+  "¿Un hueco en la vía",
+  "te dañó el carro?"
+ ],
+ "publicar_en": "2026-12-03T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Caíste en un hueco y se te dañó la moto. El Estado te puede responder.",
+  "Ese hueco que nadie tapa te puede salir caro a ti, o al municipio.",
+  "Tienes dos años para cobrarle al Estado un daño. Después, perdiste."
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Estado",
+  "responde",
+  "reparación",
+  "directa",
+  "dos",
+  "años"
+ ],
+ "guion": "[confidently] Caíste en un hueco y se te dañó la moto. El Estado te puede responder. [short pause] El artículo 90 de la Constitución dice que el Estado responde por los daños que causa por acción o por omisión. Y no tapar un hueco que conocía puede ser una omisión. [seriously] Eso se cobra con la demanda de reparación directa, del artículo 140 del CPACA. Pero ojo con el reloj: tienes dos años, contados desde el día siguiente al accidente. Pasado ese plazo, perdiste el derecho a demandar. [short pause] Guarda fotos del hueco, las facturas del taller y cualquier reporte. Cada caso es distinto. [warmly] Mándaselo a quien maneja moto en tu casa.",
+ "fuente": "Fuente: Constitución, art. 90 · Ley 1437 de 2011, arts. 140 y 164, num. 2, lit. i",
+ "verificar_norma": [
+  "Constitución Política, art. 90",
+  "Ley 1437 de 2011, arts. 140 y 164 num. 2 lit. i"
+ ],
+ "norma_verificada": true,
+ "caption": "Caíste en un hueco y se te dañó la moto o el carro. El Estado responde por los daños antijurídicos que causa por acción u omisión (Constitución, art. 90), y eso se reclama con la demanda de reparación directa (Ley 1437 de 2011, art. 140). El plazo es de dos años, contados desde el día siguiente al hecho (art. 164, num. 2, lit. i). Guarda fotos, facturas y reportes. Cada caso es distinto.\n\nMándaselo a quien maneja moto en tu casa. ¿Te ha pasado?\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#ReparacionDirecta #Huecos #Motos #DerechoAdministrativo #HablaElDerecho",
+ "musica": "institucional",
+ "aprobado": false
+}

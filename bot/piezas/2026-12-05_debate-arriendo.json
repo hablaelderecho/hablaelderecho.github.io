@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-05_debate-arriendo",
+ "tipo": "carrusel",
+ "serie": "¿TÚ QUÉ OPINAS?",
+ "publicar_en": "2026-12-05T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿El tope del IPC al arriendo protege al inquilino o espanta a los arrendadores?",
+  "Medio mundo quiere congelar arriendos. Colombia ya les pone tope. ¿Funciona?",
+  "¿Debería el dueño poder subir el arriendo lo que el mercado aguante?"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿El tope del IPC al arriendo protege al inquilino o espanta a los arrendadores?",
+   "texto": "Opinión. Abro debate."
+  },
+  {
+   "titulo": "Cómo es hoy",
+   "texto": "En vivienda urbana, el arriendo sube como máximo el IPC del año anterior, cada 12 meses, y no puede pasar del 1% del valor comercial del inmueble.",
+   "fuente": "Ley 820 de 2003, arts. 18 y 20"
+  },
+  {
+   "titulo": "A favor del tope",
+   "texto": "Da previsibilidad: sabes cuánto te puede subir. Evita que te saquen con aumentos desmedidos cuando ya tienes a los niños en el colegio del barrio."
+  },
+  {
+   "titulo": "En contra",
+   "texto": "Si el arriendo no sigue al mercado, algunos dueños prefieren vender o no arrendar, o cobran más al inicio del contrato. Menos oferta, más caro para el que llega."
+  },
+  {
+   "titulo": "Mi opinión",
+   "texto": "El tope tiene sentido. Pero el problema grande es la informalidad: muchos contratos son de palabra y nadie notifica nada. Una regla que no se cumple no protege a nadie."
+  },
+  {
+   "cierre": true,
+   "titulo": "¿Tú qué opinas?",
+   "texto": "¿Tope al arriendo, sí o no? Te leo en los comentarios."
+  }
+ ],
+ "verificar_norma": [
+  "Ley 820 de 2003, arts. 18 y 20"
+ ],
+ "norma_verificada": true,
+ "caption": "Esta semana hablamos del aumento del arriendo. La pregunta: ¿el tope del IPC protege al inquilino o termina espantando a los arrendadores? Hoy, en vivienda urbana, el canon sube como máximo el IPC del año anterior, cada 12 meses (Ley 820 de 2003, arts. 18 y 20). Te dejo los argumentos de los dos lados y mi opinión, marcada como opinión. ¿Tú qué dices?\n\nInformación general, no asesoría para un caso concreto.\n#Arriendo #Inquilinos #Vivienda #Debate #HablaElDerecho",
+ "aprobado": false
+}

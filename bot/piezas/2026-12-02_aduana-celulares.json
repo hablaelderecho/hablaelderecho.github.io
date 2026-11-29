@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-02_aduana-celulares",
+ "tipo": "carrusel",
+ "serie": "ADUANA SIN CUENTO",
+ "publicar_en": "2026-12-02T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Te van a traer el celular de Miami en diciembre? Esto dice la DIAN",
+  "Cuántos celulares puedes traer en la maleta sin problemas",
+  "40 iPhone retenidos en un vuelo: el límite que casi nadie conoce"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Te van a traer el celular de Miami en diciembre? Esto dice la DIAN",
+   "texto": "El límite de celulares en el equipaje, sin cuento."
+  },
+  {
+   "titulo": "Máximo 3 por viajero",
+   "texto": "Puedes ingresar hasta 3 teléfonos celulares como efectos personales. El tuyo cuenta dentro de los 3.",
+   "fuente": "DIAN, Modalidad viajeros · Resolución 46 de 2019, art. 286"
+  },
+  {
+   "titulo": "Con IMEI y valor",
+   "texto": "La DIAN pide registrarlos en la declaración de equipaje (Formulario 530), con el IMEI y el valor en dólares.",
+   "fuente": "DIAN, Modalidad viajeros, Formulario 530"
+  },
+  {
+   "titulo": "Más de 3 ya no es equipaje",
+   "texto": "Por encima de 3 se tratan como mercancía: hay que declararlos e importarlos. Si no, te los pueden aprehender.",
+   "fuente": "DIAN, Comunicado de prensa 124 de 2026"
+  },
+  {
+   "titulo": "Pasa más de lo que crees",
+   "texto": "En septiembre, en un solo vuelo, la DIAN aprehendió 40 iPhone que venían sin declarar.",
+   "fuente": "DIAN, Comunicado de prensa 124 de 2026"
+  },
+  {
+   "titulo": "Y no es encargo",
+   "texto": "El cupo es de quien viaja. Si traes celulares para vender o para encargos de varios, eso ya se ve comercial."
+  },
+  {
+   "cierre": true,
+   "titulo": "Guárdalo antes del viaje",
+   "texto": "Y mándaselo a quien te va a traer el regalo. Cada viaje depende de lo que traes y cuánto vale."
+  }
+ ],
+ "verificar_norma": [
+  "Resolución 46 de 2019 (DIAN), art. 286",
+  "DIAN, página Modalidad viajeros"
+ ],
+ "norma_verificada": true,
+ "caption": "¿Te van a traer el celular del exterior en diciembre? Cada viajero puede ingresar hasta 3 teléfonos celulares como efectos personales, incluido el suyo, y la DIAN pide registrarlos en la declaración de equipaje (Formulario 530) con el IMEI y el valor. Por encima de 3 se tratan como mercancía: hay que importarlos, o te los pueden aprehender. En septiembre la DIAN aprehendió 40 iPhone en un solo vuelo (Resolución 46 de 2019, art. 286, y Comunicado DIAN 124 de 2026).\n\nGuárdalo antes del viaje y mándaselo a quien te trae el regalo.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #Viajeros #Celulares #HablaElDerecho",
+ "aprobado": false
+}
