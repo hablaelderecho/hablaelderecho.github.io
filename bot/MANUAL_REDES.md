@@ -90,6 +90,7 @@ El robot de temas revisa cada madrugada los comunicados de la Corte Constitucion
 
 - A las 24 horas y a los 7 días de cada pieza: cifras y una lectura corta de qué funcionó y qué cambiar.
 - Cada domingo: crecimiento de seguidores, mejor y peor pieza, indicadores de negocio y una recomendación concreta.
+- **De dónde salen las cifras:** el workflow "Leer métricas" corre cada día a las 6:40 a. m. de Bogotá (o a mano) y deja `bot/metricas/ultimo.json` y `bot/metricas/AAAA-MM-DD.json`. Solo lee de Meta, nunca publica. De ahí se pasan al Panel Alcance (reach), Guardados (saved), Compartidos (shares), Comentarios (comments) y Seguidores ganados (follows, que Meta solo da en carruseles). Facebook todavía no entrega cifras útiles: la página no tiene seguidores y leer comentarios exige el permiso `pages_read_user_content`.
 - Si un tipo de gancho, hora o formato gana dos semanas seguidas, pasa a ser la regla.
 
 ## 10. Ritmo semanal
