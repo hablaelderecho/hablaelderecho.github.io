@@ -6,7 +6,7 @@ Marca de contenido jurídico de Juan Camilo García (@hablaelderecho): derecho c
 - `bot/` publica en Instagram y Facebook lo aprobado en `bot/cola/` (workflow "Publicar en redes"). `bot/verificar_meta.py` prueba la conexión sin publicar.
 - `video/` producirá los videos (voz ElevenLabs, avatar de Higgsfield, música y tomas).
 
-**Antes de cualquier trabajo de redes sociales (temas, guiones, videos, carruseles, captions, programación, publicación o análisis), lee y aplica `bot/MANUAL_REDES.md`.** Ahí están el rol, los objetivos, la voz, el límite del picante y las reglas que no se rompen.
+**Antes de cualquier trabajo de redes sociales (temas, guiones, videos, carruseles, captions, programación, publicación o análisis), lee y aplica `bot/MANUAL_REDES.md`.** Ahí están el rol, los objetivos, la voz, el límite del picante y las reglas que no se rompen. Para escribir ganchos, guiones y carruseles, aplica también `bot/GUIONES.md`.
 
 **Antes de escribir instrucciones para Higgsfield o ElevenLabs, elegir tomas o armar videos y carruseles, lee y aplica también `video/MANUAL_VISUAL.md`.**
 
