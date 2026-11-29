@@ -1,0 +1,426 @@
+{
+ "fecha": "2026-11-29T14:26:33.041056+00:00",
+ "cuenta": {
+  "instagram": {
+   "id": "17841475634966667",
+   "followers_count": 617,
+   "media_count": 41,
+   "username": "hablaelderecho"
+  },
+  "facebook": {
+   "name": "Habla el Derecho",
+   "followers_count": 0,
+   "fan_count": 0,
+   "id": "1511282878715554"
+  }
+ },
+ "piezas": [
+  {
+   "id": "2026-11-17_clausula-deposito",
+   "publicado": "2026-11-17T23:51:45.582419+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Df3JzyoPEVK/",
+    "reach": 151,
+    "views": 207,
+    "saved": 0,
+    "shares": 1,
+    "comments": 0,
+    "likes": 3,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 8789,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHNCLunnsRoRI6H1zefSl-7\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-18_aduana-compras",
+   "publicado": "2026-11-18T23:49:23.096742+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/Df5uYVHF0x9/",
+    "reach": 25,
+    "views": 52,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 3,
+    "total_interactions": 4,
+    "follows": 0,
+    "profile_visits": 0,
+    "_sin_dato": [
+     "ig_reels_avg_watch_time"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "post_video_views": 0,
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-19_estado-peticion",
+   "publicado": "2026-11-19T23:42:16.393509+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Df8SUHKok5U/",
+    "reach": 27,
+    "views": 37,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5869,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A-J9rG_EjgmP3Nq4T_aNSWG\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-20_mito-indignidad",
+   "publicado": "2026-11-21T00:19:49.379232+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 1,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Df-7f2mtnh7/",
+    "reach": 49,
+    "views": 59,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5802,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AW0M6Fph_ioKJserbkvdjcN\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-21_debate-iva",
+   "publicado": "2026-11-21T17:16:48.047251+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 4,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DgAv1aHjX4y/",
+    "reach": 37,
+    "views": 88,
+    "saved": 0,
+    "shares": 1,
+    "comments": 0,
+    "likes": 4,
+    "total_interactions": 6,
+    "follows": 0,
+    "profile_visits": 1,
+    "_sin_dato": [
+     "ig_reels_avg_watch_time"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "post_video_views": 0,
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-23_fallo-animales",
+   "publicado": "2026-11-23T23:49:27.821353+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 13,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgGmUPGyky5/",
+    "reach": 163,
+    "views": 195,
+    "saved": 0,
+    "shares": 2,
+    "comments": 0,
+    "likes": 13,
+    "total_interactions": 16,
+    "ig_reels_avg_watch_time": 9773,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AaowMhpGngM4XvQALAkYXKY\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-24_clausula-retracto",
+   "publicado": "2026-11-25T00:19:49.048786+00:00",
+   "instagram": {
+    "comments_count": 1,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgJOldnIAaF/",
+    "reach": 19,
+    "views": 31,
+    "saved": 0,
+    "shares": 0,
+    "comments": 1,
+    "likes": 3,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 16992,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOwrw6uA45CUD6aIGej2d7z\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-25_aduana-maleta",
+   "publicado": "2026-11-25T23:49:19.019796+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DgLv9NCjTFM/",
+    "reach": 21,
+    "views": 34,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 3,
+    "total_interactions": 4,
+    "follows": 0,
+    "profile_visits": 0,
+    "_sin_dato": [
+     "ig_reels_avg_watch_time"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "post_video_views": 0,
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-26_estado-fotomulta",
+   "publicado": "2026-11-26T23:54:37.070341+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgOVXjxBrOc/",
+    "reach": 124,
+    "views": 143,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 3,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 9246,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Accdd6dlZ1cF8fbEVFzb3YW\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-27_mito-union-marital",
+   "publicado": "2026-11-27T23:51:06.365713+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgQ5xVHqCuU/",
+    "reach": 10,
+    "views": 16,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6151,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7H13hXX7JFhMQnF9S-Ki8H\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-28_debate-retracto",
+   "publicado": "2026-11-28T17:43:53.804407+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 1,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DgS0fwLmIES/",
+    "reach": 5,
+    "views": 10,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "total_interactions": 1,
+    "follows": 0,
+    "profile_visits": 0,
+    "_sin_dato": [
+     "ig_reels_avg_watch_time"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "post_video_views": 0,
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  }
+ ]
+}
