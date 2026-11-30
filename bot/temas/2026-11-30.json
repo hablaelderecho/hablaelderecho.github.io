@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-11-30",
+ "dias": 4,
+ "series": {
+  "Fallo de la semana (constitucional)": [],
+  "Cláusula trampa (comercial)": [],
+  "Aduana sin cuento (aduanero)": [],
+  "El Estado te debe (administrativo)": [],
+  "Mito civil (civil)": []
+ },
+ "alertas_conflicto": [],
+ "errores": [
+  "Corte Constitucional sentencia: HTTP Error 503: Service Unavailable",
+  "Corte Constitucional tutela fallo: HTTP Error 503: Service Unavailable",
+  "Superintendencia de Industria y Comercio sanción consumidor: HTTP Error 503: Service Unavailable",
+  "contrato cláusula abusiva Colombia: HTTP Error 503: Service Unavailable",
+  "Supersociedades: HTTP Error 503: Service Unavailable",
+  "DIAN aduana importaciones: HTTP Error 503: Service Unavailable",
+  "DIAN compras internacionales: HTTP Error 503: Service Unavailable",
+  "aranceles Colombia decreto: HTTP Error 503: Service Unavailable",
+  "Consejo de Estado fallo: HTTP Error 503: Service Unavailable",
+  "derecho de petición entidad: HTTP Error 503: Service Unavailable",
+  "silencio administrativo: HTTP Error 503: Service Unavailable",
+  "Corte Suprema herencia sucesión: HTTP Error 503: Service Unavailable",
+  "indignidad sucesoral: HTTP Error 503: Service Unavailable",
+  "arrendamiento inquilinos ley: HTTP Error 503: Service Unavailable",
+  "unión marital de hecho Corte: HTTP Error 503: Service Unavailable"
+ ]
+}
