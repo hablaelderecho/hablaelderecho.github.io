@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-01T13:37:01.837430+00:00",
+ "fecha": "2026-12-02T13:34:16.083491+00:00",
  "cuenta": {
   "instagram": {
    "id": "17841475634966667",
    "followers_count": 617,
-   "media_count": 42,
+   "media_count": 43,
    "username": "hablaelderecho"
   },
   "facebook": {
@@ -41,7 +41,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAVgI2sxasCOurHWRN_EcP7\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXiRH9kThY7sFy7lBAa-Dvh\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -115,7 +115,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AA6qq89F4OQq4CPJ3ZwHCtt\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOH7Gk3IlJFA-I0fd6kWdED\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -152,7 +152,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABuEdUWYZLXYR35Bek0csiT\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbxsRXVHaRHG_CJAjBKDOa_\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -226,7 +226,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGb0DuPL6NN4fu9Xilgt7bS\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aqt16DW9tUrRcdGHp3U9IrQ\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -263,7 +263,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aer_l_TWcKBPmcIbg1x0nRB\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1-8O0ppRzeWPaIb9mfT_EP\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -283,8 +283,8 @@
     "media_product_type": "FEED",
     "media_type": "CAROUSEL_ALBUM",
     "permalink": "https://www.instagram.com/p/DgLv9NCjTFM/",
-    "reach": 21,
-    "views": 34,
+    "reach": 22,
+    "views": 38,
     "saved": 0,
     "shares": 0,
     "comments": 0,
@@ -337,7 +337,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUEPXnq9PnZPfGOWhhEae-Z\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AkKh8hnHxo00ml44_ram8IR\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -374,7 +374,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4u-ZW_a18yjEq4kkX70-po\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AisN2X_Yjl88eS8MYRQnI6Z\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -395,7 +395,7 @@
     "media_type": "CAROUSEL_ALBUM",
     "permalink": "https://www.instagram.com/p/DgS0fwLmIES/",
     "reach": 7,
-    "views": 13,
+    "views": 14,
     "saved": 0,
     "shares": 0,
     "comments": 0,
@@ -431,14 +431,14 @@
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgYsCATv3pH/",
-    "reach": 11,
-    "views": 16,
+    "reach": 13,
+    "views": 17,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 13918,
+    "ig_reels_avg_watch_time": 12178,
     "_sin_dato": [
      "follows",
      "profile_visits"
@@ -448,7 +448,44 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5G8rm7Po4XnFzX-s62JQJP\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ami_jOOWxPRoShJ_JBEHQyG\"}}",
+    "_sin_dato": [
+     "post_impressions_unique",
+     "post_media_view",
+     "post_clicks",
+     "post_video_views",
+     "total_video_views_unique",
+     "total_video_avg_time_watched"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01_clausula-permanencia",
+   "publicado": "2026-12-02T01:11:40.770757+00:00",
+   "instagram": {
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgbWFQnx1LB/",
+    "reach": 15,
+    "views": 23,
+    "saved": 0,
+    "shares": 0,
+    "comments": 0,
+    "likes": 3,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 12534,
+    "_sin_dato": [
+     "follows",
+     "profile_visits"
+    ]
+   },
+   "facebook": {
+    "compartidos": null,
+    "comentarios": null,
+    "reacciones": null,
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aw6v7WklUM8U3MtD0jyg_IC\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
