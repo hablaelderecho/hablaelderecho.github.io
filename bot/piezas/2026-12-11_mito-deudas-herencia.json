@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-11_mito-deudas-herencia",
+ "tipo": "reel",
+ "serie": "MITO CIVIL",
+ "titular": [
+  "¿Las deudas de tu papá",
+  "las pagas con tu plata?"
+ ],
+ "publicar_en": "2026-12-11T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia.",
+  "Murió tu mamá y el banco te llama a cobrarte la tarjeta. Calma.",
+  "¿Las deudas se heredan? No con tu plata, si haces esto."
+ ],
+ "tipos_gancho": [
+  "Mito y falso",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Falso",
+  "herencia",
+  "primero",
+  "beneficio",
+  "inventario",
+  "seguro"
+ ],
+ "guion": "[confidently] 'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia. [short pause] El artículo 1016 del Código Civil dice que las deudas del difunto se descuentan de sus bienes antes de repartir. Lo que sobre, eso se hereda. [seriously] Y si aceptas la herencia con beneficio de inventario, el artículo 1304 dice que respondes solo hasta el valor de lo que recibes. No con tu plata. También puedes repudiar la herencia. [short pause] Ojo: muchos créditos con bancos tienen seguro de vida deudor. Pregunta antes de pagar nada. [warmly] Mándaselo a quien está lidiando con la sucesión de un familiar.",
+ "fuente": "Fuente: Código Civil, arts. 1016, 1282 y 1304",
+ "verificar_norma": [
+  "Código Civil, arts. 1016, 1282, 1304 y 1411"
+ ],
+ "norma_verificada": true,
+ "caption": "'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia. Las deudas hereditarias se descuentan de los bienes del difunto antes de repartir (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas, no con tu patrimonio (art. 1304). Y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Ojo: si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor antes de pagar. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
+ "aprobado": false
+}

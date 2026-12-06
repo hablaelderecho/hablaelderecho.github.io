@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-07_fallo-dictamen-pension",
+ "tipo": "reel",
+ "serie": "FALLO DE LA SEMANA",
+ "titular": [
+  "¿Te negaron la pensión de tu papá",
+  "por la fecha de un dictamen?"
+ ],
+ "publicar_en": "2026-12-07T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Te negaron la pensión de tu papá por la fecha de un dictamen. La Corte dice que eso no es definitivo.",
+  "Un papel con una fecha no puede tumbar, por sí solo, la pensión de un hijo con discapacidad.",
+  "¿El hijo con discapacidad pierde la pensión porque el dictamen salió tarde? No necesariamente."
+ ],
+ "tipos_gancho": [
+  "Te pasó a ti",
+  "El fallo que cambia algo",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "definitivo",
+  "50",
+  "dependía",
+  "T-329",
+  "historia",
+  "clínica",
+  "automático"
+ ],
+ "guion": "[confidently] Te negaron la pensión de tu papá por la fecha de un dictamen. Eso no es definitivo. [short pause] Por el artículo 47 de la Ley 100, el hijo con pérdida de capacidad laboral del 50 % o más, que dependía del pensionado, puede quedarse con esa pensión. [seriously] En la Sentencia T-329 de 2026, la Corte aclaró que la fecha de estructuración del dictamen no es una prueba única ni inmodificable. Cuenta la historia clínica completa. [short pause] Ojo: no es automático. Hay que demostrar que la discapacidad y la dependencia ya existían cuando murió el pensionado. [warmly] Mándaselo a quien cuida a un hermano con discapacidad.",
+ "fuente": "Fuente: Corte Constitucional, T-329 de 2026 (13 oct.) · Ley 100 de 1993, art. 47, lit. c",
+ "verificar_norma": [
+  "Corte Constitucional, Sentencia T-329 de 2026 (relatoría)",
+  "Ley 100 de 1993, art. 47, lit. c"
+ ],
+ "norma_verificada": true,
+ "caption": "¿Te negaron la pensión de tu papá por la fecha de un dictamen? En la Sentencia T-329 de 2026 (13 de octubre), la Corte Constitucional dijo que la fecha de estructuración de un dictamen de pérdida de capacidad laboral no es una prueba única, definitiva ni inmodificable: el juez debe valorar también la historia clínica y las demás pruebas, sobre todo en enfermedades congénitas o crónicas. Por el artículo 47, literal c, de la Ley 100 de 1993, el hijo con pérdida de capacidad laboral del 50% o más que dependía económicamente del pensionado puede ser beneficiario. No es automático: hay que probar que la discapacidad y la dependencia existían cuando murió el pensionado. Cada caso es distinto.\n\nMándaselo a quien cuida a un hermano o a un hijo con discapacidad.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Pensión #PensionDeSobrevivientes #Discapacidad #CorteConstitucional #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
+ "aprobado": false
+}

@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-12_debate-multas",
+ "tipo": "carrusel",
+ "serie": "¿TÚ QUÉ OPINAS?",
+ "publicar_en": "2026-12-12T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Las multas de tránsito deberían vencerse a los 3 años?",
+  "Tres años y tu multa se puede caer. ¿Justo o premio al que no paga?",
+  "¿El Estado debería poder cobrarte un comparendo para siempre?"
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "La cifra o el plazo",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Las multas de tránsito deberían vencerse a los 3 años?",
+   "texto": "Opinión. Abro debate."
+  },
+  {
+   "titulo": "Cómo es hoy",
+   "texto": "Prescriben en 3 años desde la infracción. Si antes te notifican el mandamiento de pago, el plazo se interrumpe y vuelve a correr.",
+   "fuente": "Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)"
+  },
+  {
+   "titulo": "A favor del plazo",
+   "texto": "Obliga a la autoridad a cobrar a tiempo. Nadie debería cargar para siempre una deuda que el Estado no se tomó la molestia de cobrar."
+  },
+  {
+   "titulo": "En contra",
+   "texto": "Premia al que no paga y le apuesta a la demora. Y deja en desventaja al que pagó puntual."
+  },
+  {
+   "titulo": "Mi opinión",
+   "texto": "Opinión: el plazo está bien. El problema no es que las multas se venzan, es que se cobren mal y tarde. Prefiero un Estado que cobre a tiempo a uno que cobre para siempre."
+  },
+  {
+   "cierre": true,
+   "titulo": "¿Tú qué opinas?",
+   "texto": "¿Tres años es poco, justo o mucho? Te leo en los comentarios."
+  }
+ ],
+ "verificar_norma": [
+  "Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)"
+ ],
+ "norma_verificada": true,
+ "caption": "Esta semana hablamos de los comparendos viejos. La pregunta: ¿está bien que las multas de tránsito se venzan a los tres años? Hoy prescriben en tres años desde la infracción, salvo que antes te notifiquen el mandamiento de pago, que interrumpe el plazo (Ley 769 de 2002, art. 159). Te dejo los argumentos de los dos lados y mi opinión, marcada como opinión. ¿Tú qué dices?\n\nInformación general, no asesoría para un caso concreto.\n#Comparendos #MultasDeTransito #Transito #Debate #HablaElDerecho",
+ "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
+ "aprobado": false
+}

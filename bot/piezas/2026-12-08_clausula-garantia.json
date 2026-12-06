@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-08_clausula-garantia",
+ "tipo": "reel",
+ "serie": "CLÁUSULA TRAMPA",
+ "titular": [
+  "¿Se dañó y la tienda te manda",
+  "donde el fabricante?"
+ ],
+ "publicar_en": "2026-12-08T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'La garantía es con la marca, no con nosotros.' Esa frase no te quita tu derecho.",
+  "Compraste el regalo, se dañó en enero y la tienda te manda donde el fabricante. No.",
+  "Si no te dijeron cuánto dura la garantía, dura un año."
+ ],
+ "tipos_gancho": [
+  "Frase que escuchaste",
+  "Te pasó a ti",
+  "La cifra o el plazo"
+ ],
+ "gancho_elegido": 1,
+ "clave": [
+  "No",
+  "solidariamente",
+  "tienda",
+  "año",
+  "gratis",
+  "devolución"
+ ],
+ "guion": "[confidently] Compraste el regalo, se dañó en enero y la tienda te manda donde el fabricante. No. [short pause] El artículo 10 del Estatuto del Consumidor, la Ley 1480 de 2011, dice que por la garantía legal responden solidariamente el productor y el proveedor. Le puedes reclamar a la tienda donde compraste. [seriously] Si no te dijeron cuánto dura, es de un año para productos nuevos, desde la entrega. La reparación es gratis. Y si la falla se repite, tú eliges: otra reparación, el cambio o la devolución del dinero. [short pause] Ojo: la garantía cubre defectos, no el daño por mal uso. [warmly] Guárdalo para enero: un año, y responde la tienda.",
+ "fuente": "Fuente: Ley 1480 de 2011, arts. 8, 10, 11 y 16",
+ "verificar_norma": [
+  "Ley 1480 de 2011, arts. 8, 10, 11 y 16"
+ ],
+ "norma_verificada": true,
+ "caption": "'La garantía es con la marca, no con nosotros.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio del producto o la devolución del dinero (art. 11). Ojo: la garantía no cubre el daño causado por mal uso o por no seguir las instrucciones (art. 16).\n\nGuárdalo para cuando el regalo de diciembre falle en enero.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Compras #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
+ "aprobado": false
+}

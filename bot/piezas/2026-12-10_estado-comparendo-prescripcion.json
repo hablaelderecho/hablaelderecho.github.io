@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-10_estado-comparendo-prescripcion",
+ "tipo": "reel",
+ "serie": "EL ESTADO TE DEBE",
+ "titular": [
+  "¿Un comparendo de hace 4 años?",
+  "Puede que ya no lo debas"
+ ],
+ "publicar_en": "2026-12-10T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Te llegó el cobro de un comparendo de hace cuatro años. Puede que ya no lo debas.",
+  "Las multas de tránsito se vencen a los tres años. Con una condición.",
+  "'Las multas de tránsito nunca se vencen.' Falso."
+ ],
+ "tipos_gancho": [
+  "Te pasó a ti",
+  "La cifra o el plazo",
+  "Mito y falso"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "ya",
+  "no",
+  "tres",
+  "años",
+  "mandamiento",
+  "interrumpe",
+  "petición"
+ ],
+ "guion": "[confidently] Te llegó el cobro de un comparendo de hace cuatro años. Puede que ya no lo debas. [short pause] El artículo 159 del Código Nacional de Tránsito dice que las multas prescriben en tres años, desde el día de la infracción. Y la autoridad debe declararlo de oficio. [seriously] Pero si antes de los tres años te notificaron el mandamiento de pago, que es la orden de cobro coactivo, el plazo se interrumpe y vuelve a empezar. [short pause] Ojo: aunque la ley dice de oficio, en la práctica muchas veces toca pedirla por escrito, con un derecho de petición. [warmly] Guárdalo: son tres años desde la infracción.",
+ "fuente": "Fuente: Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)",
+ "verificar_norma": [
+  "Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)",
+  "Estatuto Tributario, art. 818 (interrupción)"
+ ],
+ "norma_verificada": true,
+ "caption": "¿Te llegó el cobro de un comparendo viejo? Las sanciones por infracciones de tránsito prescriben en tres años contados desde la ocurrencia del hecho, y la prescripción debe declararse de oficio (Ley 769 de 2002, art. 159, modificado por el Decreto 019 de 2012, art. 206). Pero si dentro de esos tres años te notificaron el mandamiento de pago del cobro coactivo, el término se interrumpe y vuelve a correr desde el día siguiente a esa notificación. En la práctica, muchas veces hay que pedir la prescripción por escrito al organismo de tránsito con un derecho de petición. Cada caso es distinto.\n\nGuárdalo: son tres años desde la infracción.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Comparendos #MultasDeTransito #Transito #DerechoDePeticion #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
+ "aprobado": false
+}
