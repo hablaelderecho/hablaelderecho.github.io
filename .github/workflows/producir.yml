@@ -44,11 +44,13 @@ jobs:
             [ "$fmt" = "grabado" ] && { echo "$id: lo graba Juan Camilo; se sube su video a redes/$id/reel.mp4"; continue; }
             if [ "$fmt" = "avatar" ]; then
               # 1) voz para el lip-sync; 2) cuando exista redes/$id/avatar.mp4 (Higgsfield), el reel final
-              if [ -f "redes/$id/avatar_url.txt" ] && [ ! -f "redes/$id/avatar.mp4" ]; then
+              if [ -f "redes/$id/avatar_url.txt" ] && [ ! -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then
                 curl -sSfL "$(head -n1 redes/$id/avatar_url.txt)" -o "redes/$id/avatar.mp4"
               fi
               if [ ! -f "redes/$id/voz.mp3" ]; then SOLO_VOZ=1 python video/render_voz.py "$f"
-              elif [ -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then python video/render_voz.py "$f"
+              elif [ -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then
+                python video/render_voz.py "$f"
+                rm -f "redes/$id/avatar.mp4"  # pesa ~90 MB; se vuelve a bajar de avatar_url.txt si hace falta
               else echo "$id: esperando redes/$id/avatar.mp4 (lip-sync en Higgsfield)"; fi
               continue
             fi
@@ -62,7 +64,7 @@ jobs:
       - name: Guardar
         run: |
           git config user.name hablaelderecho-bot && git config user.email hablaelderecho-bot@users.noreply.github.com
-          git add redes
+          git add -A redes
           git diff --cached --quiet && exit 0
           git commit -qm "Piezas producidas $(date -u +%FT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

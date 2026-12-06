@@ -20,7 +20,7 @@ INK, INK2 = (15, 27, 45), (22, 37, 60)
 IVORY, MUTED, LACRE = (244, 239, 230), (160, 170, 186), (214, 84, 64)
 ETIQUETA = re.compile(r"\[[^\]]*\]")
 # Disposición: en modo avatar (video de Juan Camilo de fondo) el texto baja y lleva contorno
-L = {"bloque_y": 1000, "num": (W // 2, 700), "contorno": 0, "recuadro_y": 1430}
+L = {"bloque_y": 1000, "num": (W // 2, 700), "contorno": 0, "recuadro_y": 1430, "fuente_y": H - 260}
 VOCES = json.load(open(os.path.join(RAIZ, "video", "voces.json"), encoding="utf-8"))
 VOZ = VOCES["principal"]["voice_id"]
 PRONUNCIACION = VOCES.get("pronunciacion", {})
@@ -335,7 +335,7 @@ def fuente_final(img, texto, a):
         else:
             actual = prueba
     lineas.append(actual)
-    y = H - 260 - (len(lineas) - 1) * 40
+    y = L["fuente_y"] - (len(lineas) - 1) * 40
     for l in lineas:
         d.text((W / 2, y), l, font=fu, fill=col, anchor="mm", stroke_width=L["contorno"] // 3, stroke_fill=INK)
         y += 40
@@ -433,7 +433,7 @@ def main():
 
     modo_avatar = os.path.exists(avatar)
     if modo_avatar:
-        L.update(bloque_y=1640, num=(W - 150, 650), contorno=7, recuadro_y=430)
+        L.update(bloque_y=1640, num=(W - 150, 650), contorno=7, recuadro_y=430, fuente_y=360)
         fondo_video, sup = VideoFondo(avatar), capa_avatar(pieza)
     base = fondo(pieza)
     foto = Image.open(CARA).convert("RGB") if os.path.exists(CARA) and pieza.get("cara", True) and not modo_avatar else None
