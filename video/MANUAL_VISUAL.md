@@ -60,6 +60,13 @@ Diagnóstico del 6-dic-2026: los reels de voz sobre una lámina quieta llegaron 
 5. **Acabado (robot):** etiqueta de la serie arriba, titular en recuadro azul tinta, @hablaelderecho, subtítulos en bloques cortos con palabras clave en rojo lacre, música de `video/musica/` bajo la voz.
 6. **Audio:** la voz se procesa aparte (`highpass=f=80, loudnorm=I=-14, alimiter`, remuestreo a 48 kHz) y después se mezcla con la música. Si se procesa dentro de la misma cadena de la mezcla, el audio se corta antes de tiempo.
 
+## 7b. Modo avatar con el robot (desde el 6-dic-2026)
+
+1. Video base: `video/base/juan-camilo-base.mp4` (50 s, sin audio, sacado del clip crudo que grabó Juan Camilo el 6-dic-2026). Se publica con el repositorio, sin audio.
+2. La pieza lleva `"formato": "avatar"`. Al aprobarla, el workflow "Producir piezas" genera solo la voz: `redes/<id>/voz.mp3` y sus tiempos en `voz.json`.
+3. Lip-sync en Higgsfield con Sync Lipsync 3 (`sync_so`), `sync_mode: cut_off`: video base + `voz.mp3`. Unos 3,6 créditos por segundo. El resultado se guarda como `redes/<id>/avatar.mp4`.
+4. Al subir `avatar.mp4`, el workflow arma el reel final: franja azul arriba con serie y titular (el video baja para dejar la cara libre), subtítulos con contorno sobre el pecho, números a la derecha, recuadros bajo la franja y "Voz e imagen generadas con IA".
+
 ## 8. Ritmo de edición (referencia: video de carros eléctricos, cerca de 500.000 reproducciones)
 
 Juan Camilo a cámara en su oficina, plano medio, luz de ventana, 95 s. Lo que hizo que funcionara y se repite en cada grabación:

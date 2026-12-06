@@ -19,6 +19,8 @@ W, H, FPS = 1080, 1920, 30
 INK, INK2 = (15, 27, 45), (22, 37, 60)
 IVORY, MUTED, LACRE = (244, 239, 230), (160, 170, 186), (214, 84, 64)
 ETIQUETA = re.compile(r"\[[^\]]*\]")
+# Disposición: en modo avatar (video de Juan Camilo de fondo) el texto baja y lleva contorno
+L = {"bloque_y": 1000, "num": (W // 2, 700), "contorno": 0, "recuadro_y": 1430}
 VOCES = json.load(open(os.path.join(RAIZ, "video", "voces.json"), encoding="utf-8"))
 VOZ = VOCES["principal"]["voice_id"]
 PRONUNCIACION = VOCES.get("pronunciacion", {})
@@ -138,6 +140,51 @@ def fondo(pieza):
     d.text((W / 2, H - 100), "Voz generada con IA", font=SANS(26), fill=MUTED, anchor="mm")
     return img
 
+def capa_avatar(pieza):
+    """Para el modo avatar: franja superior con serie y titular, y pie con la firma, sobre degradados."""
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = Image.new("L", (1, H), 0)
+    for y in range(H):
+        if y < CABECERA + 90:
+            g.putpixel((0, y), int(255 * min(1.0, (CABECERA + 90 - y) / 90)))
+        elif y > H - 440:
+            g.putpixel((0, y), int(215 * min(1.0, (y - (H - 440)) / 240)))
+    capa.paste(Image.new("RGBA", (W, H), INK + (255,)), (0, 0), g.resize((W, H)))
+    d = ImageDraw.Draw(capa)
+    fu = SANSB(34)
+    tw = d.textlength(pieza["serie"], font=fu)
+    d.rounded_rectangle([(W - tw) / 2 - 26, 36, (W + tw) / 2 + 26, 96], radius=30, fill=LACRE)
+    d.text((W / 2, 66), pieza["serie"], font=fu, fill=IVORY, anchor="mm")
+    tam = 72
+    while tam > 50 and max(d.textlength(l, font=SERIF(tam)) for l in pieza["titular"]) > W - 120:
+        tam -= 2
+    y = 122
+    for linea in pieza["titular"]:
+        d.text((W / 2, y), linea, font=SERIF(tam), fill=IVORY, anchor="mt")
+        y += int(tam * 1.22)
+    d.text((W / 2, H - 92), "@hablaelderecho", font=SANSB(32), fill=IVORY, anchor="mm")
+    d.text((W / 2, H - 50), "Voz e imagen generadas con IA", font=SANS(24), fill=MUTED, anchor="mm")
+    return capa
+
+
+CABECERA = 300  # franja azul arriba para serie y titular: el video baja y la cara queda libre
+
+
+class VideoFondo:
+    """Lee el video de fondo cuadro a cuadro (1080x1920, 30 fps); al terminarse repite el último cuadro."""
+    def __init__(self, ruta):
+        self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", ruta, "-vf",
+                                   f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                                   f"crop={W}:{H - CABECERA}:0:0,pad={W}:{H}:0:{CABECERA}:color=0x0F1B2D,fps={FPS}",
+                                   "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.ultimo = Image.new("RGB", (W, H), INK)
+    def cuadro(self):
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) == W * H * 3:
+            self.ultimo = Image.frombytes("RGB", (W, H), b)
+        return self.ultimo.copy()
+
+
 def ease(p):
     p = max(0.0, min(1.0, p))
     return 1 - (1 - p) ** 3
@@ -157,7 +204,7 @@ def bloque(img, palabras, t, clave):
         lineas.append(actual)
     a = ease((t - palabras[0][1] + 0.05) / 0.25)
     dy = int(30 * (1 - a))
-    y = 1000 - len(lineas) * 62 + dy
+    y = L["bloque_y"] - len(lineas) * 62 + dy
     for linea in lineas:
         ancho = d.textlength(" ".join(x[0] for x in linea), font=fu)
         x = (W - ancho) / 2
@@ -166,7 +213,7 @@ def bloque(img, palabras, t, clave):
             base = LACRE if limpio and any(limpio.startswith(c) for c in clave) else IVORY
             col = base if t >= a0 - 0.05 else tuple(int(c * 0.45 + k * 0.55) for c, k in zip(base, INK))
             col = tuple(int(k + (c - k) * a) for c, k in zip(col, INK))
-            d.text((x, y), w, font=fu, fill=col)
+            d.text((x, y), w, font=fu, fill=col, stroke_width=L["contorno"], stroke_fill=INK)
             x += d.textlength(w + " ", font=fu)
         y += 124
 
@@ -230,8 +277,9 @@ def marca(img, tipo, texto, p):
     s = 0.7 + 0.3 * ease(p) + 0.06 * max(0.0, 1 - abs(p - 0.7) / 0.3)
     if tipo == "numero":
         r = int(105 * s)
-        d.ellipse([W / 2 - r, 700 - r, W / 2 + r, 700 + r], fill=LACRE + (a,))
-        d.text((W / 2, 700), texto, font=SANSB(int(130 * s)), fill=IVORY + (a,), anchor="mm")
+        cx, cy = L["num"]
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=LACRE + (a,))
+        d.text((cx, cy), texto, font=SANSB(int(130 * s)), fill=IVORY + (a,), anchor="mm")
     else:
         fondo_c, texto_c = (IVORY, INK) if tipo == "recuadro" else (LACRE, IVORY)
         fu = SANSB(int(54 * s))
@@ -245,7 +293,7 @@ def marca(img, tipo, texto, p):
         lineas.append(actual)
         ancho = max(d.textlength(l, font=fu) for l in lineas) + 80
         alto = len(lineas) * int(fu.size * 1.25) + 50
-        y0 = 1430 - alto / 2
+        y0 = L["recuadro_y"] - alto / 2
         d.rounded_rectangle([(W - ancho) / 2, y0, (W + ancho) / 2, y0 + alto], radius=28, fill=fondo_c + (a,))
         y = y0 + 25
         for l in lineas:
@@ -307,9 +355,25 @@ def main():
     os.makedirs(tmp, exist_ok=True)
     os.makedirs(os.path.dirname(salida), exist_ok=True)
 
+    carpeta = os.path.join(RAIZ, "redes", pieza["id"])
+    voz_mp3, voz_json = os.path.join(carpeta, "voz.mp3"), os.path.join(carpeta, "voz.json")
+    avatar = os.path.join(carpeta, "avatar.mp4")
     mp3 = os.path.join(tmp, "voz.mp3")
-    al = tts(pieza["guion"], mp3)
-    if al is None:
+    if os.environ.get("SOLO_VOZ") == "1":
+        # Paso 1 del modo avatar: solo la voz (para el lip-sync en Higgsfield) y sus tiempos
+        os.makedirs(carpeta, exist_ok=True)
+        al = tts(pieza["guion"], voz_mp3)
+        if al is None:
+            sys.exit("Falta ELEVENLABS_API_KEY")
+        json.dump(al, open(voz_json, "w"))
+        print(f"Voz lista: redes/{pieza['id']}/voz.mp3 ({duracion(voz_mp3):.1f} s)")
+        return
+    if os.path.exists(voz_mp3):
+        subprocess.run(["cp", voz_mp3, mp3], check=True)
+        al = json.load(open(voz_json)) if os.path.exists(voz_json) else None
+    else:
+        al = tts(pieza["guion"], mp3)
+    if al is None and not os.path.exists(voz_mp3):
         est = len(escrito(pieza["guion"])) / 15.0
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
                         "-t", f"{est:.2f}", mp3], check=True)
@@ -354,8 +418,12 @@ def main():
     else:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voz, "-af", f"apad=whole_dur={total:.2f}", mezcla], check=True)
 
+    modo_avatar = os.path.exists(avatar)
+    if modo_avatar:
+        L.update(bloque_y=1640, num=(W - 150, 650), contorno=7, recuadro_y=430)
+        fondo_video, sup = VideoFondo(avatar), capa_avatar(pieza)
     base = fondo(pieza)
-    foto = Image.open(CARA).convert("RGB") if os.path.exists(CARA) and pieza.get("cara", True) else None
+    foto = Image.open(CARA).convert("RGB") if os.path.exists(CARA) and pieza.get("cara", True) and not modo_avatar else None
     handle_w = ImageDraw.Draw(base).textlength("@hablaelderecho", font=SANSB(34))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", mezcla, "-map", "0:v", "-map", "1:a",
@@ -365,7 +433,12 @@ def main():
     inicio_fuente = max(0.0, dur_voz - 4.0)
     for fr in range(int(total * FPS)):
         t = fr / FPS
-        img = base.copy()
+        if modo_avatar:
+            img = fondo_video.cuadro().convert("RGBA")
+            img.alpha_composite(sup)
+            img = img.convert("RGB")
+        else:
+            img = base.copy()
         activo = None
         for bl in bloques:
             if bl[0][1] - 0.08 <= t:

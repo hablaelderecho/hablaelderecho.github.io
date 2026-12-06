@@ -8,7 +8,7 @@ on:
         default: ""
   push:
     branches: [main]
-    paths: ["bot/piezas/**", "video/render_*.py", ".github/workflows/producir.yml"]
+    paths: ["bot/piezas/**", "video/render_*.py", "redes/*/avatar.mp4", ".github/workflows/producir.yml"]
 
 permissions:
   contents: write
@@ -42,6 +42,13 @@ jobs:
             [ "$ok" != "True" ] && { echo "$id: sin aprobar, no se produce"; continue; }
             fmt=$(python -c "import json;print(json.load(open('$f')).get('formato', ''))")
             [ "$fmt" = "grabado" ] && { echo "$id: lo graba Juan Camilo; se sube su video a redes/$id/reel.mp4"; continue; }
+            if [ "$fmt" = "avatar" ]; then
+              # 1) voz para el lip-sync; 2) cuando exista redes/$id/avatar.mp4 (Higgsfield), el reel final
+              if [ ! -f "redes/$id/voz.mp3" ]; then SOLO_VOZ=1 python video/render_voz.py "$f"
+              elif [ -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then python video/render_voz.py "$f"
+              else echo "$id: esperando redes/$id/avatar.mp4 (lip-sync en Higgsfield)"; fi
+              continue
+            fi
             if [ "$tipo" = "carrusel" ] && [ ! -f "redes/$id/01.jpg" -o -n "$SOLO" ]; then
               python video/render_carrusel.py "$f"
             fi
