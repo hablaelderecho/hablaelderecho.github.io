@@ -323,9 +323,22 @@ def golpe(img, p):
 
 
 def fuente_final(img, texto, a):
+    """Fuente al final, partida en líneas para que nunca se salga del ancho."""
     d = ImageDraw.Draw(img)
     col = tuple(int(k + (c - k) * a) for c, k in zip(MUTED, INK))
-    d.text((W / 2, H - 260), texto, font=SANS(30), fill=col, anchor="mm")
+    fu = SANS(30)
+    lineas, actual = [], ""
+    for w in texto.split():
+        prueba = (actual + " " + w).strip()
+        if actual and d.textlength(prueba, font=fu) > W - 140:
+            lineas.append(actual); actual = w
+        else:
+            actual = prueba
+    lineas.append(actual)
+    y = H - 260 - (len(lineas) - 1) * 40
+    for l in lineas:
+        d.text((W / 2, y), l, font=fu, fill=col, anchor="mm", stroke_width=L["contorno"] // 3, stroke_fill=INK)
+        y += 40
 
 
 # ---------- música ----------
