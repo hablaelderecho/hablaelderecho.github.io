@@ -42,6 +42,7 @@ Propón siempre 3 ganchos de tipos distintos y marca el tipo. Así, semana a sem
 | **Te pasó a ti** | Segunda persona, situación concreta, consecuencia | "Caíste en un hueco y se te dañó la moto. El Estado te puede responder." |
 | **La cifra o el plazo** | Un número exacto que cambia la decisión | "Tienes dos años para demandar al Estado. Después, perdiste." |
 | **El fallo que cambia algo** | Qué cambió para la gente, no el número de la sentencia | "En Colombia ya no se puede sacrificar a un animal solo porque está viejo." |
+| **Lo que pierdes** | "Si eres X y no has hecho Y, estás perdiendo Z", con una pérdida real y comprobable | "Si tienes un eléctrico o híbrido en Colombia y no has hecho esto, estás regalando plata." (cerca de 500.000 reproducciones) |
 
 ### Checklist del gancho
 
@@ -56,7 +57,23 @@ Propón siempre 3 ganchos de tipos distintos y marca el tipo. Así, semana a sem
 
 Palabras de miedo o urgencia falsa ("te están robando", "antes de que sea tarde", "nadie te lo dice", "secreto", "truco"), promesas de resultado ("gana tu demanda"), números inventados o de terceros sin verificar, ganchos sobre una persona natural. Las skills genéricas de "ganchos virales" empujan hacia eso: aquí no.
 
-## 2. El reel de 30 a 40 segundos
+## 2. La estructura que ya funcionó (desde el 6-dic-2026)
+
+El video de Juan Camilo sobre carros eléctricos superó las 500.000 reproducciones. Su guion es la plantilla de los reels grabados:
+
+| Tramo | Qué pasa | En el original |
+| --- | --- | --- |
+| Gancho (0 a 5 s) | A quién le habla + lo que pierde o gana | "Si tienes un eléctrico o híbrido en Colombia y no has hecho esto… estás regalando plata." |
+| Bucle con número | "Son tres cosas", "tres pasos" | "Tiene tres beneficios" / "Tres pasos supersimples" |
+| Uno, dos, tres | Un punto por tramo, cada uno con cifra, norma o página en pantalla | IVA, renta, deducción del 50 %, www.upme.gov.co |
+| La duda resuelta | La objeción del que estaba por irse | "¿Ya compraste tu carro? Igual puedes aplicar." |
+| Cierre | Una sola acción | "Reenvíale el video a quien tiene carro." |
+
+- Duración: de 45 a 60 s si cada tramo entrega algo nuevo; de 25 a 35 s si es una sola regla. Largo no es el problema; plano sí.
+- La norma va en pantalla y en una frase corta ("Lo dice el artículo 10"), no al inicio.
+- La pérdida del gancho tiene que ser cierta y estar en la fuente. Sigue prohibida la urgencia falsa de la sección 1.
+
+## 2b. El reel de voz (plan B, 30 a 40 segundos)
 
 Unas 95 a 105 palabras de guion. Si no cabe, se corta, no se acelera la voz.
 

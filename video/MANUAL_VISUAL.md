@@ -10,10 +10,12 @@ Actúas como productor audiovisual y director de fotografía de video vertical p
 
 | Formato | Cómo se arma | Cuándo |
 | --- | --- | --- |
-| Avatar a cámara | Guion aprobado → voz clonada en ElevenLabs → lip-sync del avatar en Higgsfield → subtítulos y titular con el robot | La mayoría de reels |
-| Voz sobre tomas | Voz clonada + tomas de apertura + texto animado | Temas con cifras o pasos |
+| Grabación real | Juan Camilo graba con el celular el guion aprobado y lo edita con el ritmo de la sección 8. Su video se sube a `redes/<id>/reel.mp4` (en el JSON, `"formato": "grabado"`; el robot no lo produce) | Formato principal desde el 6-dic-2026 |
+| Avatar a cámara | Guion aprobado → voz clonada en ElevenLabs → lip-sync del avatar realista en Higgsfield → subtítulos y titular con el robot | Cuando Juan Camilo no pueda grabar |
+| Voz sobre texto | Voz clonada + texto animado con números, recuadros y zoom de entrada (`video/render_voz.py`, campo `edicion`) | Plan B: solo si no hay grabación ni avatar |
 | Carrusel | Láminas de 1080×1350 hechas por el robot o en Canva | Miércoles y sábado |
-| Grabación real | Juan Camilo graba con el celular cuando quiera | Opcional, para temas grandes |
+
+Diagnóstico del 6-dic-2026: los reels de voz sobre una lámina quieta llegaron a 10–20 personas y se veían el 13–27 %. El video de Juan Camilo a cámara sobre carros eléctricos superó las 500.000 reproducciones. La cara real va primero.
 
 ## 3. Avatar y voz
 
@@ -57,3 +59,27 @@ Actúas como productor audiovisual y director de fotografía de video vertical p
 4. **Lip-sync:** Sync Lipsync 3 en Higgsfield, modo `cut_off`, sobre el video base ya editado. Cuesta cerca de 3,6 créditos por segundo de audio. No se hace en ElevenLabs: allá el mismo modelo cuesta unos 800 créditos por segundo.
 5. **Acabado (robot):** etiqueta de la serie arriba, titular en recuadro azul tinta, @hablaelderecho, subtítulos en bloques cortos con palabras clave en rojo lacre, música de `video/musica/` bajo la voz.
 6. **Audio:** la voz se procesa aparte (`highpass=f=80, loudnorm=I=-14, alimiter`, remuestreo a 48 kHz) y después se mezcla con la música. Si se procesa dentro de la misma cadena de la mezcla, el audio se corta antes de tiempo.
+
+## 8. Ritmo de edición (referencia: video de carros eléctricos, cerca de 500.000 reproducciones)
+
+Juan Camilo a cámara en su oficina, plano medio, luz de ventana, 95 s. Lo que hizo que funcionara y se repite en cada grabación:
+
+1. **Algo cambia cada 2 a 3 segundos:** zoom de entrada, corte, emoji o grafismo. Nunca una imagen quieta más de 3 s.
+2. **Subtítulos palabra por palabra**, centrados en el tercio inferior, con la palabra clave resaltada (en la marca, rojo lacre o marfil sobre fondo).
+3. **Números grandes** cuando dice "uno", "dos", "tres", y "Paso 1, 2, 3" cuando hay trámite.
+4. **Cifras y páginas oficiales en pantalla:** el monto, el plazo, la norma o la página (www.upme.gov.co en el original) en un recuadro.
+5. **Una alerta al inicio** con lo que la persona pierde ("Estás regalando plata") y **una de alivio a mitad** con la duda resuelta ("¿Ya compraste? Igual puedes aplicar").
+6. **Cierre con una sola acción** (reenviar, guardar o comentar) y el sticker de la mascota.
+
+En la marca se hace con la paleta propia (azul tinta, marfil, rojo lacre) y pocos emojis: dinámico, no de feria. En el JSON de cada reel, `edicion` lista los grafismos y la palabra en que entran (`en`); el editor y `render_voz.py` usan la misma lista.
+
+## 9. Mascota (sticker)
+
+Versión caricatura de Juan Camilo (gorra azul, barba, camisa gris). Es apoyo de marca, no presentador:
+
+- **Sí:** sticker de cierre de reels (1,5 s, "Sígueme para más"), lámina de cierre de carruseles, historias y stickers de respuesta.
+- **No:** presentar reels completos ni explicar normas. La autoridad la pone Juan Camilo real.
+- **Licencia:** la animación de prueba del 6-dic-2026 tiene marca de agua de Veo y no se publica. La mascota se genera con el plan de pago de Higgsfield.
+- **Sin texto generado por el modelo:** la gorra va lisa; si lleva @hablaelderecho, lo pone el robot o el editor.
+- **Archivo:** PNG con fondo transparente en `video/marca/sticker.png` (mínimo 800 px). Si existe, `render_voz.py` lo usa en el cierre y `render_carrusel.py` en la lámina final; si no existe, no pasa nada.
+- **Instrucción para Higgsfield (imagen):** "Cartoon mascot sticker of a friendly Colombian lawyer in his late 30s, short dark brown hair, full trimmed beard with mustache, warm smile, wearing a plain royal-blue baseball cap with no text or logo and a charcoal henley shirt. Waist-up, three-quarter view, waving with one hand. Clean bold outlines, flat warm colors, soft shading, 2D animation style. Isolated on a plain white background, no text, no watermark." Usar la foto de referencia de Juan Camilo para el parecido y quitar el fondo antes de guardarlo.

@@ -40,6 +40,8 @@ jobs:
             tipo=$(python -c "import json;print(json.load(open('$f'))['tipo'])")
             ok=$(python -c "import json;print(json.load(open('$f')).get('aprobado', False))")
             [ "$ok" != "True" ] && { echo "$id: sin aprobar, no se produce"; continue; }
+            fmt=$(python -c "import json;print(json.load(open('$f')).get('formato', ''))")
+            [ "$fmt" = "grabado" ] && { echo "$id: lo graba Juan Camilo; se sube su video a redes/$id/reel.mp4"; continue; }
             if [ "$tipo" = "carrusel" ] && [ ! -f "redes/$id/01.jpg" -o -n "$SOLO" ]; then
               python video/render_carrusel.py "$f"
             fi

@@ -8,12 +8,12 @@
   "facebook"
  ],
  "ganchos": [
-  "¿Viajas en diciembre con más de USD 10.000 en efectivo?",
+  "¿Viajas con más de USD 10.000 en efectivo? Si no lo declaras, la multa arranca en el 30% de todo",
   "Si no declaras el efectivo, la multa no es sobre el excedente",
   "Entras con USD 12.000 sin declarar: la multa se calcula sobre los 12.000"
  ],
  "tipos_gancho": [
-  "Pregunta con respuesta seca",
+  "Lo que pierdes",
   "Frase que escuchaste",
   "La cifra o el plazo"
  ],
@@ -21,8 +21,8 @@
  "laminas": [
   {
    "portada": true,
-   "titulo": "¿Viajas en diciembre con más de USD 10.000 en efectivo?",
-   "texto": "Si no lo declaras, la multa es sobre todo lo que llevas."
+   "titulo": "¿Viajas con más de USD 10.000 en efectivo? Si no lo declaras, la multa arranca en el 30% de todo",
+   "texto": "Y no solo de lo que pasa de 10.000. Te explico."
   },
   {
    "titulo": "Más de USD 10.000, se declara",
@@ -51,7 +51,13 @@
   },
   {
    "titulo": "Antes de viajar",
-   "texto": "1. Suma efectivo y títulos. 2. ¿Más de USD 10.000? Formulario 530. 3. Declara el total. 4. Guarda la copia."
+   "lista": [
+    "Suma efectivo y títulos",
+    "¿Más de USD 10.000?",
+    "Formulario 530",
+    "Declara el total",
+    "Guarda la copia"
+   ]
   },
   {
    "cierre": true,
@@ -66,7 +72,7 @@
   "Resolución Externa 1 de 2018 BanRep, art. 87"
  ],
  "norma_verificada": true,
- "caption": "¿Viajas en diciembre con más de USD 10.000 en efectivo? Llevarlo no es ilegal, pero si entras o sales del país con efectivo o títulos por más de USD 10.000 (o su equivalente) debes presentar la declaración de equipaje, Formulario 530 (Resolución DIAN 46 de 2019, art. 286). Si no lo haces, la multa es del 30% del valor no declarado al ingresar y del 40% al salir (Decreto Ley 2245 de 2011, art. 3, num. 28). Y para la DIAN la base es el total no declarado, no solo el excedente de USD 10.000 (Concepto 16941 del 7 de septiembre de 2026).\n\nGuárdalo antes del viaje.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #Viajeros #Dolares #HablaElDerecho",
+ "caption": "¿Viajas con más de USD 10.000 en efectivo? Si no lo declaras, la multa arranca en el 30% de todo. Llevarlo no es ilegal, pero si entras o sales del país con efectivo o títulos por más de USD 10.000 (o su equivalente) debes presentar la declaración de equipaje, Formulario 530 (Resolución DIAN 46 de 2019, art. 286). Si no lo haces, la multa es del 30% del valor no declarado al ingresar y del 40% al salir (Decreto Ley 2245 de 2011, art. 3, num. 28). Y para la DIAN la base es el total no declarado, no solo el excedente de USD 10.000 (Concepto 16941 del 7 de septiembre de 2026).\n\nGuárdalo antes del viaje.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #Viajeros #Dolares #HablaElDerecho",
  "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
  "aprobado": false
 }

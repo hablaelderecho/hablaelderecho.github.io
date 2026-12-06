@@ -3,8 +3,8 @@
  "tipo": "reel",
  "serie": "MITO CIVIL",
  "titular": [
-  "¿Las deudas de tu papá",
-  "las pagas con tu plata?"
+  "¿Murió tu papá con deudas",
+  "y te están cobrando a ti?"
  ],
  "publicar_en": "2026-12-11T23:30:00Z",
  "redes": [
@@ -12,32 +12,72 @@
   "facebook"
  ],
  "ganchos": [
+  "Si tu papá murió con deudas y el banco te está cobrando a ti, antes de pagar un peso, escucha esto.",
   "'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia.",
-  "Murió tu mamá y el banco te llama a cobrarte la tarjeta. Calma.",
   "¿Las deudas se heredan? No con tu plata, si haces esto."
  ],
  "tipos_gancho": [
+  "Lo que pierdes",
   "Mito y falso",
-  "Te pasó a ti",
   "Pregunta con respuesta seca"
  ],
  "gancho_elegido": 0,
  "clave": [
-  "Falso",
-  "herencia",
-  "primero",
+  "peso",
+  "bienes",
   "beneficio",
   "inventario",
-  "seguro"
+  "repudiar",
+  "seguro",
+  "firmar"
  ],
- "guion": "[confidently] 'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia. [short pause] El artículo 1016 del Código Civil dice que las deudas del difunto se descuentan de sus bienes antes de repartir. Lo que sobre, eso se hereda. [seriously] Y si aceptas la herencia con beneficio de inventario, el artículo 1304 dice que respondes solo hasta el valor de lo que recibes. No con tu plata. También puedes repudiar la herencia. [short pause] Ojo: muchos créditos con bancos tienen seguro de vida deudor. Pregunta antes de pagar nada. [warmly] Mándaselo a quien está lidiando con la sucesión de un familiar.",
- "fuente": "Fuente: Código Civil, arts. 1016, 1282 y 1304",
+ "guion": "[confidently] Si tu papá murió con deudas y el banco te está cobrando a ti, antes de pagar un peso, escucha esto. [short pause] Son tres cosas. [seriously] Uno: las deudas no pasan a tu bolsillo. Primero se pagan con los bienes que dejó. Artículo 1016 del Código Civil. Dos: si aceptas la herencia con beneficio de inventario, respondes solo hasta el valor de lo que recibes. Y si no te conviene, la puedes repudiar. Tres: pregunta si el crédito tenía seguro de vida deudor. Muchos créditos lo tienen, y ahí paga la aseguradora. [short pause] ¿Y si ya aceptaste? Si fue sin beneficio de inventario, sí puedes responder por tu parte de las deudas. Por eso, antes de firmar nada en la sucesión, pregunta. [warmly] Mándaselo a quien está lidiando con la sucesión de un familiar.",
+ "fuente": "Fuente: Código Civil, arts. 1016, 1282, 1304 y 1411",
  "verificar_norma": [
   "Código Civil, arts. 1016, 1282, 1304 y 1411"
  ],
  "norma_verificada": true,
- "caption": "'Las deudas de tu papá las tienes que pagar tú.' Falso: primero responde la herencia. Las deudas hereditarias se descuentan de los bienes del difunto antes de repartir (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas, no con tu patrimonio (art. 1304). Y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Ojo: si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor antes de pagar. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
+ "caption": "Si tu papá murió con deudas y te están cobrando a ti, antes de pagar un peso: las deudas hereditarias se pagan primero con los bienes del difunto (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas (art. 1304), y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
- "aprobado": false
+ "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "peso",
+   "tipo": "alerta",
+   "texto": "Antes de pagar un peso"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "Artículo",
+   "tipo": "recuadro",
+   "texto": "Código Civil, art. 1016"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "beneficio",
+   "tipo": "recuadro",
+   "texto": "Beneficio de inventario · art. 1304"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "seguro",
+   "tipo": "alerta",
+   "texto": "Seguro de vida deudor"
+  }
+ ],
+ "formato": "grabado",
+ "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
 }

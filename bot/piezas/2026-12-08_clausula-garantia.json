@@ -3,8 +3,8 @@
  "tipo": "reel",
  "serie": "CLÁUSULA TRAMPA",
  "titular": [
-  "¿Se dañó y la tienda te manda",
-  "donde el fabricante?"
+  "¿Se dañó el regalo y te dicen",
+  "'eso es con la marca'?"
  ],
  "publicar_en": "2026-12-08T23:30:00Z",
  "redes": [
@@ -12,7 +12,7 @@
   "facebook"
  ],
  "ganchos": [
-  "'La garantía es con la marca, no con nosotros.' Esa frase no te quita tu derecho.",
+  "Si en enero se te daña el regalo y la tienda te dice 'eso es con la marca', no te dejes mandar.",
   "Compraste el regalo, se dañó en enero y la tienda te manda donde el fabricante. No.",
   "Si no te dijeron cuánto dura la garantía, dura un año."
  ],
@@ -21,23 +21,63 @@
   "Te pasó a ti",
   "La cifra o el plazo"
  ],
- "gancho_elegido": 1,
+ "gancho_elegido": 0,
  "clave": [
-  "No",
-  "solidariamente",
+  "marca",
   "tienda",
+  "solidariamente",
   "año",
   "gratis",
-  "devolución"
+  "promoción",
+  "factura"
  ],
- "guion": "[confidently] Compraste el regalo, se dañó en enero y la tienda te manda donde el fabricante. No. [short pause] El artículo 10 del Estatuto del Consumidor, la Ley 1480 de 2011, dice que por la garantía legal responden solidariamente el productor y el proveedor. Le puedes reclamar a la tienda donde compraste. [seriously] Si no te dijeron cuánto dura, es de un año para productos nuevos, desde la entrega. La reparación es gratis. Y si la falla se repite, tú eliges: otra reparación, el cambio o la devolución del dinero. [short pause] Ojo: la garantía cubre defectos, no el daño por mal uso. [warmly] Guárdalo para enero: un año, y responde la tienda.",
- "fuente": "Fuente: Ley 1480 de 2011, arts. 8, 10, 11 y 16",
+ "guion": "[confidently] Si en enero se te daña el regalo y la tienda te dice 'eso es con la marca', no te dejes mandar. [short pause] Son tres cosas que dice la ley. [seriously] Uno: la tienda también responde. El fabricante y el que te vendió responden solidariamente. Artículo 10 del Estatuto del Consumidor. Dos: si nadie te dijo cuánto dura la garantía, es de un año para productos nuevos, contado desde la entrega. Tres: la reparación es gratis. Y si la falla se repite, tú eliges: otra reparación, el cambio o que te devuelvan la plata. [short pause] ¿Y si lo compraste en promoción? Igual tiene garantía. Ojo: no cubre el daño por mal uso. [warmly] Guarda la factura y guarda este video para enero.",
+ "fuente": "Fuente: Ley 1480 de 2011, arts. 7, 8, 10, 11 y 16",
  "verificar_norma": [
-  "Ley 1480 de 2011, arts. 8, 10, 11 y 16"
+  "Ley 1480 de 2011, arts. 7 (parágrafo), 8, 10, 11 y 16"
  ],
  "norma_verificada": true,
- "caption": "'La garantía es con la marca, no con nosotros.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio del producto o la devolución del dinero (art. 11). Ojo: la garantía no cubre el daño causado por mal uso o por no seguir las instrucciones (art. 16).\n\nGuárdalo para cuando el regalo de diciembre falle en enero.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Compras #HablaElDerecho",
+ "caption": "'Eso es con la marca.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio o la devolución del dinero (art. 11). Los productos en promoción o con descuento también tienen garantía (art. 7, parágrafo). Ojo: no cubre el daño por mal uso o por no seguir las instrucciones (art. 16).\n\nGuarda la factura y guarda este video para enero.\n\nInformación general, no asesoría para un caso concreto.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Navidad #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Tipo de gancho: 'Te pasó a ti' en los reels de lunes, martes y jueves; el viernes queda 'Mito y falso' para comparar a 7 días.",
- "aprobado": false
+ "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "marca",
+   "tipo": "alerta",
+   "texto": "'Eso es con la marca'"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "Artículo",
+   "tipo": "recuadro",
+   "texto": "Ley 1480 de 2011, art. 10"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "año",
+   "tipo": "recuadro",
+   "texto": "1 año desde la entrega"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "promoción",
+   "tipo": "alerta",
+   "texto": "En promoción también"
+  }
+ ],
+ "formato": "grabado",
+ "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
 }

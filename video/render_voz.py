@@ -125,11 +125,14 @@ def fondo(pieza):
     tw = d.textlength(pieza["serie"], font=fu)
     d.rounded_rectangle([(W - tw) / 2 - 28, 170, (W + tw) / 2 + 28, 234], radius=32, fill=LACRE)
     d.text((W / 2, 202), pieza["serie"], font=fu, fill=IVORY, anchor="mm")
-    ft = SERIF(84)
+    tam = 84
+    while tam > 56 and max(d.textlength(l, font=SERIF(tam)) for l in pieza["titular"]) > W - 120:
+        tam -= 2
+    ft = SERIF(tam)
     y = 290
     for linea in pieza["titular"]:
         d.text((W / 2, y), linea, font=ft, fill=IVORY, anchor="mt")
-        y += 104
+        y += int(tam * 1.24)
     d.rectangle([W / 2 - 60, y + 26, W / 2 + 60, y + 32], fill=LACRE)
     d.text((W / 2, H - 150), "@hablaelderecho", font=SANSB(34), fill=IVORY, anchor="mm")
     d.text((W / 2, H - 100), "Voz generada con IA", font=SANS(26), fill=MUTED, anchor="mm")
@@ -166,6 +169,80 @@ def bloque(img, palabras, t, clave):
             d.text((x, y), w, font=fu, fill=col)
             x += d.textlength(w + " ", font=fu)
         y += 124
+
+STICKER = os.path.join(RAIZ, "video", "marca", "sticker.png")
+CIERRE = 1.6  # segundos de cierre con la mascota, solo si existe el PNG
+
+
+def marcas(pieza, palabras, tw):
+    """Grafismos de edición (números, recuadros, alertas) que entran cuando suena la palabra indicada."""
+    res, desde = [], 0
+    norm = [_norm(w) for w in palabras]
+    for m in pieza.get("edicion", []):
+        exacto = m["en"].split()[0].lower()
+        objetivo = _norm(exacto)
+        for k in range(desde, len(norm)):
+            if (palabras[k].lower() == exacto) if not exacto.isalnum() else \
+               (norm[k] == objetivo or (objetivo and norm[k].startswith(objetivo))):
+                ini = tw[k][0]
+                res.append((ini, ini + m.get("dur", 3.0 if m.get("tipo") == "numero" else 3.6),
+                            m.get("tipo", "recuadro"), m["texto"]))
+                desde = k + 1
+                break
+    return res
+
+
+def marca(img, tipo, texto, p):
+    """Dibuja un grafismo con entrada tipo 'pop' (p de 0 a 1)."""
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    a = int(255 * min(1.0, p * 1.6))
+    s = 0.7 + 0.3 * ease(p) + 0.06 * max(0.0, 1 - abs(p - 0.7) / 0.3)
+    if tipo == "numero":
+        r = int(105 * s)
+        d.ellipse([W / 2 - r, 700 - r, W / 2 + r, 700 + r], fill=LACRE + (a,))
+        d.text((W / 2, 700), texto, font=SANSB(int(130 * s)), fill=IVORY + (a,), anchor="mm")
+    else:
+        fondo_c, texto_c = (IVORY, INK) if tipo == "recuadro" else (LACRE, IVORY)
+        fu = SANSB(int(54 * s))
+        lineas, actual = [], ""
+        for w in texto.split():
+            prueba = (actual + " " + w).strip()
+            if actual and d.textlength(prueba, font=fu) > W - 260:
+                lineas.append(actual); actual = w
+            else:
+                actual = prueba
+        lineas.append(actual)
+        ancho = max(d.textlength(l, font=fu) for l in lineas) + 80
+        alto = len(lineas) * int(fu.size * 1.25) + 50
+        y0 = 1430 - alto / 2
+        d.rounded_rectangle([(W - ancho) / 2, y0, (W + ancho) / 2, y0 + alto], radius=28, fill=fondo_c + (a,))
+        y = y0 + 25
+        for l in lineas:
+            d.text((W / 2, y), l, font=fu, fill=texto_c + (a,), anchor="mt")
+            y += int(fu.size * 1.25)
+    return Image.alpha_composite(img.convert("RGBA"), capa).convert("RGB")
+
+
+def cierre_mascota(img, st, p):
+    d = ImageDraw.Draw(img)
+    col = tuple(int(k + (c - k) * min(1.0, p * 2)) for c, k in zip(IVORY, INK))
+    d.text((W / 2, 820), "Sígueme para más", font=SANSB(64), fill=col, anchor="mm")
+    esc = 0.6 + 0.4 * ease(p * 1.5)
+    s2 = st.resize((max(1, int(st.width * esc)), max(1, int(st.height * esc))))
+    img.paste(s2, (int((W - s2.width) / 2), int(1180 - s2.height / 2)), s2)
+
+
+def golpe(img, p):
+    """Pequeño zoom de entrada en cada bloque nuevo para que la imagen no quede quieta."""
+    if p >= 1:
+        return img
+    s = 1.035 - 0.035 * ease(p)
+    w2, h2 = int(W * s), int(H * s)
+    g = img.resize((w2, h2), Image.BILINEAR)
+    x, y = (w2 - W) // 2, (h2 - H) // 2
+    return g.crop((x, y, x + W, y + H))
+
 
 def fuente_final(img, texto, a):
     d = ImageDraw.Draw(img)
@@ -213,7 +290,11 @@ def main():
                     VOCES["principal"].get("procesado", "highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89")
                     + ",aresample=48000", "-ac", "2", voz], check=True)
     dur_voz = duracion(voz)
-    total = dur_voz + 1.2
+    st = None
+    if os.path.exists(STICKER):
+        st = Image.open(STICKER).convert("RGBA")
+        st.thumbnail((540, 540))
+    total = dur_voz + 1.2 + (CIERRE if st else 0)
 
     palabras = escrito(pieza["guion"]).split()
     tw = tiempos_palabras(palabras, al, dur_voz)
@@ -225,6 +306,7 @@ def main():
     if actual:
         bloques.append(actual)
     clave = {re.sub(r"[^\wáéíóúñü%$-]", "", c.lower()) for c in pieza.get("clave", [])}
+    grafismos = marcas(pieza, palabras, tw)
 
     pista, ofs = musica(pieza.get("musica", "institucional"), total)
     mezcla = os.path.join(tmp, "mezcla.wav")
@@ -256,10 +338,18 @@ def main():
         for bl in bloques:
             if bl[0][1] - 0.08 <= t:
                 activo = bl
-        if activo:
+        en_cierre = st is not None and t >= total - CIERRE
+        if activo and not en_cierre:
             bloque(img, activo, t, clave)
+        for ini, fin, tipo, texto in grafismos:
+            if ini <= t < fin and not en_cierre:
+                img = marca(img, tipo, texto, (t - ini) / 0.35)
         if pieza.get("fuente") and t >= inicio_fuente:
             fuente_final(img, pieza["fuente"], ease((t - inicio_fuente) / 0.5))
+        if en_cierre:
+            cierre_mascota(img, st, (t - (total - CIERRE)) / CIERRE)
+        if activo and not en_cierre:
+            img = golpe(img, (t - activo[0][1] + 0.08) / 0.22)
         proc.stdin.write(img.tobytes())
     proc.stdin.close()
     proc.wait()

@@ -112,7 +112,21 @@ def lamina(pieza, i, lam, total):
             d.line([(80, fy - 24), (W - 80, fy - 24)], fill=INK2, width=2)
             bloque_texto(d, fy, "Fuente: " + lam["fuente"], SANS(28), MUTED)
         pie(d, cierre=lam.get("cierre", False))
+    if lam.get("cierre"):
+        sticker(img)
     return img
+
+
+STICKER = os.path.join(RAIZ, "video", "marca", "sticker.png")
+
+
+def sticker(img):
+    """Mascota de la marca en la lámina de cierre, si ya existe el PNG con fondo transparente."""
+    if not os.path.exists(STICKER):
+        return
+    st = Image.open(STICKER).convert("RGBA")
+    st.thumbnail((340, 340))
+    img.paste(st, (W - 80 - st.width, H - 130 - st.height), st)
 
 
 def main():

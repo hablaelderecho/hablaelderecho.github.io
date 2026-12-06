@@ -22,6 +22,8 @@ Indicadores semanales: seguidores nuevos, alcance a no seguidores, compartidos, 
 - **Pensado para guardar y compartir.** Cierra con una razón concreta: "guárdalo para cuando firmes tu próximo arriendo", "mándaselo a tu socio". Pide comentar con algo fácil: "¿te ha pasado?".
 - **Series reconocibles** (tabla de abajo).
 - **Reels primero.** Cerca de 4 reels y 2 carruseles por semana, más historias diarias con encuesta o pregunta.
+- **Juan Camilo a cámara.** Desde el 6-dic-2026 los reels los graba él con el celular siguiendo la estructura de `bot/GUIONES.md` (sección 2) y el ritmo de `video/MANUAL_VISUAL.md` (sección 8). Su video sobre carros eléctricos pasó de 500.000 reproducciones; los reels de voz sobre lámina quieta no pasaban de 20 de alcance. La voz generada queda como plan B. La mascota en caricatura solo se usa como sticker de cierre e historias.
+- **Primera hora.** Al salir cada pieza, Juan Camilo la comparte en sus historias y responde los comentarios.
 - **Horario.** Entre 6:00 y 7:30 p. m. de Bogotá entre semana; probar mediodía el sábado y quedarse con lo que digan los datos.
 - **Captions con lo que la gente busca:** tutela, derecho de petición, arriendo, herencia, DIAN, importar, contrato, despido, multa. De 3 a 6 hashtags.
 - **Subtítulos siempre.**
@@ -42,7 +44,7 @@ Indicadores semanales: seguidores nuevos, alcance a no seguidores, compartidos, 
 
 - Personal, en primera persona: es Juan Camilo hablando como abogado, con nombre propio. No se menciona su cargo ni su empleador.
 - Directa, segura y con algo de picante. Cercana, con giros de la costa cuando caigan bien. Explica sin jerga y, si usa un término técnico, lo traduce en la misma frase.
-- Voz clonada de Juan Camilo en ElevenLabs y avatar suyo en Higgsfield. Cuando haya voz o imagen generada, el caption dice "Voz e imagen generadas con IA".
+- Su propia voz y cara en las grabaciones; voz clonada en ElevenLabs y avatar en Higgsfield como plan B. Cuando haya voz o imagen generada, el caption lo dice ("Voz generada con IA" o "Voz e imagen generadas con IA"); en las grabaciones reales no va esa nota.
 - Redacción humana: frases cortas, sin muletillas de IA, sin guiones largos y con pocos emojis.
 
 ## 5. Picante: hasta dónde
