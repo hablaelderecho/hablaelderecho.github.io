@@ -40,7 +40,7 @@
  "caption": "Si tu papá murió con deudas y te están cobrando a ti, antes de pagar un peso: las deudas hereditarias se pagan primero con los bienes del difunto (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas (art. 1304), y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Avatar: video real de Juan Camilo con la boca sincronizada (Sync Lipsync 3 en Higgsfield) a la voz clonada, con subtítulos y grafismos del robot. Comparar con los reels de voz de lunes y martes.",
- "aprobado": false,
+ "aprobado": true,
  "edicion": [
   {
    "en": "peso",
@@ -78,5 +78,6 @@
    "texto": "Seguro de vida deudor"
   }
  ],
- "formato": "avatar"
+ "formato": "avatar",
+ "aprobado_por": "Juan Camilo (chat, 6-dic-2026)"
 }

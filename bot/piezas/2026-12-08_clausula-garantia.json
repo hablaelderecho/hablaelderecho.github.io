@@ -37,10 +37,10 @@
   "Ley 1480 de 2011, arts. 7 (parágrafo), 8, 10, 11 y 16"
  ],
  "norma_verificada": true,
- "caption": "'Eso es con la marca.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio o la devolución del dinero (art. 11). Los productos en promoción o con descuento también tienen garantía (art. 7, parágrafo). Ojo: no cubre el daño por mal uso o por no seguir las instrucciones (art. 16).\n\nGuarda la factura y guarda este video para enero.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Navidad #HablaElDerecho",
+ "caption": "'Eso es con la marca.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio o la devolución del dinero (art. 11). Los productos en promoción o con descuento también tienen garantía (art. 7, parágrafo). Ojo: no cubre el daño por mal uso o por no seguir las instrucciones (art. 16).\n\nGuarda la factura y guarda este video para enero.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Navidad #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Plantilla de voz nueva: números, recuadros y alertas sincronizados, zoom por frase y la cara real de Juan Camilo en el gancho. Comparar a 7 días con los reels de voz anteriores.",
- "aprobado": false,
+ "prueba": "Avatar: video real de Juan Camilo con la boca sincronizada (Sync Lipsync 3 en Higgsfield) a la voz clonada. Comparar con el reel de voz del lunes.",
+ "aprobado": true,
  "edicion": [
   {
    "en": "marca",
@@ -78,5 +78,6 @@
    "texto": "En promoción también"
   }
  ],
- "formato": "voz"
+ "formato": "avatar",
+ "aprobado_por": "Juan Camilo (chat, 6-dic-2026)"
 }
