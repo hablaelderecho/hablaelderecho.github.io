@@ -31,15 +31,15 @@
   "seguro",
   "firmar"
  ],
- "guion": "[confidently] Si tu papá murió con deudas y el banco te está cobrando a ti, antes de pagar un peso, escucha esto. [short pause] Son tres cosas. [seriously] Uno: las deudas no pasan a tu bolsillo. Primero se pagan con los bienes que dejó. Artículo 1016 del Código Civil. Dos: si aceptas la herencia con beneficio de inventario, respondes solo hasta el valor de lo que recibes. Y si no te conviene, la puedes repudiar. Tres: pregunta si el crédito tenía seguro de vida deudor. Muchos créditos lo tienen, y ahí paga la aseguradora. [short pause] ¿Y si ya aceptaste? Si fue sin beneficio de inventario, sí puedes responder por tu parte de las deudas. Por eso, antes de firmar nada en la sucesión, pregunta. [warmly] Mándaselo a quien está lidiando con la sucesión de un familiar.",
+ "guion": "[confidently] Si tu papá murió con deudas y el banco te está cobrando a ti, antes de pagar un peso, escucha esto. [short pause] Son tres cosas. [seriously] Uno: las deudas se pagan primero con los bienes que dejó. Artículo 1016 del Código Civil. Dos: si aceptas la herencia con beneficio de inventario, respondes solo hasta lo que recibes. Y también la puedes repudiar. Tres: pregunta si el crédito tenía seguro de vida deudor. [short pause] Ojo: si aceptas sin beneficio de inventario, sí puedes responder por tu parte. Antes de firmar, pregunta. [warmly] Mándaselo a quien está lidiando con una sucesión.",
  "fuente": "Fuente: Código Civil, arts. 1016, 1282, 1304 y 1411",
  "verificar_norma": [
   "Código Civil, arts. 1016, 1282, 1304 y 1411"
  ],
  "norma_verificada": true,
- "caption": "Si tu papá murió con deudas y te están cobrando a ti, antes de pagar un peso: las deudas hereditarias se pagan primero con los bienes del difunto (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas (art. 1304), y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
+ "caption": "Si tu papá murió con deudas y te están cobrando a ti, antes de pagar un peso: las deudas hereditarias se pagan primero con los bienes del difunto (Código Civil, art. 1016). Si aceptas con beneficio de inventario, respondes solo hasta el valor de lo que heredas (art. 1304), y nadie está obligado a aceptar: la herencia se puede repudiar (art. 1282). Si aceptas sin beneficio de inventario, puedes responder por tu cuota de las deudas aunque supere lo que recibes (art. 1411). Y revisa si el crédito tenía seguro de vida deudor. Cada caso es distinto.\n\nMándaselo a quien está lidiando con la sucesión de un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Herencia #Sucesiones #Deudas #DerechoDeFamilia #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "prueba": "Plantilla de voz nueva: números, recuadros y alertas sincronizados, zoom por frase y la cara real de Juan Camilo en el gancho. Comparar a 7 días con los reels de voz anteriores.",
  "aprobado": false,
  "edicion": [
   {
@@ -78,6 +78,5 @@
    "texto": "Seguro de vida deudor"
   }
  ],
- "formato": "grabado",
- "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
+ "formato": "voz"
 }

@@ -31,7 +31,7 @@
   "fotomultas",
   "quince"
  ],
- "guion": "[confidently] Si te están cobrando un comparendo de hace más de tres años, puede que estés pagando una multa que ya no debes. [short pause] Revisa estas tres cosas antes de pagar. [seriously] Uno: la fecha. Las multas de tránsito prescriben en tres años, contados desde el día de la infracción. Lo dice el artículo 159 del Código Nacional de Tránsito. Dos: el mandamiento de pago. Si te lo notificaron antes de esos tres años, el plazo se interrumpe y vuelve a contar. Pide copia de esa notificación. Tres: pídelo por escrito. La ley dice que se declara de oficio, pero en la práctica toca pedirlo con un derecho de petición. Tienen quince días hábiles para responder. [short pause] ¿Aplica a las fotomultas? Sí, también son multas de tránsito. Cada caso es distinto. [warmly] Guárdalo: son tres años desde la infracción.",
+ "guion": "[confidently] Si te están cobrando un comparendo de hace más de tres años, puede que estés pagando una multa que ya no debes. [short pause] Revisa tres cosas. [seriously] Uno: la fecha. Las multas de tránsito prescriben en tres años desde la infracción. Artículo 159 del Código Nacional de Tránsito. Dos: el mandamiento de pago. Si te lo notificaron antes de los tres años, el plazo vuelve a contar. Tres: pídelo por escrito, con un derecho de petición. Tienen quince días hábiles para responder. [short pause] Y sí, aplica a las fotomultas. [warmly] Guárdalo: son tres años desde la infracción.",
  "fuente": "Fuente: Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206) · Ley 1755 de 2015, art. 14",
  "verificar_norma": [
   "Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)",
@@ -39,9 +39,9 @@
   "Ley 1755 de 2015, art. 14"
  ],
  "norma_verificada": true,
- "caption": "Si te están cobrando un comparendo de hace más de tres años, revisa esto antes de pagar. Las sanciones de tránsito prescriben en tres años contados desde la infracción, y la prescripción debe declararse de oficio (Ley 769 de 2002, art. 159, modificado por el Decreto 019 de 2012, art. 206). Si dentro de esos tres años te notificaron el mandamiento de pago del cobro coactivo, el término se interrumpe y vuelve a correr desde el día siguiente a esa notificación. En la práctica, muchas veces hay que pedir la prescripción con un derecho de petición, que se responde en 15 días hábiles (Ley 1755 de 2015, art. 14). Aplica también a las fotomultas. Cada caso es distinto.\n\nGuárdalo: son tres años desde la infracción.\n\nInformación general, no asesoría para un caso concreto.\n#Comparendos #MultasDeTransito #Fotomultas #DerechoDePeticion #HablaElDerecho",
+ "caption": "Si te están cobrando un comparendo de hace más de tres años, revisa esto antes de pagar. Las sanciones de tránsito prescriben en tres años contados desde la infracción, y la prescripción debe declararse de oficio (Ley 769 de 2002, art. 159, modificado por el Decreto 019 de 2012, art. 206). Si dentro de esos tres años te notificaron el mandamiento de pago del cobro coactivo, el término se interrumpe y vuelve a correr desde el día siguiente a esa notificación. En la práctica, muchas veces hay que pedir la prescripción con un derecho de petición, que se responde en 15 días hábiles (Ley 1755 de 2015, art. 14). Aplica también a las fotomultas. Cada caso es distinto.\n\nGuárdalo: son tres años desde la infracción.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Comparendos #MultasDeTransito #Fotomultas #DerechoDePeticion #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "prueba": "Plantilla de voz nueva: números, recuadros y alertas sincronizados, zoom por frase y la cara real de Juan Camilo en el gancho. Comparar a 7 días con los reels de voz anteriores.",
  "aprobado": false,
  "edicion": [
   {
@@ -80,6 +80,5 @@
    "texto": "Fotomultas también"
   }
  ],
- "formato": "grabado",
- "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
+ "formato": "voz"
 }

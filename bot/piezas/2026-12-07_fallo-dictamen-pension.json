@@ -31,7 +31,7 @@
   "prescribe",
   "tres"
  ],
- "guion": "[confidently] Si a tu hermano con discapacidad le negaron la pensión de tu papá por la fecha de un dictamen, no lo des por perdido. [short pause] Son tres cosas. [seriously] Uno: el hijo con pérdida de capacidad laboral del 50 % o más, que dependía del pensionado, puede quedarse con la pensión. Lo dice el artículo 47 de la Ley 100. Dos: muchas veces la niegan porque el dictamen dice que la discapacidad empezó después de la muerte. La Corte Constitucional, en la Sentencia T-329 de 2026, dijo que esa fecha no es la única prueba: cuenta toda la historia clínica. Tres: reúne esa historia clínica y las pruebas de que dependía económicamente. [short pause] ¿Y si se la negaron hace años? El derecho a la pensión no prescribe. Lo que se pierde son las mesadas de más de tres años. [warmly] Mándaselo a quien cuida a un hermano o a un hijo con discapacidad.",
+ "guion": "[confidently] Si a tu hermano con discapacidad le negaron la pensión de tu papá por la fecha de un dictamen, no lo des por perdido. [short pause] Son tres cosas. [seriously] Uno: el hijo con pérdida de capacidad laboral del 50 % o más, que dependía del pensionado, puede quedarse con la pensión. Artículo 47 de la Ley 100. Dos: la Sentencia T-329 de 2026 dijo que la fecha del dictamen no es la única prueba. Cuenta toda la historia clínica. Tres: el derecho a la pensión no prescribe. Solo se pierden las mesadas de más de tres años. [warmly] Mándaselo a quien cuida a un hermano con discapacidad.",
  "fuente": "Fuente: Corte Constitucional, T-329 de 2026 · Ley 100 de 1993, art. 47 · CPT, art. 151",
  "verificar_norma": [
   "Corte Constitucional, Sentencia T-329 de 2026 (relatoría)",
@@ -39,9 +39,9 @@
   "Código Procesal del Trabajo, art. 151 (prescripción trienal de mesadas)"
  ],
  "norma_verificada": true,
- "caption": "Si a tu hermano con discapacidad le negaron la pensión de tu papá por la fecha de un dictamen, no lo des por perdido. Por el artículo 47, literal c, de la Ley 100 de 1993, el hijo con pérdida de capacidad laboral del 50% o más que dependía económicamente del pensionado puede ser beneficiario. En la Sentencia T-329 de 2026 (13 de octubre), la Corte Constitucional dijo que la fecha de estructuración del dictamen no es una prueba única ni inmodificable: el juez debe valorar la historia clínica y las demás pruebas, sobre todo en enfermedades congénitas o crónicas. El derecho a la pensión no prescribe; las mesadas sí, a los tres años (CPT, art. 151). No es automático: hay que probar que la discapacidad y la dependencia existían cuando murió el pensionado. Cada caso es distinto.\n\nMándaselo a quien cuida a un hermano o a un hijo con discapacidad.\n\nInformación general, no asesoría para un caso concreto.\n#Pensión #PensionDeSobrevivientes #Discapacidad #CorteConstitucional #HablaElDerecho",
+ "caption": "Si a tu hermano con discapacidad le negaron la pensión de tu papá por la fecha de un dictamen, no lo des por perdido. Por el artículo 47, literal c, de la Ley 100 de 1993, el hijo con pérdida de capacidad laboral del 50% o más que dependía económicamente del pensionado puede ser beneficiario. En la Sentencia T-329 de 2026 (13 de octubre), la Corte Constitucional dijo que la fecha de estructuración del dictamen no es una prueba única ni inmodificable: el juez debe valorar la historia clínica y las demás pruebas, sobre todo en enfermedades congénitas o crónicas. El derecho a la pensión no prescribe; las mesadas sí, a los tres años (CPT, art. 151). No es automático: hay que probar que la discapacidad y la dependencia existían cuando murió el pensionado. Cada caso es distinto.\n\nMándaselo a quien cuida a un hermano o a un hijo con discapacidad.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Pensión #PensionDeSobrevivientes #Discapacidad #CorteConstitucional #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "prueba": "Plantilla de voz nueva: números, recuadros y alertas sincronizados, zoom por frase y la cara real de Juan Camilo en el gancho. Comparar a 7 días con los reels de voz anteriores.",
  "aprobado": false,
  "edicion": [
   {
@@ -80,6 +80,5 @@
    "texto": "La pensión no prescribe"
   }
  ],
- "formato": "grabado",
- "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
+ "formato": "voz"
 }

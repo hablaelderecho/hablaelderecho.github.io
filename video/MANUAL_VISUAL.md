@@ -12,7 +12,7 @@ Actúas como productor audiovisual y director de fotografía de video vertical p
 | --- | --- | --- |
 | Grabación real | Juan Camilo graba con el celular el guion aprobado y lo edita con el ritmo de la sección 8. Su video se sube a `redes/<id>/reel.mp4` (en el JSON, `"formato": "grabado"`; el robot no lo produce) | Formato principal desde el 6-dic-2026 |
 | Avatar a cámara | Guion aprobado → voz clonada en ElevenLabs → lip-sync del avatar realista en Higgsfield → subtítulos y titular con el robot | Cuando Juan Camilo no pueda grabar |
-| Voz sobre texto | Voz clonada + texto animado con números, recuadros y zoom de entrada (`video/render_voz.py`, campo `edicion`) | Plan B: solo si no hay grabación ni avatar |
+| Voz sobre texto | Voz clonada + texto animado con números, recuadros y zoom de entrada (`video/render_voz.py`, campo `edicion`). La foto real de Juan Camilo (`video/marca/cara.jpg`, sacada de su video de carros eléctricos) sale grande en el gancho y pequeña junto a la firma; `"cara": false` en el JSON la quita | Plan B: solo si no hay grabación ni avatar |
 | Carrusel | Láminas de 1080×1350 hechas por el robot o en Canva | Miércoles y sábado |
 
 Diagnóstico del 6-dic-2026: los reels de voz sobre una lámina quieta llegaron a 10–20 personas y se veían el 13–27 %. El video de Juan Camilo a cámara sobre carros eléctricos superó las 500.000 reproducciones. La cara real va primero.

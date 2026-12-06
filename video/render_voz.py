@@ -171,6 +171,36 @@ def bloque(img, palabras, t, clave):
         y += 124
 
 STICKER = os.path.join(RAIZ, "video", "marca", "sticker.png")
+CARA = os.path.join(RAIZ, "video", "marca", "cara.jpg")  # foto real de Juan Camilo (cuadrada)
+GANCHO_CARA = 3.6  # segundos que la cara grande acompaña el gancho
+
+
+def circulo(foto, d):
+    f = foto.resize((d, d), Image.LANCZOS)
+    m = Image.new("L", (d, d), 0)
+    ImageDraw.Draw(m).ellipse([0, 0, d - 1, d - 1], fill=255)
+    return f, m
+
+
+def poner_cara(img, foto, t, handle_w):
+    """Cara grande en el gancho y pequeña junto a la firma el resto del video."""
+    d = ImageDraw.Draw(img)
+    if t < GANCHO_CARA + 0.4:
+        p = ease(t / 0.35) if t < GANCHO_CARA else 1 - ease((t - GANCHO_CARA) / 0.4)
+        r = int(150 * (0.75 + 0.25 * p))
+        if r > 10 and p > 0.02:
+            capa = img.copy()
+            dc = ImageDraw.Draw(capa)
+            dc.ellipse([W / 2 - r - 10, 680 - r - 10, W / 2 + r + 10, 680 + r + 10], fill=LACRE)
+            f, m = circulo(foto, 2 * r)
+            capa.paste(f, (int(W / 2 - r), 680 - r), m)
+            img = Image.blend(img, capa, p)
+    f, m = circulo(foto, 76)
+    x = int(W / 2 - handle_w / 2 - 96)
+    d = ImageDraw.Draw(img)
+    d.ellipse([x - 4, H - 150 - 42, x + 80, H - 150 + 42], fill=LACRE)
+    img.paste(f, (x, H - 150 - 38), m)
+    return img
 CIERRE = 1.6  # segundos de cierre con la mascota, solo si existe el PNG
 
 
@@ -325,6 +355,8 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voz, "-af", f"apad=whole_dur={total:.2f}", mezcla], check=True)
 
     base = fondo(pieza)
+    foto = Image.open(CARA).convert("RGB") if os.path.exists(CARA) and pieza.get("cara", True) else None
+    handle_w = ImageDraw.Draw(base).textlength("@hablaelderecho", font=SANSB(34))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", mezcla, "-map", "0:v", "-map", "1:a",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -346,6 +378,8 @@ def main():
                 img = marca(img, tipo, texto, (t - ini) / 0.35)
         if pieza.get("fuente") and t >= inicio_fuente:
             fuente_final(img, pieza["fuente"], ease((t - inicio_fuente) / 0.5))
+        if foto is not None and not en_cierre:
+            img = poner_cara(img, foto, t, handle_w)
         if en_cierre:
             cierre_mascota(img, st, (t - (total - CIERRE)) / CIERRE)
         if activo and not en_cierre:

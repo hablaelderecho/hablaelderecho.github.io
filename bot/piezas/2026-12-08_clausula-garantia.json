@@ -31,15 +31,15 @@
   "promoción",
   "factura"
  ],
- "guion": "[confidently] Si en enero se te daña el regalo y la tienda te dice 'eso es con la marca', no te dejes mandar. [short pause] Son tres cosas que dice la ley. [seriously] Uno: la tienda también responde. El fabricante y el que te vendió responden solidariamente. Artículo 10 del Estatuto del Consumidor. Dos: si nadie te dijo cuánto dura la garantía, es de un año para productos nuevos, contado desde la entrega. Tres: la reparación es gratis. Y si la falla se repite, tú eliges: otra reparación, el cambio o que te devuelvan la plata. [short pause] ¿Y si lo compraste en promoción? Igual tiene garantía. Ojo: no cubre el daño por mal uso. [warmly] Guarda la factura y guarda este video para enero.",
+ "guion": "[confidently] Si en enero se te daña el regalo y la tienda te dice 'eso es con la marca', no te dejes mandar. [short pause] Son tres cosas. [seriously] Uno: la tienda también responde. Fabricante y vendedor responden solidariamente. Artículo 10 del Estatuto del Consumidor. Dos: si nadie te dijo cuánto dura la garantía, es de un año desde la entrega. Tres: la reparación es gratis. Y si la falla se repite, eliges: otra reparación, cambio o devolución. [short pause] ¿Lo compraste en promoción? Igual tiene garantía. [warmly] Guarda la factura y guarda este video para enero.",
  "fuente": "Fuente: Ley 1480 de 2011, arts. 7, 8, 10, 11 y 16",
  "verificar_norma": [
   "Ley 1480 de 2011, arts. 7 (parágrafo), 8, 10, 11 y 16"
  ],
  "norma_verificada": true,
- "caption": "'Eso es con la marca.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio o la devolución del dinero (art. 11). Los productos en promoción o con descuento también tienen garantía (art. 7, parágrafo). Ojo: no cubre el daño por mal uso o por no seguir las instrucciones (art. 16).\n\nGuarda la factura y guarda este video para enero.\n\nInformación general, no asesoría para un caso concreto.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Navidad #HablaElDerecho",
+ "caption": "'Eso es con la marca.' No. Por la garantía legal responden solidariamente el productor y el proveedor (Ley 1480 de 2011, art. 10), así que puedes reclamarle a la tienda donde compraste. Si no te informaron el término, es de un año para productos nuevos, contado desde la entrega (art. 8). La reparación es gratis y, si la falla se repite, puedes elegir una nueva reparación, el cambio o la devolución del dinero (art. 11). Los productos en promoción o con descuento también tienen garantía (art. 7, parágrafo). Ojo: no cubre el daño por mal uso o por no seguir las instrucciones (art. 16).\n\nGuarda la factura y guarda este video para enero.\n\nInformación general, no asesoría para un caso concreto. Voz generada con IA.\n#Garantia #DerechosDelConsumidor #EstatutoDelConsumidor #Navidad #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Formato: grabado por Juan Camilo con la estructura del video viral de carros eléctricos (gancho de pérdida, 3 puntos numerados, duda resuelta, una acción). Comparar a 7 días con los reels de voz.",
+ "prueba": "Plantilla de voz nueva: números, recuadros y alertas sincronizados, zoom por frase y la cara real de Juan Camilo en el gancho. Comparar a 7 días con los reels de voz anteriores.",
  "aprobado": false,
  "edicion": [
   {
@@ -78,6 +78,5 @@
    "texto": "En promoción también"
   }
  ],
- "formato": "grabado",
- "como_grabar": "Celular vertical, cámara fija a la altura de los ojos, luz de ventana de frente, plano medio. Lee el guion sin las marcas entre corchetes, con tu tono. Edición (CapCut): subtítulos palabra por palabra con la clave resaltada, un cambio visual cada 2 a 3 s (zoom o corte), y los grafismos de 'edicion' en el momento indicado. Cierre con el sticker de la mascota. Exporta 1080x1920."
+ "formato": "voz"
 }
