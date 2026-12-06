@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-10_estado-comparendo-prescripcion",
+ "publicar_en": "2026-12-10T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 6-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "Si te están cobrando un comparendo de hace más de tres años, revisa esto antes de pagar. Las sanciones de tránsito prescriben en tres años contados desde la infracción, y la prescripción debe declararse de oficio (Ley 769 de 2002, art. 159, modificado por el Decreto 019 de 2012, art. 206). Si dentro de esos tres años te notificaron el mandamiento de pago del cobro coactivo, el término se interrumpe y vuelve a correr desde el día siguiente a esa notificación. En la práctica, muchas veces hay que pedir la prescripción con un derecho de petición, que se responde en 15 días hábiles (Ley 1755 de 2015, art. 14). Aplica también a las fotomultas. Cada caso es distinto.\n\nGuárdalo: son tres años desde la infracción.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Comparendos #MultasDeTransito #Fotomultas #DerechoDePeticion #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2026-12-10_estado-comparendo-prescripcion/reel.mp4",
+ "verificar_norma": [
+  "Ley 769 de 2002, art. 159 (mod. Decreto 019 de 2012, art. 206)",
+  "Estatuto Tributario, art. 818 (interrupción)",
+  "Ley 1755 de 2015, art. 14"
+ ],
+ "norma_verificada": true
+}
