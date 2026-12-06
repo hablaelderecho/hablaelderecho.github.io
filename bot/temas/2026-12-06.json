@@ -1,0 +1,434 @@
+{
+ "fecha": "2026-12-06",
+ "dias": 4,
+ "series": {
+  "Fallo de la semana (constitucional)": [
+   {
+    "titular": "El nuevo fallo de la Corte Constitucional que protege la pensión de padres a un hijo con discapacidad en Colombia: lo nuevo - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQklKQmVuenFNUFFrZ3BhdXBFd2NRc1JnNXB6ZWwxYTNzVDkxTU5qYU1iMXpFejJvcGM3Q0w2cXhQNC1JMVBta1l3a1pSdmRVM004N1kyUTBHaEoxejlJeHV0cE9oNEpIU2dTT25yN2xrZkdzRjVYWktLdzdRUHRDVV9fNUF5Y2dCRmF0bVFNaEdvOUtRWGdRUGhFMjgtczdid0FFSFN5LVlvZ0IxLUFQejlPQktjYzdrYmNhMjBDUFAtd1F2Z0haVGhMbE9jbWFpc2wtaVIxWGwyaTdRdU9yUWpsQ1Foc1FpeUlhaEJqLTBTZXdXRGZqeTIteW_SAYICQVVfeXFMUFBUT3kxQ04yRHEyaVMzbXpKUkdhdXUxbkwtZlkyYVNxSndLQ3VDX2FjT2pQaUowbmhqLXlXWjBFYjhZaU1pNzlfTWN6M01qdmVudEliNFpHZjJoUGUwSHBXYi1ncTZlM3FEc1VObzJhY1NsdWJ4TU91UFRjemxZVElyczlsVmsybGY1SmNKVG10Nno3QUFVa3RGeXltMTRRckpabXZtaUVjcHhCcFF5XzlmSU1OLUJvQTFaRzctM1h4Mnl4VW01TUlwZGRQajRLUUN4YXA0TVF1QTZaTTdkUEc2c3J2c1hiXzVPZFBublBiNzV2VlNLbHhya1poT2lRNHZB?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte exhorta a MinSalud a divulgar las reglas de atención de cadáveres no reclamados a IPS y entidades territoriales - consultorsalud",
+    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdS01MGtZU3pwQmZnaEVEclBoOTBYdXo3SXo5R3FSQVF0ZExHOWZhLWQ2cTVfVnc3ckUyN1VyRjhTSEx3SXRBbFI1MzA3TGdHdkJfd0NIX3llRVNxalJ5aE05XzNSMTVqdThwYmNVS251bEItOEhhcTlWTDFhUkQ3cA?oc=5",
+    "fuente": "consultorsalud",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "La justicia colombiana ordena el arresto de dos obispos por ocultar información sobre sacerdotes pederastas - EL PAÍS",
+    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMHpoOGpDLVhuVkRuNGRWbGtVY2FYOUdmcUJyeWNXTzRoZWV4MGN1SDdHaVFHLWF3RVA4REdGMzlRN1RMUzRfUVpkRWwzbVhhVXlZd0tCWFRpOXU2ZlpfZExWbEt6a2xma2E5TnR6OEUwYVRkbEtDei16MlEwVG13UHgyQ185c1doaWFiaXMtMkFyZDFNemY5YmJTc2VjU2lUUEc0d2RiUXhuM1pKbXlSUDQzSElnVkRRWkhKYnlvOS1OSk02Wm1OUWJXNHZWQ3RiaUgwMnRKR3dENGs0cEFjRjc1ZnZHVjAxYXgzb3RFellTYzVEcWxwbkJzX2FpZG5XNjQzZtIBhAJBVV95cUxQMHpoOGpDLVhuVkRuNGRWbGtVY2FYOUdmcUJyeWNXTzRoZWV4MGN1SDdHaVFHLWF3RVA4REdGMzlRN1RMUzRfUVpkRWwzbVhhVXlZd0tCWFRpOXU2ZlpfZExWbEt6a2xma2E5TnR6OEUwYVRkbEtDei16MlEwVG13UHgyQ185c1doaWFiaXMtMkFyZDFNemY5YmJTc2VjU2lUUEc0d2RiUXhuM1pKbXlSUDQzSElnVkRRWkhKYnlvOS1OSk02Wm1OUWJXNHZWQ3RiaUgwMnRKR3dENGs0cEFjRjc1ZnZHVjAxYXgzb3RFellTYzVEcWxwbkJzX2FpZG5XNjQzZg?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-04",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional cambia regla para reclamar pensión en Colombia y pone límite a fondos - Pulzo",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnFYSmJmQlJGUUtGdzY3ZnF0d0k1REJzRHRESHlQeHJKdUgzd1lYMXB3bk5pb2dNZnFzRjBGcktqRk9iRWRmbWVveHNJWkJxTmlrejRWWFZ0NWE1ZUY2UkRTTjlveFdyUTV1TnFSWkNlbUU5cjhWbjJXdF84aHpiVlQwM1F0YzlTSWREUVBFSHo1SHZuNmcyZjZ4TEVCTHgzcF84VUxhTUXSAa4BQVVfeXFMTURmNXFueEwtbXFWY1VncUhWazRUeHItcXZHMjR2WWZwcGRWNHB6dzhXeGdHZk9JaUdUMzdmem90MkJPMS03Y2JaaXVxZFlSVFhDWGl0VEFWUk9aeTlXSkE0Smw0eVctNnQtdTZHdzM1eGVpelAtWnAtZ2RpTFJxT2Y2WlRCcEE2R0tVbWdnM19TUkpQT2xfaEQ4LW5obU42QVRweVJCR3F0SUJZU1RB?oc=5",
+    "fuente": "Pulzo",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional ordena a alcaldías garantizar sepultura digna a cuerpos sin familia - Diario del Cauca",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVByMFgyNThVNUFYT2ZJQnlpREZiMGtZaWw4dXpWWlZoU1I5RzNGMW9qUXUzckxsQVJqUzZqa2N1cEI0aXFsZ3ljR3d1b3BzcjY5eTNMTDVBeWF1TFQwZ2dGRWExaGVvekpxSDJ0UGkwT1g1VjEyRnlWcEtTUXl2WDdtQTNpcnpMX09CVVloQnlEWXJVbTZpaUxBTXROeUVKSDc2bkZNckJhZXFFd2d0am14RzlTWU9HbXVEZFNHOGdlR3JwNFE?oc=5",
+    "fuente": "Diario del Cauca",
+    "fecha": "2026-12-05",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Suprema de Justicia aclaró sanción por mora laboral - LaRepublica.co",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTRaa3Zud0hJSk5GS2pFbzV1d2hsbjRWWExIMXZ4aTdfNGxXSjVCejg2RTRWQmpBUm9rU1YtanhqOERuTHd5eDNTTnQyYnNqTm1CbTBDWTJoQ3VwN2VieDdycE11NjFSTmZLSHkxMk9acXNZVm5LZkUtR0xQaGk4OE9MczR6RHhlQjBn0gGUAUFVX3lxTFA2XzZybHlQczJqS0d0eTRYZ1dnZnBGeDF4Uk9kU29IMTNkRVhsaGNzdnhtTlpVZ3ZtbXh3NmJJY2FSWThjSzlnR2d4aWdpdjNzem1qN0dsWF9KcUtWcDRsQnpJNzVhN0JzTVRCbUg3Q0VqeURDTWJxc3YxWmFydGZBS0VDVkZKanBTcHZfVXRYWGlpLWw?oc=5",
+    "fuente": "LaRepublica.co",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Justicia colombiana ordena medidas para garantizar sepultura digna de fallecidos sin familiares conocidos - Diario Constitucional",
+    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzNZMEVUNkpZN3dVLVFKOEdDcE11eGd3emxhNUlmQWRpMndRbFhQWkFzZHJSTkdjTHZhbkFhRXVraEZ4NHVpeXhCWVo2X1haM2djOGdQXzI4aDRjU09lZGFWdWhucENrX19Bbno1MEpsSUtEeTZaODdhQXpRaS1VUjVGT1E2QllQeDZraWh1N0ZveVBYdVkzRy05VFo0eG9rUVp6ZklmdGFmUl9pcXJBZjNvQ1AycDJEdDhNelp0MkJFcXZHd1VRWWxYR201czZvUWNxdGlGVGJVSS1JeFJFWUZzRkdVckd3Q2VFTw?oc=5",
+    "fuente": "Diario Constitucional",
+    "fecha": "2026-12-04",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Sentencia T-014 de 2026 de la Corte Constitucional prohíbe cualquier tipo de discriminacion a mujeres embarazadas en relacion laboral - Enfoque TeVe",
+    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWWF6NjBYWHF1bWtieHVQaVRtbzQ0d3lnZS1XNTZRcDZVbm9nVWpSc242WlVlazZfSlZuSlRCa0tqRFM0c0Zxd2FOZHhILXZUYlVWTHgzQl83VnM3a0hGN1haQmUzS0FiY09IUVZIaHVtMWEzYUt4a2tZU0VBd2ltdmN5NjI3TlJ4THZmVW1SV0o1ZUJpZkQzVURfUk1iOVpjZ0U5Z3ZzLXFnNHNhSkp1NkhDcTRsQTFOWjctNW1JbWgyVVoxQWUtZkdDb3pDRUphQTVEd1I5SEZfRFlSS00zZ2VrNmZiRmhJYk1JTVFWZ9IB9AFBVV95cUxNZmtJOXZERkY0RS14NGhzZW9HT1Z5MFZpUGl4cnVDLXdaMFduM2tIWXZHNVkxdlhSUEl5UzMyVkJFd09QR0ptMEVWMlh0QXUwNFV1V2tUMzlGWXgxRnh4dTVVSlJnZEZVVndPakt3eXdPNndkcG1WMVB1c2RDSk9XN2h0UFFQWVNQRkFYNi1ZUUNKNjQ0SUY0SnFYOV9Vek03S1JHQXMtaldPVWI2a0dsRVNmd0xmeDc1Z1M4RWh0c2syMWQxbklHZHRxb3N4NGpHdFh6YUxfbEswQmx3NmhHYkxDZTNRT1Z1Y1JIczVDY0h1YlhJ?oc=5",
+    "fuente": "Enfoque TeVe",
+    "fecha": "2026-12-05",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Juez le ordenó al embajador de Colombia ante la ONU Mauricio Gaona desbloquear a periodista: el fallo defiende la libertad de expresión, la libertad de prensa y la participación en el debate público - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQMm96NkJRWVNDcmw5QUxBcUpqUHlONTVZZDc1LXFIa3BZd2tHWnlsX0R5ai0tRXFBblNGRjFqbEtnTEZkTExiZUFyX3AyOUxsb1BxN2ktaDlRbS1iNFYtaU9vak4tdWdlMDlVcEhCZGxmbjIyUDBNV1Zqd2tzeTdKck4yUnk3Z3B2NTVmay1uQ1AzeFhEV3JqTnRxdnMzRlFzcTNSMnhESWtNaUhKQWx2a2RGRFdzZUhRWkNmaUNzcTZocW5aTURKa3MxYm5tU2haVXMzUGtLbDRWVDFzQkNvVVFZQURUYTlKV1pVczUtMzNmT1BvZ2hOaE40RDNlQ0pUZ1RDb0hqYzJrVFV6SGxkZ3hKSmItMWNmZF9Ya2JKRGtWQ09fM1VkVmZsYWJlMEd0eWtfTy10UTlfTlVPUmlLakF4VnlISVI3OGxuc3l3QTFfY3VsRURSb20xSHh2Z9IB-AJBVV95cUxQRWZ0WkNoaU11SWpuRTBXcWhQSkRQR1gxQjUtUGZnNzZScWp2Um9GSUc4VkJra0tZQWk1cDh5WVE5bXBWcHgxWkYza3lSZGpJZEdCT2dkLXQ1QkZxdG54T2VJVWNZc2gyMm91UTFzZlZTd3I0cWxsZHpmS1Y0anVxV2FrYzFxSDJ0dU1faWtwQ2hkbW1uVzB5RDduMHQ2RUZPQWVEQVJickVnc1NmSHphMEtXbEtiVVdJNlhOOFFVYjZ3cDMwNUR1OTlPcTlGQ2hPQTlhTklBRkdRMk5mdldDLUNUREw2SGx6UnFlQkt5TlBsVjh3U2pQd1RiV3hUZjZiNXBlcnQtcGpQSEliTjl4M3dCVjRfNFpWY0JUcms3eWxZdkdBbGRaVmxoUkVfZERvemsxSXotLTJ2ZTBSRDkyVDdTUU1qX004MkRwSWxoOFk3MHV1dHM5dWluNVJsQVNZR2JQdW1CUmpMcVc1dHFoQ2FTdDNjX3I4?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Tatiana Franko pidió disculpas a Derly Tangarife tras fallo de la Corte por entrevista en Vos Podés: ¿qué pasó? - Colombia.com",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcHBiWGs0a20wWWVSRmhQLXA0VWllRmFyd1MxdlJsVVhhSm9XOG9rSUEzNlByUjQwQlNSWVIyRjFWX21OYVNBVU1JUFpXS0RXaGFtRUpCN3U5UHJVUWZXUEl5bTlKMTJ3MjNQSUI5TFRuVWNnVURiRVpHeE1XenF2aE9mVTAwT3ZydVQ2eEgzS3NrcElLZHR4ck5UT09xN2FNc295S0FiZHpGc0xYakVmdHd2MHBDdC1MRDUyNWNoLU9ZbHBkZ2k0aEtPOTdmT1Jw?oc=5",
+    "fuente": "Colombia.com",
+    "fecha": "2026-12-02",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Puerto Antioquia, Colombia: fallo judicial exige consulta con comunidades afectadas por su construcción - Mundo Marítimo",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNUtrYWNoMFZqc0hndVhVdEJJcXVkaUNBbmk2elMzX3VDUHdvcG1sU014d2dWUnFnRGllLUdzNjBwUnZhZEFXcXNBdGRmZENJSDFDZmhaSjVmTkxyblMzSXlZNnI5ekRxNlc1bUo0cVFWOVZrSURNM2tNQktYeWpIUUYyXzJmT3NDNF9JMmlPUnBxdXJXaEtSalpWQm52V3l6b1BjY3hKeDlfSlRHb3R4WGI2YjVZODBUUVpqVU1aektYSlEwZ0I5MnFCMWpQUGdzbWxTdWpn?oc=5",
+    "fuente": "Mundo Marítimo",
+    "fecha": "2026-12-02",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte ordena reconocer la pensión de su padre a un hombre con discapacidad que dependía económicamente de él - Portafolio.co",
+    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMUFuc2szNEczSXdIQS04RWE2REJWZzdkUFRkVDZvZ1hUNVFoeVdnUFF2dGdKWVF5dVp6b2RxTkQyZnlFZ2taMVA0T2xNR1dIZWJMRzIwUktZOWtHVVdoenJSQjFjTmpFUkRGOW5qLWE0enVVbUlhLTh1Nm15WTVVNEc5SlBucHdzcG9XTHR0OVdKSzN1Rjd3RXNYNVgtTGZqempBWlNUR0J3cG9MamhlQ2diWGtWTnd4RjdQcUJvY1ozRDZNRzRXNkQ2RHRoVE9GY1cxc3NMU2RwSkRFeXA0bk0wRzk3SEJPbFFHMlFHSVlVbTdDWWfSAfYBQVVfeXFMTjFBbnNrMzRHM0l3SEEtOEVhNkRCVmc3ZFBUZFQ2b2dYVDVRaHlXZ1BRdnRnSllReXVaem9kcU5EMmZ5RWdrWjFQNE9sTUdXSGViTEcyMFJLWTlrR1VXaHpyUkIxY05qRVJERjluai1hNHp1VW1JYS04dTZteVk1VTRHOUpQbnB3c3BvV0x0dDlXSkszdUY3d0VzWDVYLUxmanpqQVpTVEdCd3BvTGpoZUNnYlhrVk53eEY3UHFCb2NaM0Q2TUc0VzZENkR0aFRPRmNXMXNzTFNkcEpERXlwNG5NMEc5N0hCT2xRRzJRR0lZVW03Q1ln?oc=5",
+    "fuente": "Portafolio.co",
+    "fecha": "2026-12-03",
+    "consulta": "Corte Constitucional sentencia"
+   }
+  ],
+  "Cláusula trampa (comercial)": [
+   {
+    "titular": "La SIC impuso multas por casi $19.000 millones y recibió más de 36.000 quejas de consumidores en un año - Portafolio.co",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3FrTWpIc1pyVlJJclJXUE1FSldpWF9HYUFvaVJlckZWellNc1NUdUNBdkhJR0k5dDRnWFJCMUJwNHdWSFNqRk9RbzV3bVVvVXZwMDFjRjA4ckw2SDFMNjJQOFR4NHVuVUEyMXFLTGJRY0h3YlZmUmRRWEZKZnR4UVVrNnJVbXh0SmZzTUQzRE1fMUpGZmdCSjh3dU53emR2SHRuWTBuamlNcW9aQXIyNjFRVFdqTEphZDUxU2dYaUw1Rm1Bck5OS1k0Z1NzbnI5bW9lNkgwbTctYzlTS3RVWHdDczg0czlp0gHuAUFVX3lxTFB0MFAxNm4teVJLd3hnS08yOURpOEowcV9yaGpBai05MVdrMXNBZkJWa0twWGdzYklqbXRXcTFfTTRtUktHWUpCUVZUVTVVNUNwTEVzWTVzWGhLUS0yZUp5TF9YVWROVmJRNWtiVWc4Y3RPZVdkcEdTUGZFT09Id296WnR1eUhOSERDQ1owWTA1TlhTQUhudXVZOXE0TElFUlJRbFk3Qk5mQmF3alZ0MUhhVVFrMTFzQ1IxOV9JZzcydHV0NXo0LTV0bG5MMmxiMDZtNVZUWkZLYjctM0dTSEEtZlhWUjJWSER2QTNrTlE?oc=5",
+    "fuente": "Portafolio.co",
+    "fecha": "2026-12-04",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Si llega a vender licor ilegal podría enfrentar hasta 12 años de prisión - Asuntos Legales",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDdPNHBWY0F1Sk9sYVFmX1JjMUx6anZnaFN4Zk9mb0xRdTJZUGo2MzVnSGZfVHJ2dHhEZ2FhdUpnbmtsWVVzcmxKa3FRQVBSR0hTbmdEUEVic1JEUEJhVHNVakh5ekVkYlFWU3FuLXpEN1pBZ2ZSOC02SGdrU3V5NVBULXNsT2EzMEhsLURaUUN4ZXFQaTFQd05zY1BFdlZzRjJ2azN4NFDSAagBQVVfeXFMTlo1T0IxM2otekY2a29NVVJGUWNGbXdJWkluNHB4Njk3SEozRnF2NVhCbms2ZkdHeDBxOG85UEtLbHdRZGNjeEdYcnlkaFJTLWNJd2FNWnEwT0xfZzRhd1drQmtKUEloalk0YmQtNkk2cC1ISEVNUUYwczlZc1dYckc0bEdsMVJLNXJDN1M2SWFxclhkTW1peERSUjJzSXBqalVhUDZ1U3Bx?oc=5",
+    "fuente": "Asuntos Legales",
+    "fecha": "2026-12-04",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "La SIC suspende del 20 de diciembre al 10 de enero los plazos de procesos de consumidores: pausa el servicio digital de esos casos - Mas Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92bU1JUUpxQ0ROaV9uUV9KWHlyUVZwTldvTmxZRHFITmFTMHdTeXg5WnBlcUxTMGc5Q2NTNmYxTnBZS3hOb3pUZFppZEQxTkFUUHczQ0FKQjc0UEVfMTZnSFYxd3Z6c3VPYi1jYWVWbHhnbWw5YVIw?oc=5",
+    "fuente": "Mas Colombia",
+    "fecha": "2026-12-05",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Supersociedades ya tiene fecha y hora para definir el futuro de los contratos de Canacol Energy en Colombia - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbEk2dnh4UFlfTTNjMEdIM0lfSDJFWFFkeDJvWGtiRGJGeHdPbEdVM2pLcW9OVUdjQWxrOXM2bHpGdXBoME8yVWhYWkJaVWx0QlllWkVpMmtmWFcwelNzSjlTYl8xVHhKeW9JNkxjVllFTmV2czBYUjF3bWFVUDl5OXh4Wi1QWlU3dDhjY3k5T1NHaXk2V1FFckJkNjUxaVVXOTZ2OGlBVjd2Wm1MQ3hHZW1vWkRBelJiZGpodzNILW5QUlZPOFN5WjFmd2tNLWd6SmdrX2d0dW9lam1iS251eUVJUUU3SXJ2c0l3SzdHLVVtRzE3dGhiWUU0cm84UmVHcTFzVQ?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-02",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "Supersociedades ya tiene fecha para definir el futuro de Canacol con los contratos de gas en Colombia - ELHERALDO.CO",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVUQ4UTVkR2JXcGI0T09rUjBLNnNBSkVBNUZtQ19EUEdYbzRPeVJSMy13SnZuOHZsdzJiY0oxLV9ma3IySm9FTXk3MnRzWmJHLTItdHlCWFhQUTR1ZU1vcmdfWlJhOHhfYzdvc0szUGt3ckw2ZVhUSUFyM2YyblFIdjNOZU9vMkQ3R3E2MXgycHMxTS1rdHM3YmpoSzE5Nng3Mk5xS2FGemJnVFp0cDU4bW1IdG9KZkJjTmg2ZWlEM21lS19lSExsRmJNcm55ejlmb2dGVnZndTNtLXl3X3dLbmRkSQ?oc=5",
+    "fuente": "ELHERALDO.CO",
+    "fecha": "2026-12-02",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "Canacol: Supersociedades decidirá si se pueden terminar 19 contratos de gas - El Espectador",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGRfUVZnWjRzRWhhZVNIbkRCNGpCLUZpV3VKcG9BUldINERLdV9fUFlXTFZka0lLQkJqUzQxV0EyRWJiUVVoVDV3X20zVC1fa2gxcHQtNkVhR3BSMnBPbGZqQVVabFRHd1RINXZoS0ZmREpDSFY2R2ltSTF6azRCT1NBdTZTVnZXZzdaMUdEbExGWF9yNFRBZFdWNW5CQk1VQS1rc1E2cG1jdzlzV0xiUnhxZlZzcEVXZEViTVd3QdIB0wFBVV95cUxOdnVLUkdBa1o4WDEtQW9XN2NJcHdKTFBtbXNidUJDRkJQZThUQkoyakJOMEdrZlg1SDZkbzQ1S1lZSGt1VHlwSENVejVhXzhKclF5ekNRVi01eGRhQ05lMnNtOVZhX1VuM0h5NVlxWk55U0VKeHdwcTlOdjRmSTNBSXI2RjlzUTFXMlJRTzR2SnFyOXM1TnBYUmlvQUVnWi04QnJqVm1GX0dRQmxmV3J0TGhKUHBycEtSaTBlT0NfNWhhWFJYRFloWjJrVTFuTEtCM09z?oc=5",
+    "fuente": "El Espectador",
+    "fecha": "2026-12-03",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "¿Se va Canacol Energy del país? Supersociedades fija audiencia para determinar si reconoce decisiones de Canadá - Portafolio.co",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdThlU3RmLVhHVXFRZGNONWk3c2JDdFU1dnF3a1hwZk1JT3dpMzFPenp6blVweDBrNmRPOWxZUWVwc25uaHZ3T1VxUktjTmJRa2ZoejZ3VTByelNUa1UxS3B1V0FQZlpkRmpGRENGSWZ1T3BTX0FrLW0wWXJfNTdPQkI2YkVEU0ZYRlBJSGJMaUJ6Y2pWQy10d2lhcWRZaXA1S3hKeHU4cG9UZGlwREFuNWREVFRtMmVMNURQUnBrSU9PSFI1a1JmVGhQVEdBNW9tRkxYeFgxY0s1VXY2Y1otc0k1RnDSAeoBQVVfeXFMUC14dmx6bW4wNXpEcF85OTNWVE9mdDd4d3B0MnZNazBfREZKNzJYN3lodXJ3Z0dnMHVPcWVYckkxbDFaWVRKVklncjBUS25NU05YY2xYVDRKLXdaamtJNjg3bDU0ZmtPZXcyNm1McElFaWJ0UDg1ZWVhUjhqcEtWM2NjNm1YR1FuQVlRSkh1QlFVME80YWk5QzhaNmVOeUdMUnRCSDVRQzZNMTdZTmRDVGV0QXlHNmM0NFNpaEtLUWRPRnJfbjFKRDViS1h5Z3dkSk43ZWdXSExsbWhlUnl2SnNrYWktcjVQanBR?oc=5",
+    "fuente": "Portafolio.co",
+    "fecha": "2026-12-02",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "SuperSociedades ordena posponer por tres meses elecciones de la Cámara de Comercio de Cartagena - revistametro.co",
+    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYV9PRGtyMVlyczZzUDhWRGEwdXp0WUpqcURQdmszRDhEZ3Rsa2FaNWJpZ1I3M0RkV1NrdlR2SEYtRjZHMFpGbXdvTmNabW1QalNpTks3a2xwa3dxNUMzMWcyVmcyUVJlX3dhaV9vaDdCbHh4Y3VWc2ttQmRtbC1Gb2ZxUFJEd2kzX1FHNUlJd092Qk1Sc0RCLTk3eWdOSnBLRkJFSDB3Yl9LVTMzQjhvZmdMczJCVlRCeTFhUGFOZktCakZCTFUzSndiRHFxYjl0Qm53SWM5S1VVWHc?oc=5",
+    "fuente": "revistametro.co",
+    "fecha": "2026-12-03",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "Supersociedades fija el 18 de diciembre para decidir si terminan 19 contratos de gas de Canacol en Colombia - IFM Noticias",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnNmZ0hwVlVqX3BhVmtubEJDWTdyNk9fa01hNUxEdlY3Wk5ydkxKSDlLejhyZnhHX3VpcXFjbC1neElsTmxrVFU1dDkwMzMtVlhpRUhyTWE0V0gwUzhHaDNUakxvaU1JV3JCMi11QjZHSXZuVFJlQXgzZGY1VWhkWmRkLVMzd2V6UVBIZDREM3NURkRUTEkzTUZuanVtMjJKZlZzMmZzSjRfbl9IMlYweUpZWXI?oc=5",
+    "fuente": "IFM Noticias",
+    "fecha": "2026-12-02",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "SuperSociedades aplazó para marzo de 2027 la elección de la Junta Directiva de la Cámara de Comercio - Caracol Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM2YyN21PVHBvRTg0SXB6RkNuaHBBSzA3V0E5TUpaNmZpYTBqV0tLRDhjZ1QteUxrTnM2azAxSHZtY0NVRUxhS3VXbVRQTmhuclBLdkh5WFgxTWtVMEtrMkJtOVNwQXpLLWdFYi01UzRxcGhsVklhYTV4X1F4NG9MVzQ2aDJwVk9MRjdEVVlrMDJKaDJ0b3duUVRLV0lwR2RBTEViT21WeVo1dy0tYkpidGRWbDhFRzEyUlNPbTM3Z3d5UkVLRE5hQmRLV3RFbDVNVFZDWXV0UVpEOVFoZmdLaU5HQnfSAeQBQVVfeXFMTjNmMjdtT1Rwb0U4NElwekZDbmhwQUswN1dBOU1KWjZmaWEwaldLS0Q4Y2dULXlMa05zNmswMUh2bWNDVUVMYUt1V21UUE5obnJQS3ZIeVhYMU1rVTBLazJCbTlTcEF6Sy1nRWItNVM0cXBobFZJYWE1eF9ReDRvTFc0NmgycFZPTEY3RFVZazAySmgydG93blFUS1dJcEdkQUxFYk9tVnlaNXctLWJKYnRkVmw4RUcxMlJTT20zN2d3eVJFS0ROYUJkS1d0RWw1TVRWQ1l1dFFaRDlRaGZnS2lOR0J3?oc=5",
+    "fuente": "Caracol Radio",
+    "fecha": "2026-12-03",
+    "consulta": "Supersociedades"
+   },
+   {
+    "titular": "Canacol: de gigante del gas a un problema de abastecimiento nacional - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlZoVDh2ek9velJaZEJ4UXZLaDRpMVA5Y1Z4LVpPNW5kNGowOTZyMjBRUXE0d1hOWUFDOEo0WkU4eVJoZXZ6OXVDWjJiMGpsNGRuT2U0Q2tXcjZhVmNvWEcxZDJrakVDVndtMHJUSm9ad2F1NS03QVF4MFl5ZnVUdmdYSUJWRDFwNzdqNXZYYmp2X3VsR0VuNnpPdjlvMkJJLUhpd1pGTUUtT2puaGZNSHByaHVPZ243QTRKamloLW9FMGUzbVo0U01PUlYtaTDSAc8BQVVfeXFMTTJWaFQ4dnpPb3pSWmRCeFF2S2g0aTFQOWNWeC1aTzVuZDRqMDk2cjIwUVFxNHdYTllBQzhKNFpFOHlSaGV2ejl1Q1oyYjBqbDRkbk9lNENrV3I2YVZjb1hHMWQya2pFQ1Z3bTByVEpvWndhdTUtN0FReDBZeWZ1VHZnWElCVkQxcDc3ajV2WGJqdl91bEdFbjZ6T3Y5bzJCSS1IaXdaRk1FLU9qbmhmTUhwcmh1T2duN0E0SmppaC1vRTBlM21aNFNNT1JWLWkw?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-05",
+    "consulta": "Supersociedades"
+   }
+  ],
+  "Aduana sin cuento (aduanero)": [
+   {
+    "titular": "Colombia enfrenta un creciente ingreso de mercancías importadas y contrabando. - HSB Noticias",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3VsYUR4S3ZSVVBQV18yLXd3aVBPNzJVM2F5Z29BbThyck9hLVlhR0ZGLVVuV01XNGxoeHpfbW94dHB0WmZVbU1LV20tWFNaTHFSTGZVR3piaUM5Xzk1YmI5WUktbnZCRks0c0dUUGxLZ2FUOER2Z1lWcFNRdzJFSzlXVVhsN2pneDBoaWZWUm1GSG15UHJLR2x1WGJZZnYybjBTN2RyS0M2UVZ4VWFj?oc=5",
+    "fuente": "HSB Noticias",
+    "fecha": "2026-12-03",
+    "consulta": "DIAN aduana importaciones"
+   },
+   {
+    "titular": "Colombia perdería $81,7 billones por evasión del IVA y renta en 2026, según estimaciones de la DIAN - 360 Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTl8zdG5CbmR5VTQ4VE5ISlBBb0JsLUlyUllxbFJkdmlCTjgzVzZ0aEpvMVBXenVxdThNZWZOc2RTZGM1MjZJVi1iR2c5Y2xpdHBzSmxFMTlmVGZibHNPWGhEYzNONzEyRmNzWmhmejRtblFWdWc?oc=5",
+    "fuente": "360 Radio",
+    "fecha": "2026-12-03",
+    "consulta": "DIAN aduana importaciones"
+   },
+   {
+    "titular": "Dólar en casas de cambio hoy, 5 de diciembre: precios de compra y venta en Colombia y Bogotá - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0liUmxJdE5DV3EydkhXZFpMbGpFQlpKUGtWZGxXR1hpZWx5MjZKcW9QM0pHWHNZYzctWFlCc0lTakhVTkRCTmVtbloxVWJIejdpTFQxMTJPb1BPeUl6UGw1LXpBOG5PR25wcWZUc3RPeHVseTBFOEI3NW5scWR6NWVOd2ZTcFEzRVpVSi1BTy1FdEZrQjBVVHRmWVV1RWh2eVB6SG9CVUhCUGl5RzV3X3lvNWtOTEZ4TTZKbnFVa1ZGSERjRW5ZT2FZb0NjN1Q4NkRON0ZUOFl2dmZuVDhJdzEtSzRjWTJY0gHuAUFVX3lxTE5iX0JadkxfY19zSEk3NUI3aDVQLWdub0NrcGdJUU9pZ2xtV09XTUJ1alF0MVBSREtSUG51LVZHMS1jZVVXaWVrajhBOTM1X09XMzRmRVVubTdtRGtSVE4tUHhrbHUzTF9QZ3MxN1QzcFhrLUJhV0RsSm9KbTU5WVBhZFotcDJEOUdYWFNmdFhuUjhjT3hFV3Nja0RlR3ZSalpGdlJ2M1o5a3BGSk1Vc1ByNFV1QzB2QklOY21IbUZDXzZOUExvWjRSOTJRSlp5OG1Gb1NfdjBJRGhkSVNkNW80U2lPaXBBXzhzNVY0ZGc?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-05",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Así quedarían las compras en Temu y Shein tras la reforma tributaria: proyecto de ley de rescate propone IVA a envíos de hasta 200 dólares - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVWs3cGZRZ1NKaUtuRFRpNDllZGRXLVM5Y3hYV0JuaHRpakRYcmRmclBxUjFOTTZHUFFHSS1ZdlotR0VOV19NaXIwdXZXNUEzR2VCbDdLMDJ2RE1VT3lORDNHR19Ydm9TaTlvZUwwYV9fdThlX2Z5NXlIR3JUQWlTY0tWZVB6aEM4YmtXYk4zTDhVazFPQkF6ZWdQTFpzZkk1Tk12cDJpR2FtVWxhQTlpd1g2cWg1SXpfRk1iWjhTem15VmpJM05BbmdUak5BLXk2ekVNN2IwUUFUQ3AxLThTbDBWcGpBeS15R3VSVlNvYTJRbDJ2dVZKY2ZjYkJxSUtOYWQyTUtYYkV1VGF5OENveVVBdTZIVFFLaXJiMVpYRDJDWDNtdXfSAasCQVVfeXFMTmU5a1ZwcU4tLTVmb1psMnRpQkJpdDkwZ1lWRmlSLVU1VTFMQlZ5Y2ZpZlVQaXZwUVVNX3lSbXZ4ZVRydFFpRmFUdGo3bkF2TnNuZFlFUFJNRVBQZksyU0g1dWNvWk9faHhZTjNvU3F4Tm9wcVhBZDBsdzlxeE9JbVBobHVROVl6bm1PTzRGVDhUUU0wcUM1Yy02YW5NOWVvYkYzMHNGb0p2Vmc3SXhUYkQ5ZjBQcXdmVi1BRUpZUHVBdkxyNWIwemt6MXFXcVA1Q2RwSkFwaDhaaXI2LXNwSTZQSzUxbUJkMVZlNDF3bml5c0tURlJZZ3RSMWttRHNxVkJBMVZLamNEeGpKR2l3RjdkQnNIc2xuU3FUUU1nbW5zdWdFLVdjNDRDbk0?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-03",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios - Actualícese",
+    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYXFVVDhmSjFaRjZvUExlcllFa1loX3EwNW8zUWtpMTUweG5HMGsySWNJU0JlNnBjVDFySHJPZVJCSGRCMkRjWUROTGNJNmFyTFJUaWJGeHVkQ3ZBTk9kY0EzSzFsOExYN1ZzeXlIODVienBn?oc=5",
+    "fuente": "Actualícese",
+    "fecha": "2026-12-05",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Aumento en el precio de la cerveza, Iva para los celulares y las compras por Temu: así afectará su bolsillo la Ley de Rescate Económico de Abelardo de la Espriella - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeTJJNVVJYVNFY1VLdFB5WFFULXN0N1ZjNlN5UDVoZEhvLUlydGZ3UEpUXzZSTjNzUUtHcFYyWW4yQldCdFdMbWtTeFhZdXBuZDF2STJGcG5JUFpDRlJjRm1kX2NvZDZtcnJ1ZTNLZXk5aWZkTG9uUzc0dXFnQUVOS3lqZHBMeTVBNW9zSGpjQWR0cWVBWXM3MzFTTmQyVUs1V1lZRllMQTYtSHBNYWRZY2JLMmk0M09QeUk0bnVTU2hDNWNCVV9zVk1Odm95bWZ3TG1pSW94R044a2hrbWM4QkFn0gH8AUFVX3lxTE5sRTFkRFpmbUJfMXlFUGNOb0N5N3E4aXd1dGQwWnhyczR2WHhhVDFqYjZYS2Q0cVZWdWZ0bWZ5ZXNyRDQzN1VrNUlDNFZVUnQxVHFjOUx3T2lTQk9tYVJlRmsxYW5BekFOUEpxZ2NPM2ZNeFNQRURUdnA1b0hQbjNta2RlZzBvNXVVQnJUYjZGbzVFeW5FdjM2Q3Jqa18xcDF1ZUNfZ085LW5wR3U4ckpvU2lnZmZKOU5teDVOLWlfQlNOV05RMUN3UllibHdaNzhPOEZvcHJ5enVsTnRqLUlpRE9WVWxYdTJaNUlRSmZKbVBMamxLdUREbldkSA?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-03",
+    "consulta": "DIAN compras internacionales"
+   }
+  ],
+  "El Estado te debe (administrativo)": [
+   {
+    "titular": "Consejo de Estado deja en firme la elección del senador Duvalier Sánchez Arango - Diario del Cauca",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU9HSHA1Y2dHVzZGX3dEZUVycUZVVVQ2VGs4TmR6RlExdkpLSnFGNWhDSGVtcm1BYmJlS3ZMekVxQWdGS0xUQmgtT2M0LXgwcF9OTDQ5UjZpWXJzSUJONkRCQ3VmalVHNm5Xa2N1b0dXTEc4MExxZ1JybFFwRDdrSm9Lb0hQQVVvT1lkMGJzQW1rNTJyd2hqSkppWUY3RHBZZU5Cd1JJVk1JaFloWGxUXzZOSGhPR0hfRXc?oc=5",
+    "fuente": "Diario del Cauca",
+    "fecha": "2026-12-05",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Las razones por las que no se cayó Lourdes Mateus - La Nación.com.co",
+    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdURCSzBhWUpHSFdlYkRLRDZnX2hRN1Zjb29YSGprd0JNV1hRdVdYbFFUT29ycVpDOURKT0JmZVpjNzhuZEsyVEE1ZGxqS1dyYUw4V2Uyb1pVSjhCTGs4dFFoVGcwU3pEeFZ4QV80eXA1ODJqYmlNYmlkSzI2bkpaRHpHSUM?oc=5",
+    "fuente": "La Nación.com.co",
+    "fecha": "2026-12-05",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Colombia: Consejo de Estado condena a organización comunitaria y a lideresa por ejercicio de la protesta contra Ecopetrol en el Meta - Business and Human Rights Centre",
+    "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNa2ZISEs0Z3JDRmRsZmxmelVRcWoybUliTTNOUldaM05mdzhfZDloUmdBbW1NY1RrdUk5N0dWZUt0bjg3eWhpaER3TkdiSDVwUUR4YUYweWQ0VjlVR0RtVF8wdGdGV01hTlVkNUtUN3JPcmlEM1FsQUVKdFczVUx5WFlRSEJtQVpDRG1pQlN1bzFOZ2lVM0paTGNhNG93N0k2bVp0MzBsVkFFblhPdk5QNUtQNFU3LTl2eFVNSHJHTzFFZkJOM1BTQVh0WVZqTEl0SWlUV2xJN0hrb0V1UjVYWXNmMEhVdGY1Q0MzMnB5TDBhSC1xMWpFbmF1WGNGLUV4WHJoX0ZWYTFOWFVqUTVsd0s3ZUFmVF9RYV93Qmx3R3FGS3IwUmc?oc=5",
+    "fuente": "Business and Human Rights Centre",
+    "fecha": "2026-12-04",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado negó demanda contra curules del Pacto Histórico en la Cámara por el Tolima - Caracol Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWJLZnUxYllzVVdUSmtaV1FIa3ZhbDlEOUZ0MkJkekhtZmdDbHJ1VnhjNXVWc29jZThIYTN3ZEdreXM5b1ZrU3hQU2RjOHRIVThsQ0Nkc0tYa2dnYm5IRDB5Y1BDeVZWU1NoSlp5SGF2QmMtRFpUeUtrUVdKSXRMVnA0MFlOWXJoSjJXZ29zcFl3M05feVk2OGpzV2FjYjlrbEY5VGNPeFlCbTFRX2RuVEJWUjlUeWtySWNfVDN6VjdoMEJCT1HSAdoBQVVfeXFMTUtTcnlmYzl5T0pZUjdNdzJDV3hObFVBcmV1X0M2dXZLclhxWnRvdE5jUGVWWXJIbzN1YnBMSHBJVkprcFB0NDlzTXM1RzlHUk1JV1FMaENhSm5HeGV2U05MUGpOV0NRekpFYjlwQlMxRnpZZGZPRUF2N19vQXBZTnUwbEZMYTZLRGFYa2toVi1ZUU5pNXNmQXhDY1NtVExsMndYRWl3QXNqcGtVTTFKaGRCV051UUhTYnkyWmZHdUZrVi04SkFTQ1I5NHJkQUlLYURjNnR4SmJoUFE?oc=5",
+    "fuente": "Caracol Radio",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "¡Es un hecho! Se conoce el fallo del Consejo de Estado que dejó en firme las curules de Marco Hincapié y Renzo García - Enfoque TeVe",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTTJMTzMzbXhSTlVCeGZfaElMZXJTNHp3NXA4TDBYSUZFdXdBZm1QQm5MeDY3eUVvUmRvZnJQU0FnZ0tVUFByc0toU0xael9TQ3BrVHF4dkptdFpGb2ZDbTRLQmhRNHN4Z1JOOGttR0pqNkRYZ3VFUU4wZHptTURwdkQxRmNOVkduNE91cnlhbUNKRjJ3dWpqajBBXy1pQTg0OEQ2enh3eFhnS2JQeURfc2Rlc0NUUUo0cVVCZ3hFOFlMU1ctMkJKVGJoQ2ZOTHktelREVS1LMNIB3AFBVV95cUxQVS1BT1ZfbmcyVWkwcmNGLTJPS0JNVmJtYUF5a3ZKblZtSHdXamdMN01rUHZSZ2Q1NXA1Nl9rbk9BS2FTOWtIWmU1eDg4bGtBRFRoZmsyNG93WmhBVndZX1J3RTAxS2pROUpqVHRHSTBZc1BWMzhmYmVxM3QzZEpZZ1lfYVBpR2hIeVRXMXFxcmFuVVQ5ZTBxZXh2QzZ1VUY3c3pVcUxFd2dCV2xBME5FT1ZMMXpwS0JtQlAzcTBGby1nNENrX2JDRjQyenlnaHFxQlA0THVQUTN6UkFk?oc=5",
+    "fuente": "Enfoque TeVe",
+    "fecha": "2026-12-05",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "CNE adjudica provisionalmente segunda curul afro a Ányela Guanga - La FM",
+    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjl0R2JFYm45ay1tcjc0U2xnWVNmUWpROGtGMFA2ei1FcERSZWtQS21VMWNuNzliZ3hDVUhJM3djQTZMVTlLT3Y0bC1oMFRrM0hkSGNZNDBfbWxGN2VfVjRFNDVVS1AtSHZJa1JrVUxOa3pKMGd3VTNkNmpWVS1iS0xlbHJmdlJvbjIxeGplU09xcUtXZHB0ajFmN1VyWGY0TlBHTjFoUnMwTzlmYkJfN1VkdmpEV211QjFqNkJzZ3RnM2gyWVhaRHBxLUdkUjVhMkd1eDNram1fdDjSAdsBQVVfeXFMTjAyTGllb3RuaXBqemhrcUhiWkFrZk94WVE2enFVbWptUXRtZE9sUU9lYmkwbWRJcUhBYkZYbXkyMWJfSWJrSjRZS2RQc0V0UGRLX2dLeTZmMHYzQkIxRTMxUzRfRVFkcjFURXhzbGgyUWpobFlsdHpfR0tnc3dyU3laZ05nRU5adFRTMUpBamVidm1fUGlFVThBdUNIRDRXOVNselBZN0NGR0RETkZDV2JGbW1iWWMtcVFyUldOUzRfbk1DWF91ZzNqcE4tdmt3eUtzNkhjSmlWZ2RF?oc=5",
+    "fuente": "La FM",
+    "fecha": "2026-12-02",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Cumbre del Petróleo y Gas - El Pilón",
+    "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vNnJiVy14RFZWSDhtMjU0cmhOSEtfMWdZRXA3WGh1cjVCX2J0SkdjWmRNRklNMXU1RE5PSEQ0ZEZpS1oyY2g4clVfbFlYV3FRY2VWTnhuSWROMmEtYWVYcXN3?oc=5",
+    "fuente": "El Pilón",
+    "fecha": "2026-12-05",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Esta es la sentencia del Consejo de Estado que declaró nulidad a rector apoyado por Juliana Guerrero - Minuto60",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTZWMUl6SmRDUEdsWHlfVlA4RXdBTzQwUlNDUVFJdVNKZmlKOXlQZXphR3ExMnhPRU1FdHlCYlBZS2w1TDc1ai1Nbjdhemh4MFd3UGdRUnhLblBPWmEyQnJuYi1JOHBURWFpanphQ3E0XzhZc0d2WllMZ3Jxa3E0MnlFTlN4elZtT1R5RTY3b1VlR2tDRktkR1BsRWlNb0VDeGlldzZ0MGJvUQ?oc=5",
+    "fuente": "Minuto60",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado deja en firme las curules de Marco Emilio Hincapié y Renzo García en la Cámara por el Tolima - Enfoque TeVe",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc2luc2wzay1qcmlyMFpidHNHQ2lRejZMRUN3ZWdjZ3JnUmlmQ3hDbTd6VklJS3AxZjgxYS1xV0J6Ni13NGlKY3QzX3I0UWtOZHl5SGxkYnFqQkhRakxCMWR5ZGRmWEJ2UEhSVlVHWmZIU1ZOQUxIdEpXQi14bTJvbFVUNW1rOFp5eEVkSU83YkhuaGMxdzk2SUlvdkMwR3kwVUtkd0hyRDhCVllqejRBbGhtckxua1ZRLUt2ZHl3cXRUNVpSUUlxVU5CaVlQMjRNOGlTMEJ30gHWAUFVX3lxTE9zaW5zbDNrLWpyaXIwWmJ0c0dDaVF6NkxFQ3dlZ2NncmdSaWZDeENtN3pWSUlLcDFmODFhLXFXQno2LXc0aUpjdDNfcjRRa05keXlIbGRicWpCSFFqTEIxZHlkZGZYQnZQSFJWVUdaZkhTVk5BTEh0SldCLXhtMm9sVVQ1bWs4Wnl4RWRJTzdiSG5oYzF3OTZJSW92QzBHeTBVS2R3SHJEOEJWWWp6NEFsaG1yTG5rVlEtS3ZkeXdxdFQ1WlJRSXFVTkJpWVAyNE04aVMwQnc?oc=5",
+    "fuente": "Enfoque TeVe",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado ratifica elección de Marco Emilio Hincapié y Renzo García como representantes por Tolima - Pulzo",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR0dxOURnZU52NHh3WDg5NXBUemZUUXJEb2F3b2gyWWFvb3Y0V0tHQmVFTHFIaEdzcEpUN1U3aUhxdC1vR0tPZndrNEhEOEMyaTIyVHdmMlBGR014VU43QUZXY05LWUs5cjVwZG5pUm9KWHV6bE5tTHJnVWlBa2xBR3FFT29HTGEtZmY5QjNFcTFVVVZpMXJpSDhJc1ItcHFjSmZseDNlb21CbnROWV8xc3dQQ1l5Z2VCeW5EQU1JZ1Brd9IBxwFBVV95cUxNSHNZMERUemswQkNzZEhkbURKZ3BNckQzZzM0RmlBLTlPUFF0UEJYU21tNURvMlhqNVdZQmlVVjUzZTNQUmhJVzNaalF1S2JjSkMzTENUbDhUblJza1lGUm9KdHpRaHhpTGRXb2lXR2hPX3QtUjUzOE5xQXgtSkE3YWtsN0hyX3BFM0hKMGwzaHdIcUdHT1FDMFBpelRLZmVWUFJSMFdZTFZoZlR4c0tScmpwTk1tMUI0V19JYnotdE5Nel8tRVNj?oc=5",
+    "fuente": "Pulzo",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Golpe a De la Espriella: Justicia colombiana lo obliga a retractarse de sus ataques contra los ateos y el wokismo - El Martutino",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1lQdWZWc2lBU2lQaWVrRWZBczVlbVBfZmV1dXRiNmxxWFpfZXptV1gwN24xdEdNVzhEVUw1TGoxUHdHaGhmU0dNN2pBeUR4OVI2OFc2T2V0andPX3BXWnVrbEhiTGk3bzFaV2hKMUV5eERUMjZmZzhBdWg0SnhaZFNoYjdVVjM3eGhRMGlhU3VOT1R0aDBfT1dYanZvVUFpbTZVelZBNGJJNlFDdmtfMkFSVXd5OFc0YmpLMXpsZURzX1FyY2c?oc=5",
+    "fuente": "El Martutino",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "¿Fallo del Consejo de Estado frente a secretarías del Congreso afecta a tolimenses? - Enfoque TeVe",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0Iwd3U3V185U2lUQ2hDd1FTT3B4NENhdWcxV3NRcXB5VnkyUGxsVl9wY1lGaXptRndiaTNEVkxXM0RiODR1UE1WaUlpb041NmpPNElhcWZudGx0dzI0V05jVmx2Wmo1aU1ZanRGd3RJa0d5UUxUQVVyS282NmJQbW1zLW4wOGU4X1FTeHZCZmxzRDR1WWFTejZvUTJjT0JsUW1UR3BsbzBCQdIBrwFBVV95cUxNNEp3VERqWHZmaEZTZG1ZcTFweVRCcGFQdlphXzlsbG1xenB2TU9jNFF4NGNxSGJvSEF2dUpPaWtFYURfUXdkaTl0dzJPeGNfUFZLczcyVzRFNURFYUFOdDVSTFpjUDh3ekRUa0J2akJyelJpYW5KbVZRUkNRcFRfNm5mdkI0S21vQTVGU09qYkFjcEZhWHhycHdXRExiN3l4OE55X1l2aDlkX1VxSjEw?oc=5",
+    "fuente": "Enfoque TeVe",
+    "fecha": "2026-12-03",
+    "consulta": "Consejo de Estado fallo"
+   }
+  ],
+  "Mito civil (civil)": [
+   {
+    "titular": "Asamblea aprueba reformas a la Ley de Inquilinato estos son los cambios para propietarios e inquilin… - ElOriente.com",
+    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQkwxeFJiSkk5SzBGNjZ4aW5FcHA5Z0FSbUZCLURzVkp3ZXA3VUE3VDZVYnJPYnpRQnh3bmtmQlExcWtCaXdoOVN5TTBuNEl1eXNjTmJzOThSYmxqTTExZUpYNmFWVHloRUJMVUttcFR1ekhvdzVVVVRTNWt3LWNKMUlzeHVjNWY2S0ZkWWZnU0V4WVpoUEs2emR2UWRhTzZVcGVYTzQ0MkwtcWxDRDI5b3gtYjFHdEFKaExCRm9OcExrZ2xvaV9FeTNGa05nRlRwVUo0cnMyajY5UHM?oc=5",
+    "fuente": "ElOriente.com",
+    "fecha": "2026-12-04",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Si vives de alquiler: la prórroga de hasta dos años y el tope del 2% siguen vigentes aunque el PP quiera derogar el decreto - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNS16cmVxb1EtdGxHQ3pXYXo1UTdtSjZENHNsYkFLd1dHUkFEazRUUnNaVC1NeFRaVEx5X2x3RmI0NzZTN1o3VDBNR1diNUZVN0hESXlQX3o2dzBGS0wwTXBGT1hXdU1fRDUyWkEzYnR5R1ZybVVINXo1Sl9lN29mQ1Fjb1paV1phSDlNeGpGaFBNMDlGazRfYlNSOEVSbW42OG5Eb3ItRlNPWkhVcnJ0U0tmd25oMkxIazNOY0FSR0FwbDhaS283Tm8wQ1hiNzJPSFRVaEU0WExZd25RUTQwbEVnUDBlTV9QeE1tSnBSLTZtaC05b0VF0gGSAkFVX3lxTE9HbGhOaDBpOVNlNTF4M0ZxZFBhS252Q213YWRyS2hyWlF5Njc1c3BraUFTcUNveS1JdW11N215VjNDTmwybWRNYTVTYTlxVjJSRW52N3pOZjZNSUdZRFBFZFdBYWdKSExiVGNfNVQza1VZZ0pqdjdUaU9SYVZpOXllcnFqc1c4a09oQmMzekJUM3BJUjFHVldFdGRjbDZ6cV8wUjFSbll2ZTBWdG92MEJPdS0xM3NjdF90OWExdUdoWGtMcHB2MWpnS2pDMS1hdjF4ZmtRUjlLV0RsdHlFTGJta1BWOGRzdXJfQUd5YTVxTUoyTEY4OUJqeGJjU3BaM2h6aXNNV2c0SWE1TkFaSzFjMnc?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-04",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Reforma a la Ley de Inquilinato: 10 cambios que están relacionados con el bolsillo de propietarios e inquilinos - Diario La Hora",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPczRqTkFaZ2FpVjg5V3piRmFheS1BcVFTNVhVemZEYWdTZHdtZnIwLVNKNUo0aXUtSzRNMnFYOFhSZWw1Ym5SdjlXR1ZqZzVyZFRzNHdCVWZ3aGhKRU1wOXg1NHNiUXdWZ1JBcnNoZkRSbU9EcngxYUZpU2JIalY2WjZPczRzOVlDYVRJcEVxX0pBUmhTa0FlN1hOWGVhSVZ6N20za01EMGt1a3JqMGttYXgxZGZESUkxbjFGem5YalY3VjZaOTRyZ1NuUS1YX0otb0stOWNVdjRZa2c1NXpoU3FVQVZJNllDYS1LTElXYWQ4Q3B1Ukxz?oc=5",
+    "fuente": "Diario La Hora",
+    "fecha": "2026-12-02",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Asamblea aprueba la reforma a la Ley de Inquilinato: ¿qué cambia para los arriendos? - Diario Extra",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3Q1SGc5Q0YtVlZvSHBHNE9NUGpqQ1Y4b0k2UVlpNGstdWtELS1nOUliZ2ZxME1JSVE4QWp0THVGNklUN01VQks0cUQxNlhyV3E3MjlnZHRWR3NaWU91eHVRSmdURUFia2lhemU3Nmg5Mm84T3plWU5xVm9yZVVyUmVNb25DVV9lQnQ4Q1BPLTVaUnBKcURLV005R3lqRzd1ZU01OURvSkRweUnSAbABQVVfeXFMUGNfYTdWMUppbzFkazlhMUotUGU3TFhCM2ZFcUhhVFlCZWQ3b043RG42RjFxRElBMG5kcDJ3RFhqX2RUNGFzd3pfS3Y4M3NmNXgxZHN4cllvSk9EWkRDXy1LMkNYMjBadm4zRVJ5OHJzeUtWYUIzVV9taTBCWUpLVUNNUXRvcVRFT01fSlM3RmlZcDZnTk8wVGFtbFdzYXNvVHV4TUcxWmU5cmphM2ttWHo?oc=5",
+    "fuente": "Diario Extra",
+    "fecha": "2026-12-02",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Un fondo de inversión echa en Barcelona a un inquilino de renta antigua por tener una casa con jardín en otro pueblo, aunque solo fuera para cuidar a su mujer - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQWk9hQ2FDMFhacmxueEtNUkNpek9xYVVzSnB4MXl5bVBTcV9XVThZOW00R3VoSi03NldTRFZBS0hIeHFfX0JlR1FKa3N1R2JlcWNHN0pvNjlnVjdFblJac0Rrc1F6Wl91Wk8ySUh1TU1DRHI4NEdjUG1kMVMtNjVXNVVVcUhiUGN4QmR3SENTRUt6N284a2ctUXg0ZFQtdHFaRGpPcXhZSmdlN251VFMyNXF3bjIyNUZUV1hUXzhVel8xLWdPeHdwM3BGcm5KZ01pOGE2VjNFYzBCa09XaExjWm1NclQ3LWppa2VOMk81aWtqUzdTd3hQREFWNXd0VTNjQ2VQYmFoMjlwZ0NQSWVfMGpmMTNhdFBUeXZ3Y1lMMlhhS2xJSUZN0gHCAkFVX3lxTE9QdlBiUXBVbnB6ejlPdkZyVUpPTS1TUnY3c2lzRGRNbW50Y1VneGRnUW1KVXJlS01uTVpvaHgzTlNHeGxKdkNTLU4yOXY1LWhBQ1J1bnZuOGJoNnRwN0JpUEIyRFdEV1JiVVJ4cGVwaFVUdm1kbVBpR1E0Y21sbExRUk14Y01ONmRyQm1tbmpEZFRCRU1hSnE3VDcxLVV5ZEN5dDJZNEloMWFxU1NHTFluOUg5amFuTjNIMlUyMmxkU2JQQ0FYQ3lYREF6amZJbDJOM2tmTTJCTktLMENpaHIxd1dRczQ4ZkgzMmd2dy1pRE1VLTBPbXQxajFjLWNhTkhtVktxMmtEQ0MyempJeHlETlpSaDM3VWQ5N2laS0I2RThlVVU1WDJyYXloSkpaVFFXRE9mWEJWWVQ0STBJeW5uWlE?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-03",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "ADN y Correísmo aprueban reformas a la Ley de Inquilinato - Ecuavisa",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUREaWtfQXlwejY0VmxxUnNseUhacmt2ODJkYXg5dU9ZcVdFZFVPQVJjOGpmb2ZnLWRDUEpPODB4R2d0WFlhaHE0U3FEYzRIckFZbWE4bzg1WEc4QzhNdnlHY3ktRW5YdVcxR19NTzFUWk1JTG44WF83SU1EOUk3M3VrMGZtNkRKLWtoRTJXUEdrM18wMFY4TXBkQlEySlBzX3fSAacBQVVfeXFMTVdvUmprOXlBaGQ4NUtIczY5a29mS04zSl9lRkZheGRoMk1UY0toTUFJV3l0M2lFOG1sWW9XN21HYnh5WFNPTExPSXB4Sy1zRUJxdnJNbTFfaXlFNzZYVndoSEdtU2ducHUyZmlkRWttQUkwcTRxNzFDMWZCZ0ZrVHdGRHpoSVR0T1JGMTZtdmM1M1RjbFN2RGlGMTFHWW5kR2l4OE11cDQ?oc=5",
+    "fuente": "Ecuavisa",
+    "fecha": "2026-12-02",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "¿En cuánto tiempo deberán devolverte la garantía de arriendo con la nueva Ley de Inquilinato? - Metro Ecuador",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaTd2Mk5xMHFIRTQwQmU5WlAwdlhJc3RKT3lSRms3bDRMcU81bHk3WkFpbzk2aDN0NGRkdlNOYzJ3RnpKU0wyVWFIVjdCdlpIcEdOMXdxemRQRWM4T3NFM1liUlFDXzgzeGNDWjZuMGE0d0wzNmNqbzB6TDQ1WlJxU1JfYU11V3loYWEwSFlBVkNMQWpJdU5OeWFXaV85aDN2UC00R014WG5XMUc5QUl0bTZVM0kxSE5KUWxwa1pRQ2t2UEF6RHpDUk5RanZsbUNRZ2t1VFIwdXhQYk5G?oc=5",
+    "fuente": "Metro Ecuador",
+    "fecha": "2026-12-02",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Asamblea aprueba reformas a la Ley de Inquilinato en Ecuador, estos son los principales cambios - Metro Ecuador",
+    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeTVaNE5wM2owS0lQT3hxMlBlSkNIeTBiUWlXV1ZfMmNtVUVYYXF2ZTFoZEVnQzBNNjF5TUxyVnFSRW4wMlRmQXhDT3hBRTRlWWJmb2xSVlYycFRmbVRmeWNibWc5LTJrZ1liN3pyM2pNWUdOTjJ4VW03NzdBczdLUHFyMjJwdWQ0U0VyU080NzFtTmhIS3YxamZSME9CLWdfVnRBMzhsZHp2dmdoS2Q1aExrNzBqM2piSXlqUXhncE1vRjR2NldYZWRnQXo5b1JUMklkTXl5UXZ4THZVNUhrdA?oc=5",
+    "fuente": "Metro Ecuador",
+    "fecha": "2026-12-02",
+    "consulta": "arrendamiento inquilinos ley"
+   }
+  ]
+ },
+ "alertas_conflicto": [
+  {
+   "titular": "Consejo de Estado tumbó los decretos de Petro que prohibían exportar carbón a Israel: esto se sabe - Minuto60",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkJmZlc0Q0pGUkIwX1JLYkhweWRDYzZIZVh5R243NTA3STBTVHdKcUFZbG9iVVpRYlBEZ3ppRVBlSGdmdkdSMmxyTjRoQ1Q1aHdTREo3UjNiRV9GQnZYalBwWTZVYlFxQTZENDVOTUVtODFKZHlUTC1ScTFPeWVMMXQ5TFFLZFhyMVh5ekZieTJ4OFk4MXlnZg?oc=5",
+   "fuente": "Minuto60",
+   "fecha": "2026-12-05",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado anuló los decretos del Gobierno Petro que prohibían exportar carbón a Israel: esto determinó - Infobae",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUEptZDF5bkxKRk5tZzBueDdpR3hjSlVoSDZ6ZS1rNU1NSE1wcE0zazBzWmMxTVh5T3JxSTllalFrOTh4U0VKczJOMkZURWx2WkZJOFh3V2FsTVFCd1JJQ0ZwSHFZUHpQSHR0TWFibW9PZzVRTTA4WFc1NjVOVm1md3VvckEwYWxWOEk1eFFyU2RKelA0WEFoNUcyR2RTQW5VZDRUZE5mSmgyV0k2YXNmd1N6bWZpaFRLdVd0aUJUYjFKRDduNUc2U3ZremhWSGg0OGJoc3lEaFpyTkF3SG12U2c2RmdqS3I3blHSAYQCQVVfeXFMTTgycnl3aE1fMzhpeVNhbXVjMm40WVcwWlQ4UE1Bbm9TSGNwbmhfd0lTcjQ3a1RaMzFRdzUtTGt5QlQ1LUp3b3BuRFlybjl6NW04MVJSZF9XX0M1bWFGRkxyOXJ3dFN0MHE0WVNVT2RFalQwd19rTGY4amllLUozMWpUOVRSRHNnMGlkUnVXMTdTbG5OSW1NX1lYdEtLUkE5MW9yaXJPN0h0QXVQMlhGLTk4TlViZ3lkQTk1aERkZjNqaWpSN3ROMXlKNDd2Z29SYzRUdWdDa2ZqdGhpRWxta3hfaDVMdXliU19CMk9NT3E0bl9Yalo3M2tKbHRwSE1XeGlHcHE?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado anula los decretos de Petro que vetaron el carbón a Israel y respalda el giro comercial del Gobierno De la Espriella - IFM Noticias",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMG1YaVBlX3NqM0EtenR2eEZ5NERwd0NkY2k0NnJLa2d3c0NhanJac0M5QVlvZTdOMjFpS2RXYlJnSE1FeDdvVWNuVW83OGtVUVJmdm1ueWZUQi02SFJxX21MZ2EwRGJjb0xJZWE3YXMxVVdDbjBpcV9mMU9laTJzN0xsbkU5STlqU2RnTWVGVXpJMF9ta1IzQkQzX0VJS0hYMmdqUXFsVG16eHN4djgyNjlBUU8?oc=5",
+   "fuente": "IFM Noticias",
+   "fecha": "2026-12-05",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado anula decretos del gobierno Petro que prohibían la exportación de carbón a Israel por exceder facultades y violar tratados - Pulzo",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzN2aHpZV3RBQy1VZVlEdDNXY2N1cTJ5OHNIWjktN054MlFsamU4RGRjVHczWmluZFBuYkU0TWlCVkhxQU1kemhoV0FtNm1LNl8zcU84bGJ4YmZ2ZVlSRElvQ0J0R2wzTU56T0ZqMy1MOC16RklJTWR3Ul9uUEM0TFRqeWxmVXBQbW4tMjNIVkItYUl3VFdNSjByaHBBbDZaOF9GdGlUN2lTNlFJcnphLUdHS0Fxb3ZFVE5VZjRGTDJ5WE9aY1pVLdIByAFBVV95cUxNQzN2aHpZV3RBQy1VZVlEdDNXY2N1cTJ5OHNIWjktN054MlFsamU4RGRjVHczWmluZFBuYkU0TWlCVkhxQU1kemhoV0FtNm1LNl8zcU84bGJ4YmZ2ZVlSRElvQ0J0R2wzTU56T0ZqMy1MOC16RklJTWR3Ul9uUEM0TFRqeWxmVXBQbW4tMjNIVkItYUl3VFdNSjByaHBBbDZaOF9GdGlUN2lTNlFJcnphLUdHS0Fxb3ZFVE5VZjRGTDJ5WE9aY1pVLQ?oc=5",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-05",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "¡Otro portazo judicial a la minería en La Colosa! Consejo de Estado confirmó negativa de medidas cautelares contra el proyecto en Cajamarca - Emisora Ondas de Ibagué",
+   "enlace": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQy1WbGdlbi1QbW9zb1R0NG1tVE5RdWhNMnJ1dDFqYzZub0NiTjc2RFJIeUI5STdEX1d5VUtWU2lJcnlwUGlrTUxMVG5DWWYtVDFySVl0Ync1M0tFMU9LY2MtQnBHTHRZMUxndWp2SnlZVkVJTmgxaVc3MTIxdS1JZHlyV2d3cWZaUGJtWkpYOWV2QlhDVlV0ZkJXX0xCM2JvOTgwUlRYV096M0VCSFBveEVzeHpzZjNqU1JPMU9hQ1d0NjhpWXgwaDFLZG1wZ000MG9vTnZoMFVWbFJhdTJYMnhWdHpET3JidUZFRE1mQ3FyM21SVzRHU0hCSWhMN01sQV9YOEctT0xhWlhOOFRDOTJfd3JoSDNpMnY1LU5hYUJfZWthMms5dTRxaURyc2s?oc=5",
+   "fuente": "Emisora Ondas de Ibagué",
+   "fecha": "2026-12-04",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado frena pretensiones de Mineros Tolima sobre La Colosa - Enfoque TeVe",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVpaZEM1SWViYWdjR0YweHRtY1dSVXg2b3p1QmZNdWo2UWc4RDhyMXlPWV9DLTNiSHF5MTBIZkJWdVhwOFFOQUhIMnRTNE5zWWk2bnNQcHB1MEYwZUFGZmpYZ21wSFlxTTcxNzZtYlFzQ3hvMVNHUy1kNFNJNDg0U1NLdnNGSTBnaW1LclpLeVRwSU9ZbDRPME5Lc9IBoAFBVV95cUxQODRqYU5HaVNaRXpiNUJJUFlUb0RDSjNTckRRd1NBdHRseHpQTW9aeHRmZ1NXd2R5OFZfWmh6a0JwQkV5bFNDeU15eTV3eWRVbFluM1E0em8zVUxGSnFOYXNmT1JCVVJnSFVJNXNaOWRmTnBXTnVFUTVZbmVYSkxGWVpVcFBRYk9JaW00NVIweHVZQnB5TkE1Mkd3ZGpTTzlO?oc=5",
+   "fuente": "Enfoque TeVe",
+   "fecha": "2026-12-05",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado tumbó los decretos de Petro que prohibían vender carbón a Israel - río noticias",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHI1RXA1ZWx6RlZKYUQ1SzRHSjR3bGt4bTFRdDVFczhFQmp3VlNaV0x0U0lNMmNXSk94NjlCNmpod0pyWGdyZjVXQV9mTnd0MHhHSkduMDhnMTZrV1pVQjdEbVB5bEtIVFd2WVlmZmhwOUNLWHpwdlpqSnRHZ3g0aXBUVlp5Y29lT19SQVhOZjBJVEU1SktZN0dBMjFGU3hrck41Wk5yV084QdIBrwFBVV95cUxOT0dNQk9ib1hDOEFvYndqb2VVcDloc3RNWGg5VkVGOFpJZmtaeDBhV2FLUUl3ZnpkQlBWUnVkNkhtX3VYWkdYMnlnYmFDMU9LWXMxaUpfY29tWGZ6OGFjdV91UF95Y1FzckNXVHQ1MDYwMmFWOTlQR1l6LUFUWjNEQ0thZHpYVE5sVllrb0pER0hWNG9aVFk2ajdWZFRXQ0h6RnZxZEsxYmtzSUhlYVdF?oc=5",
+   "fuente": "río noticias",
+   "fecha": "2026-12-05",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado anuló los decretos que prohibían exportar carbón colombiano a Israel - Seguimiento.co",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb3hwN1k2c2JlRHc5TFZJX3hIQjRNM2d1cUoyZFU4NGtLd29zMHVlMkFzdmNsS1pyb1lOREV3TlZIN2F0cWpTc19pNWNwdk1HQ2VlU2tuQ2J1TGhwVVFiMXJIaXB4bFZ2WTFDTEF4QUREY0RZV1Zzeng4RmVtUnpKZjZmYUJSS0FGS2VSYkVOSjJyMFhJWmswcFJSX255VEdPbENMZUtLUFFNVU9KNU5pNUVYWFMxZ2xDcnk1elo5MWtjNmRpYUtkZA?oc=5",
+   "fuente": "Seguimiento.co",
+   "fecha": "2026-12-04",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  },
+  {
+   "titular": "Consejo de Estado anula decretos del Gobierno Petro sobre exportación de carbón a Israel - Uruguay Al Día",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlNsQUI1QkwxMHFGQ0x2Vnp2d3VwSU5QdGpfSmQ0M1g0V00yZkxBcDBfWS1IaFcyRll4NE9yN1pNNHZ6ckdKZXhQalpucU5rWWltY09pdDktWWpiREZBdmRfVVVDbVRVRmREeTJPRU4xd1RuSmM3TElxOVNTUEFaTVpLdVBiNzFmZlB3eHgwdDlIalhfd3pBeGxYdFpPWXJzV1dmRVJ1TjZ6YzZLZUtqVW1pTWVVc1lR?oc=5",
+   "fuente": "Uruguay Al Día",
+   "fecha": "2026-12-04",
+   "serie": "El Estado te debe (administrativo)",
+   "motivo": "posible conflicto de interés"
+  }
+ ],
+ "errores": []
+}
