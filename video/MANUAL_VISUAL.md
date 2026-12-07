@@ -82,11 +82,11 @@ En la marca se hace con la paleta propia (azul tinta, marfil, rojo lacre) y poco
 
 ## 9. Mascota (sticker)
 
-Versión caricatura de Juan Camilo (gorra azul, barba, camisa gris). Es apoyo de marca, no presentador:
+Versión caricatura de Juan Camilo como abogado: sin gorra, barba canosa, traje azul oscuro, camisa celeste, corbata roja y pañuelo blanco, saludando, con borde marfil de sticker. Elegida por Juan Camilo el 6-dic-2026 (Higgsfield, Nano Banana 2.1, a partir de su foto). Es apoyo de marca, no presentador:
 
 - **Sí:** sticker de cierre de reels (1,5 s, "Sígueme para más"), lámina de cierre de carruseles, historias y stickers de respuesta.
 - **No:** presentar reels completos ni explicar normas. La autoridad la pone Juan Camilo real.
 - **Licencia:** la animación de prueba del 6-dic-2026 tiene marca de agua de Veo y no se publica. La mascota se genera con el plan de pago de Higgsfield.
 - **Sin texto generado por el modelo:** la gorra va lisa; si lleva @hablaelderecho, lo pone el robot o el editor.
 - **Archivo:** PNG con fondo transparente en `video/marca/sticker.png` (mínimo 800 px). Si existe, `render_voz.py` lo usa en el cierre y `render_carrusel.py` en la lámina final; si no existe, no pasa nada.
-- **Instrucción para Higgsfield (imagen):** "Cartoon mascot sticker of a friendly Colombian lawyer in his late 30s, short dark brown hair, full trimmed beard with mustache, warm smile, wearing a plain royal-blue baseball cap with no text or logo and a charcoal henley shirt. Waist-up, three-quarter view, waving with one hand. Clean bold outlines, flat warm colors, soft shading, 2D animation style. Isolated on a plain white background, no text, no watermark." Usar la foto de referencia de Juan Camilo para el parecido y quitar el fondo antes de guardarlo.
+- **Instrucción para Higgsfield (imagen), si hay que rehacerla:** con `video/marca/cara.jpg` como referencia, "Cartoon mascot of the man in the reference photo, short dark brown hair with receding hairline and no hat, full trimmed salt-and-pepper beard with mustache, warm smile, dark navy suit, light blue dress shirt, deep red tie, small white pocket square. Waist-up, three-quarter view, waving with one hand. Clean bold outlines, flat warm colors, soft shading, 2D animation style. Isolated on a plain white background, no text, no watermark." Luego se quita el fondo blanco y se le pone el borde marfil.
