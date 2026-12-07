@@ -467,6 +467,9 @@ def main():
         if foto is not None and not en_cierre:
             img = poner_cara(img, foto, t, handle_w)
         if en_cierre:
+            if modo_avatar:  # oscurece el video para que la mascota y el texto se lean limpios
+                pc = min(1.0, (t - (total - CIERRE)) / 0.3)
+                img = Image.blend(img, Image.new("RGB", (W, H), INK), 0.82 * pc)
             cierre_mascota(img, st, (t - (total - CIERRE)) / CIERRE)
         if activo and not en_cierre:
             img = golpe(img, (t - activo[0][1] + 0.08) / 0.22)
