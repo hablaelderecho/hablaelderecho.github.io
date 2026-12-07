@@ -1,0 +1,42 @@
+name: Traer archivos
+
+# Descarga archivos externos (p. ej. resultados de Higgsfield) al repositorio.
+# Entrada: líneas "URL RUTA" separadas por punto y coma.
+on:
+  workflow_dispatch:
+    inputs:
+      archivos:
+        description: "URL RUTA; URL RUTA; ..."
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-escritura
+  cancel-in-progress: false
+
+jobs:
+  traer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar
+        env:
+          ARCHIVOS: ${{ github.event.inputs.archivos }}
+        run: |
+          echo "$ARCHIVOS" | tr ';' '\n' | while read -r url ruta; do
+            [ -z "$url" ] && continue
+            case "$url" in https://*) ;; *) echo "URL no válida: $url"; exit 1;; esac
+            case "$ruta" in redes/*|video/*) ;; *) echo "Ruta no permitida: $ruta"; exit 1;; esac
+            mkdir -p "$(dirname "$ruta")"
+            curl -sSfL "$url" -o "$ruta"
+            echo "OK $ruta"
+          done
+      - name: Guardar
+        run: |
+          git config user.name hablaelderecho-bot && git config user.email hablaelderecho-bot@users.noreply.github.com
+          git add -A redes video
+          git diff --cached --quiet && exit 0
+          git commit -qm "Archivos traídos $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
