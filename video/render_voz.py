@@ -471,8 +471,7 @@ def main():
                 pc = min(1.0, (t - (total - CIERRE)) / 0.3)
                 img = Image.blend(img, Image.new("RGB", (W, H), INK), 0.82 * pc)
             cierre_mascota(img, st, (t - (total - CIERRE)) / CIERRE)
-        if activo and not en_cierre:
-            img = golpe(img, (t - activo[0][1] + 0.08) / 0.22)
+        # Sin zoom de pantalla completa: hacía saltar titular, firma y video cada bloque (reel del 7-dic).
         proc.stdin.write(img.tobytes())
     proc.stdin.close()
     proc.wait()
