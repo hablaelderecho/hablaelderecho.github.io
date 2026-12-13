@@ -92,6 +92,7 @@
  "fondo_opciones": {
   "escritorio": 0.75,
   "brillo": 0.86,
-  "calidez": 1.05
+  "calidez": 1.05,
+  "subir": 160
  }
 }

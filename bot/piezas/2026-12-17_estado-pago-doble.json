@@ -92,6 +92,7 @@
  "fondo": "video/base/fondos/estudio_estanteria.jpg",
  "fondo_opciones": {
   "brillo": 0.88,
-  "calidez": 1.04
+  "calidez": 1.04,
+  "subir": 260
  }
 }

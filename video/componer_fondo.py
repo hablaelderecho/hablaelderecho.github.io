@@ -6,7 +6,7 @@ por delante (escritorio). Conserva el audio del video de entrada.
 
 Uso:
   python video/componer_fondo.py ENTRADA.mp4 FONDO.jpg SALIDA.mp4 [--escritorio 0.75]
-        [--blur 14] [--brillo 1.0] [--calidez 1.0] [--prueba 5]
+        [--blur 14] [--brillo 1.0] [--calidez 1.0] [--subir 0] [--prueba 5]
 
 Requiere: pip install "rembg[cpu]" opencv-python-headless numpy
 """
@@ -32,6 +32,8 @@ def main():
     ap.add_argument("--brillo", type=float, default=1.0)
     ap.add_argument("--calidez", type=float, default=1.0, help=">1 más cálido")
     ap.add_argument("--prueba", type=float, default=None, help="solo los primeros N segundos")
+    ap.add_argument("--subir", type=int, default=0,
+                    help="sube a la persona N píxeles (máx. 300: el reel recorta 300 abajo)")
     a = ap.parse_args()
 
     W, H, fps = info(a.entrada)
@@ -66,6 +68,10 @@ def main():
             break
         f = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
         m = np.asarray(remove(f, session=ses, only_mask=True)).astype(np.float32) / 255.0
+        if a.subir:
+            n_ = min(a.subir, 300)
+            f = np.concatenate([f[n_:], np.repeat(f[-1:], n_, axis=0)])
+            m = np.concatenate([m[n_:], np.repeat(m[-1:], n_, axis=0)])
         m = cv2.erode(m, k, iterations=1)                # quita el halo de la pared
         if prev is not None:
             m = 0.75 * m + 0.25 * prev                    # menos parpadeo en los bordes
