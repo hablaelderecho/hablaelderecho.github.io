@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-17_estado-pago-doble",
+ "publicar_en": "2026-12-17T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 13-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "Si pagaste dos veces el mismo impuesto, o uno que no debías, esa plata se puede recuperar. En impuestos de la DIAN, la solicitud de devolución por pago de lo no debido o en exceso se presenta dentro de los cinco años siguientes al pago (Decreto 1625 de 2016, art. 1.6.1.21.22, que remite al art. 2536 del Código Civil; DIAN, Oficio 1754 de 2018). Presentada en debida forma, la DIAN tiene 50 días hábiles para devolver (Estatuto Tributario, art. 855). Ojo: no es automática, hay que pedirla con el soporte del pago. En impuestos del municipio, como el predial, se aplica el procedimiento del Estatuto Tributario (Ley 788 de 2002, art. 59), pero revisa el estatuto de tu ciudad. Cada caso es distinto.\n\nGuárdalo: cinco años desde el pago.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#DIAN #Impuestos #Devolucion #Predial #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2026-12-17_estado-pago-doble/reel.mp4",
+ "verificar_norma": [
+  "Decreto 1625 de 2016, art. 1.6.1.21.22 (plazo: prescripción de la acción ejecutiva)",
+  "Código Civil, art. 2536 (5 años)",
+  "Estatuto Tributario, art. 855 (50 días hábiles)",
+  "Ley 788 de 2002, art. 59 (procedimiento del ET en impuestos territoriales)",
+  "DIAN, Oficio 1754 de 2018"
+ ],
+ "norma_verificada": true
+}

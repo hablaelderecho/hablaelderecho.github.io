@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-18_mito-prestamo-palabra",
+ "publicar_en": "2026-12-18T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 13-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "'Si no firmó nada, no le puedes cobrar.' Falso. El préstamo de dinero (mutuo) se perfecciona con la entrega, no con un papel (Código Civil, arts. 2222 y 2223). Se prueba con transferencias, chats, audios o testigos; los mensajes de datos son prueba válida (Ley 527 de 1999, art. 10). Sin título ejecutivo, se cobra por la vía ordinaria, que prescribe en diez años (Código Civil, art. 2536). Ojo: si no hay ningún escrito, el juez puede tomarlo como un indicio grave de que el préstamo no existió, salvo que las circunstancias, el valor o la relación entre las partes, como la familiar, expliquen por qué no hubo papel (CGP, art. 225). Cada caso es distinto.\n\nMándaselo a quien le prestó plata a un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Prestamo #Deudas #CodigoCivil #Contratos #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2026-12-18_mito-prestamo-palabra/reel.mp4",
+ "verificar_norma": [
+  "Código Civil, arts. 2222 y 2223 (mutuo, se perfecciona con la entrega)",
+  "Código Civil, art. 2536 (mod. Ley 791 de 2002: acción ordinaria 10 años)",
+  "Ley 527 de 1999, art. 10 (mensajes de datos como prueba)",
+  "Código General del Proceso, art. 225 (falta de escrito: indicio grave, salvo excepciones)"
+ ],
+ "norma_verificada": true
+}
