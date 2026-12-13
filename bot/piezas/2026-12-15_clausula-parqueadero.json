@@ -80,6 +80,10 @@
   }
  ],
  "formato": "avatar",
- "base": "pendiente: clip C (pared lisa, camisa distinta); fondo reemplazado por foto real de terraza o exterior, después del lip-sync",
- "aprobado_por": "Juan Camilo (chat, 13-dic-2026)"
+ "base": "video/base/juan-camilo-lino.mp4",
+ "aprobado_por": "Juan Camilo (chat, 13-dic-2026)",
+ "fondo": "video/base/fondos/kiosko.jpg",
+ "fondo_opciones": {
+  "calidez": 1.02
+ }
 }

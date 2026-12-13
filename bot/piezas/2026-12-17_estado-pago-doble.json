@@ -87,6 +87,11 @@
   }
  ],
  "formato": "avatar",
- "base": "pendiente: clip B (pared lisa, camisa distinta); fondo reemplazado por foto real de biblioteca, después del lip-sync",
- "aprobado_por": "Juan Camilo (chat, 13-dic-2026)"
+ "base": "video/base/juan-camilo-blazer.mp4",
+ "aprobado_por": "Juan Camilo (chat, 13-dic-2026)",
+ "fondo": "video/base/fondos/estudio_estanteria.jpg",
+ "fondo_opciones": {
+  "brillo": 0.88,
+  "calidez": 1.04
+ }
 }

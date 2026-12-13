@@ -86,6 +86,12 @@
   }
  ],
  "formato": "avatar",
- "base": "pendiente: clip A (pared lisa, camisa distinta); fondo reemplazado por foto real de oficina, después del lip-sync",
- "aprobado_por": "Juan Camilo (chat, 13-dic-2026)"
+ "base": "video/base/juan-camilo-gris.mp4",
+ "aprobado_por": "Juan Camilo (chat, 13-dic-2026)",
+ "fondo": "video/base/fondos/estudio_escritorio.jpg",
+ "fondo_opciones": {
+  "escritorio": 0.75,
+  "brillo": 0.86,
+  "calidez": 1.05
+ }
 }

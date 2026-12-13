@@ -46,6 +46,14 @@ jobs:
               # 1) voz para el lip-sync; 2) cuando exista redes/$id/avatar.mp4 (Higgsfield), el reel final
               if [ -f "redes/$id/avatar_url.txt" ] && [ ! -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then
                 curl -sSfL "$(head -n1 redes/$id/avatar_url.txt)" -o "redes/$id/avatar.mp4"
+                # fondo real en vez de la pared (campo "fondo" del JSON; ver video/MANUAL_VISUAL.md, 7b)
+                fondo=$(python -c "import json;print(json.load(open('$f')).get('fondo',''))")
+                if [ -n "$fondo" ] && [ -f "$fondo" ]; then
+                  python -c "import rembg" 2>/dev/null || pip install -q "rembg[cpu]" opencv-python-headless numpy
+                  opts=$(python -c "import json;o=json.load(open('$f')).get('fondo_opciones',{});print(' '.join(f'--{k} {v}' for k,v in o.items()))")
+                  python video/componer_fondo.py "redes/$id/avatar.mp4" "$fondo" "redes/$id/avatar_fondo.mp4" $opts \
+                    && mv "redes/$id/avatar_fondo.mp4" "redes/$id/avatar.mp4"
+                fi
               fi
               if [ ! -f "redes/$id/voz.mp3" ]; then SOLO_VOZ=1 python video/render_voz.py "$f"
               elif [ -f "redes/$id/avatar.mp4" ] && [ ! -f "redes/$id/reel.mp4" -o -n "$SOLO" ]; then
