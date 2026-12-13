@@ -40,7 +40,7 @@
  "norma_verificada": true,
  "caption": "'No nos hacemos responsables por robos ni daños.' Ese aviso no te quita nada. Quien presta el servicio de parqueadero asume la custodia del carro y de sus accesorios, y debe darte un recibo con la fecha, la hora, la identificación del carro y su estado (Ley 1480 de 2011, art. 18). La cláusula que limita la responsabilidad que la ley le pone al proveedor es abusiva y no produce efectos (art. 43, num. 1). Ojo: por los objetos que dejas dentro del carro, te toca probar que estaban ahí y que quedaron bajo su custodia; si el parqueadero los relaciona en el recibo, mejor. Y en las zonas de parqueo gratuito el prestador responde solo cuando hay dolo o culpa grave. Cada caso es distinto.\n\nMándaselo a quien deja el carro en parqueadero.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Parqueadero #DerechosDelConsumidor #SIC #Carros #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "prueba": "Variedad de look del avatar: tres clips base distintos (uno por reel) frente al clip único de las semanas anteriores. Esta semana no se compara el tipo de gancho, para no mover dos variables a la vez.",
  "aprobado": false,
  "edicion": [
   {
@@ -79,5 +79,6 @@
    "texto": "Pide el recibo"
   }
  ],
- "formato": "avatar"
+ "formato": "avatar",
+ "base": "pendiente: clip nuevo, look C (exterior o terraza, guayabera o camisa de lino)"
 }

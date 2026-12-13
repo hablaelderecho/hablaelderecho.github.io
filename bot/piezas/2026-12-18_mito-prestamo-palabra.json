@@ -41,7 +41,7 @@
  "norma_verificada": true,
  "caption": "'Si no firmó nada, no le puedes cobrar.' Falso. El préstamo de dinero (mutuo) se perfecciona con la entrega, no con un papel (Código Civil, arts. 2222 y 2223). Se prueba con transferencias, chats, audios o testigos; los mensajes de datos son prueba válida (Ley 527 de 1999, art. 10). Sin título ejecutivo, se cobra por la vía ordinaria, que prescribe en diez años (Código Civil, art. 2536). Ojo: si no hay ningún escrito, el juez puede tomarlo como un indicio grave de que el préstamo no existió, salvo que las circunstancias, el valor o la relación entre las partes, como la familiar, expliquen por qué no hubo papel (CGP, art. 225). Cada caso es distinto.\n\nMándaselo a quien le prestó plata a un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Prestamo #Deudas #CodigoCivil #Contratos #HablaElDerecho",
  "musica": "institucional",
- "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "prueba": "Variedad de look del avatar: tres clips base distintos (uno por reel) frente al clip único de las semanas anteriores. Esta semana no se compara el tipo de gancho, para no mover dos variables a la vez.",
  "aprobado": false,
  "edicion": [
   {
@@ -85,5 +85,6 @@
    "texto": "Sin escrito: indicio grave"
   }
  ],
- "formato": "avatar"
+ "formato": "avatar",
+ "base": "pendiente: clip nuevo, look A (oficina de pie, camisa blanca o celeste)"
 }
