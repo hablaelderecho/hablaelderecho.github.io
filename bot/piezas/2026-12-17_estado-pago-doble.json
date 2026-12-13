@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-17_estado-pago-doble",
+ "tipo": "reel",
+ "serie": "EL ESTADO TE DEBE",
+ "titular": [
+  "¿Pagaste dos veces",
+  "el mismo impuesto?"
+ ],
+ "publicar_en": "2026-12-17T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Si pagaste dos veces el mismo impuesto, esa plata no se perdió. Te la tienen que devolver.",
+  "Tienes cinco años para pedir que te devuelvan un impuesto que pagaste sin deberlo.",
+  "¿El Estado te devuelve un impuesto que pagaste de más? Sí, pero solo si lo pides."
+ ],
+ "tipos_gancho": [
+  "Te pasó a ti",
+  "La cifra o el plazo",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "perdió",
+  "debido",
+  "cinco",
+  "cincuenta",
+  "pedirla",
+  "recibo"
+ ],
+ "guion": "[confidently] Si pagaste dos veces el mismo impuesto, esa plata no se perdió. Te la tienen que devolver. [short pause] Son tres cosas. [seriously] Uno: lo que pagas sin deberlo se llama pago de lo no debido, y se pide de vuelta. Dos: si es un impuesto de la DIAN, tienes cinco años desde el día del pago para pedirlo. Tres: con la solicitud completa, la DIAN tiene cincuenta días hábiles para devolver. Artículo 855 del Estatuto Tributario. [short pause] Ojo: no llega sola. Tienes que pedirla, con el recibo del pago repetido. [warmly] Guárdalo: cinco años desde el pago.",
+ "fuente": "Fuente: Decreto 1625 de 2016, art. 1.6.1.21.22 · Código Civil, art. 2536 · Estatuto Tributario, art. 855",
+ "verificar_norma": [
+  "Decreto 1625 de 2016, art. 1.6.1.21.22 (plazo: prescripción de la acción ejecutiva)",
+  "Código Civil, art. 2536 (5 años)",
+  "Estatuto Tributario, art. 855 (50 días hábiles)",
+  "Ley 788 de 2002, art. 59 (procedimiento del ET en impuestos territoriales)",
+  "DIAN, Oficio 1754 de 2018"
+ ],
+ "norma_verificada": true,
+ "caption": "Si pagaste dos veces el mismo impuesto, o uno que no debías, esa plata se puede recuperar. En impuestos de la DIAN, la solicitud de devolución por pago de lo no debido o en exceso se presenta dentro de los cinco años siguientes al pago (Decreto 1625 de 2016, art. 1.6.1.21.22, que remite al art. 2536 del Código Civil; DIAN, Oficio 1754 de 2018). Presentada en debida forma, la DIAN tiene 50 días hábiles para devolver (Estatuto Tributario, art. 855). Ojo: no es automática, hay que pedirla con el soporte del pago. En impuestos del municipio, como el predial, se aplica el procedimiento del Estatuto Tributario (Ley 788 de 2002, art. 59), pero revisa el estatuto de tu ciudad. Cada caso es distinto.\n\nGuárdalo: cinco años desde el pago.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#DIAN #Impuestos #Devolucion #Predial #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "perdió.",
+   "tipo": "alerta",
+   "texto": "Esa plata no se perdió"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "debido,",
+   "tipo": "recuadro",
+   "texto": "Pago de lo no debido"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "cinco",
+   "tipo": "recuadro",
+   "texto": "5 años desde el pago · Decreto 1625 de 2016"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "cincuenta",
+   "tipo": "recuadro",
+   "texto": "50 días hábiles · ET, art. 855"
+  },
+  {
+   "en": "pedirla,",
+   "tipo": "alerta",
+   "texto": "No llega sola: pídela"
+  }
+ ],
+ "formato": "avatar"
+}

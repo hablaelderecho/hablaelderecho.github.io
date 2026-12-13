@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-16_aduana-menaje",
+ "tipo": "carrusel",
+ "serie": "ADUANA SIN CUENTO",
+ "publicar_en": "2026-12-16T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Vuelves a vivir en Colombia? Tu trasteo puede entrar con un solo impuesto del 15%",
+  "Te vas a devolver a Colombia y no quieres rematar tus muebles. Esto necesitas",
+  "'Traerse el trasteo de afuera sale carísimo.' No necesariamente."
+ ],
+ "tipos_gancho": [
+  "La cifra o el plazo",
+  "Te pasó a ti",
+  "Mito y falso"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Vuelves a vivir en Colombia? Tu trasteo puede entrar con un solo impuesto del 15%",
+   "texto": "Se llama menaje doméstico. Te explico."
+  },
+  {
+   "titulo": "Qué es el menaje",
+   "texto": "Muebles, electrodomésticos (también computadores), efectos personales que no traes en la maleta, artículos deportivos y decoración de tu casa.",
+   "fuente": "Decreto 1165 de 2019, art. 281 · Resolución DIAN 46 de 2019, art. 293"
+  },
+  {
+   "titulo": "Quién lo puede traer",
+   "texto": "Quien vivió afuera al menos 24 meses, seguidos o no, en los 3 años antes de llegar, y viene a vivir a Colombia.",
+   "fuente": "DIAN, Abecé de la importación de menaje doméstico"
+  },
+  {
+   "titulo": "Cuándo debe llegar",
+   "texto": "Entre 1 mes antes y 4 meses después de tu llegada, desde el país donde vivías y a tu nombre.",
+   "fuente": "DIAN, Abecé de la importación de menaje doméstico"
+  },
+  {
+   "titulo": "Cuánto paga: 15%",
+   "texto": "Un único tributo del 15% sobre el valor. Sin registro ni licencia de importación.",
+   "fuente": "Ley 488 de 1998, art. 92 · Subpartida 98.05.00.00.00"
+  },
+  {
+   "titulo": "Si llevas 3 años o más afuera",
+   "texto": "Con la Ley de Retorno puedes quedar exento hasta 2.400 UVT, si estás en el Registro Único de Retorno. Lo que pase de ese valor paga.",
+   "fuente": "Ley 1565 de 2012 (mod. Ley 2136 de 2021)"
+  },
+  {
+   "titulo": "Antes del trasteo",
+   "lista": [
+    "24 meses afuera en los últimos 3 años",
+    "Llega entre 1 mes antes y 4 después",
+    "A tu nombre",
+    "Un menaje por familia; el siguiente, 5 años después",
+    "El carro no entra como menaje"
+   ]
+  },
+  {
+   "cierre": true,
+   "titulo": "Mándaselo a quien vuelve a Colombia",
+   "texto": "Diciembre es temporada de regresos. Cada trasteo es distinto."
+  }
+ ],
+ "verificar_norma": [
+  "Decreto 1165 de 2019, art. 281",
+  "Resolución DIAN 46 de 2019, art. 293",
+  "Ley 488 de 1998, art. 92 (tributo único del 15%)",
+  "Ley 1565 de 2012 (mod. Ley 2136 de 2021): exención hasta 2.400 UVT y vigencia de los beneficios"
+ ],
+ "norma_verificada": true,
+ "caption": "¿Vuelves a vivir en Colombia después de años afuera? Tus muebles y electrodomésticos pueden entrar como menaje doméstico, con un único tributo del 15% y sin licencia de importación. Requisitos: haber vivido afuera al menos 24 meses, seguidos o no, en los 3 años anteriores; que el menaje llegue entre 1 mes antes y 4 meses después de ti, a tu nombre y desde el país donde vivías (Decreto 1165 de 2019, art. 281; DIAN). Si llevas 3 años o más afuera y te inscribes en el Registro Único de Retorno, la Ley 1565 de 2012 te exime hasta 2.400 UVT. Un menaje por familia; el siguiente, 5 años después. El carro va por importación ordinaria. Cada caso es distinto.\n\nMándaselo a quien vuelve a Colombia.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #Trasteo #ColombianosEnElExterior #HablaElDerecho",
+ "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "aprobado": false
+}

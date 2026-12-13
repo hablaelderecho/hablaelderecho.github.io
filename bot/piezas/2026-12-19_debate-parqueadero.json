@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-19_debate-parqueadero",
+ "tipo": "carrusel",
+ "serie": "¿TÚ QUÉ OPINAS?",
+ "publicar_en": "2026-12-19T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿El parqueadero debería responder por lo que dejas dentro del carro, aunque no lo declares?",
+  "Te roban el portátil del carro en el parqueadero. ¿Quién debería probar qué?",
+  "¿Justo que tengas que probar que tu maleta estaba en el carro? Abro debate."
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿El parqueadero debería responder por lo que dejas dentro del carro, aunque no lo declares?",
+   "texto": "Opinión. Abro debate."
+  },
+  {
+   "titulo": "Cómo es hoy",
+   "texto": "Responde por el carro y sus accesorios. Por lo que dejas adentro, tú tienes que probar que estaba ahí y que quedó bajo su custodia.",
+   "fuente": "Ley 1480 de 2011, art. 18 · SIC, Concepto 12-107180"
+  },
+  {
+   "titulo": "A favor",
+   "texto": "El parqueadero controla la entrada, las cámaras y el personal. Es quien puede evitar el robo; que cargue con el riesgo."
+  },
+  {
+   "titulo": "En contra",
+   "texto": "No sabe qué hay dentro de cada carro. Responder por todo subiría las tarifas y abriría la puerta a reclamos inventados."
+  },
+  {
+   "titulo": "Mi opinión",
+   "texto": "Opinión: la prueba debe seguir en el usuario. Pero todo parqueadero debería ofrecer, sin pedirlo, cómo dejar constancia de lo que llevas. Sin esa opción, la exigencia de prueba debería ser menor."
+  },
+  {
+   "cierre": true,
+   "titulo": "¿Tú qué opinas?",
+   "texto": "¿Debería responder por todo, sí o no? Te leo en los comentarios."
+  }
+ ],
+ "verificar_norma": [
+  "Ley 1480 de 2011, art. 18",
+  "SIC, Concepto 12-107180"
+ ],
+ "norma_verificada": true,
+ "caption": "Esta semana hablamos del aviso de 'no respondemos por daños' en los parqueaderos. La pregunta: ¿el parqueadero debería responder por lo que dejas dentro del carro aunque no lo declares? Hoy responde por el carro y sus accesorios (Ley 1480 de 2011, art. 18), pero por los objetos de adentro te toca probar que estaban y que quedaron bajo su custodia (SIC, Concepto 12-107180). Te dejo los argumentos de los dos lados y mi opinión, marcada como opinión. ¿Tú qué dices?\n\nInformación general, no asesoría para un caso concreto.\n#Parqueadero #DerechosDelConsumidor #Debate #Carros #HablaElDerecho",
+ "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "aprobado": false
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-18_mito-prestamo-palabra",
+ "tipo": "reel",
+ "serie": "MITO CIVIL",
+ "titular": [
+  "¿Prestaste plata",
+  "sin firmar nada?"
+ ],
+ "publicar_en": "2026-12-18T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'Si no firmó nada, no le puedes cobrar.' Falso. Un préstamo de palabra también se cobra.",
+  "Le prestaste plata a un familiar sin papel y ahora no te paga. No está perdida.",
+  "¿Se puede cobrar un préstamo sin papeles? Sí, pero necesitas pruebas."
+ ],
+ "tipos_gancho": [
+  "Mito y falso",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Falso",
+  "entregas",
+  "chats",
+  "diez",
+  "indicio",
+  "guarda"
+ ],
+ "guion": "[confidently] 'Si no firmó nada, no le puedes cobrar.' Falso. Un préstamo de palabra también se cobra. [short pause] Son tres cosas. [seriously] Uno: el préstamo existe desde que entregas la plata. No necesita papel. Artículo 2223 del Código Civil. Dos: lo pruebas con transferencias, chats, audios o testigos. Los mensajes valen como prueba. Tres: tienes diez años para cobrarlo por la vía ordinaria. [short pause] Ojo: si no hay nada escrito, el juez puede verlo como un indicio grave en tu contra. Por eso, guarda los chats. [warmly] Mándaselo a quien le prestó plata a un familiar.",
+ "fuente": "Fuente: Código Civil, arts. 2222, 2223 y 2536 · Ley 527 de 1999, art. 10 · CGP, art. 225",
+ "verificar_norma": [
+  "Código Civil, arts. 2222 y 2223 (mutuo, se perfecciona con la entrega)",
+  "Código Civil, art. 2536 (mod. Ley 791 de 2002: acción ordinaria 10 años)",
+  "Ley 527 de 1999, art. 10 (mensajes de datos como prueba)",
+  "Código General del Proceso, art. 225 (falta de escrito: indicio grave, salvo excepciones)"
+ ],
+ "norma_verificada": true,
+ "caption": "'Si no firmó nada, no le puedes cobrar.' Falso. El préstamo de dinero (mutuo) se perfecciona con la entrega, no con un papel (Código Civil, arts. 2222 y 2223). Se prueba con transferencias, chats, audios o testigos; los mensajes de datos son prueba válida (Ley 527 de 1999, art. 10). Sin título ejecutivo, se cobra por la vía ordinaria, que prescribe en diez años (Código Civil, art. 2536). Ojo: si no hay ningún escrito, el juez puede tomarlo como un indicio grave de que el préstamo no existió, salvo que las circunstancias, el valor o la relación entre las partes, como la familiar, expliquen por qué no hubo papel (CGP, art. 225). Cada caso es distinto.\n\nMándaselo a quien le prestó plata a un familiar.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Prestamo #Deudas #CodigoCivil #Contratos #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Tipo de gancho, con el formato fijo en avatar: 'Frase que escuchaste' (martes) y 'Mito y falso' (viernes) frente a 'Te pasó a ti' (jueves). Comparar alcance a 7 días con el de 'Lo que pierdes' de la semana pasada.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "Falso.",
+   "tipo": "alerta",
+   "texto": "Falso"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "Artículo",
+   "tipo": "recuadro",
+   "texto": "Código Civil, art. 2223"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "chats,",
+   "tipo": "recuadro",
+   "texto": "Transferencias · chats · audios · testigos"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "diez",
+   "tipo": "recuadro",
+   "texto": "10 años · Código Civil, art. 2536"
+  },
+  {
+   "en": "indicio",
+   "tipo": "alerta",
+   "texto": "Sin escrito: indicio grave"
+  }
+ ],
+ "formato": "avatar"
+}
