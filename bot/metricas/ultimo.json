@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13T12:39:53.272645+00:00",
+ "fecha": "2026-12-14T13:19:32.515780+00:00",
  "cuenta": {
   "instagram": {
    "id": "17841475634966667",
@@ -41,7 +41,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfTQAUy8mUp4Q3aDOfFqQ51\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AabhUDCbYbCE9DJ4zl7oeW2\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -81,7 +81,7 @@
     "post_media_view": 0,
     "post_clicks": 0,
     "post_video_views": 0,
-    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "_sin_dato": [
      "post_impressions_unique",
      "total_video_views_unique",
@@ -115,7 +115,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABiLa3_YGZ9yxFC_nlGUhfc\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZDg0tn5Ega89cQF-MvYav8\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -152,7 +152,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_WDKM3uHJdVIFfV3dDFjCb\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1B9_M8RQgkZPXl5U69ET34\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -226,7 +226,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ai8PODVi_j8WF5TzwnNIBsU\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApXAjw-W1NBxvTf7Dy0R2Tw\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -263,7 +263,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AF2-TCQaRBhlPgHNDtIRoXa\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_8oJNFRk-yDShAWgqi-Ewn\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -303,7 +303,7 @@
     "post_media_view": 0,
     "post_clicks": 0,
     "post_video_views": 0,
-    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "_sin_dato": [
      "post_impressions_unique",
      "total_video_views_unique",
@@ -337,7 +337,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJcCTl8TXULbNNt1Vm7pT3y\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AGyfzMxzotsasVw6zzNGA00\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -374,7 +374,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Azj--viWzSrBz4aFIu1eU4A\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ao6AGYRQlXdKopHxWnMB-B3\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -448,7 +448,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7ZoYJ3kx_cTwQmtw2rmTjf\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ai8qMsQlGxliwOAxQQneiGS\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -485,7 +485,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AEH9aJJGsNBAxogc6sbXFzj\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ATNPCCe6XKJKudmT6eSiVTA\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -525,7 +525,7 @@
     "post_media_view": 0,
     "post_clicks": 0,
     "post_video_views": 0,
-    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "_sin_dato": [
      "post_impressions_unique",
      "total_video_views_unique",
@@ -559,7 +559,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ag5OdQXywgcF5jNiqOXErYe\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AcCa50V4eVug4cObQ8yNcLC\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -596,7 +596,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3F24qDBvbvD0ennU0LhB_N\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0rcEbT89EZayFCDw_ztlr3\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -616,8 +616,8 @@
     "media_product_type": "FEED",
     "media_type": "CAROUSEL_ALBUM",
     "permalink": "https://www.instagram.com/p/Dgk2UlfFTwH/",
-    "reach": 11,
-    "views": 22,
+    "reach": 12,
+    "views": 26,
     "saved": 0,
     "shares": 0,
     "comments": 0,
@@ -636,7 +636,7 @@
     "post_media_view": 0,
     "post_clicks": 0,
     "post_video_views": 0,
-    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "_error": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "_sin_dato": [
      "post_impressions_unique",
      "total_video_views_unique",
@@ -666,7 +666,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aly-Z_6gmS5QozTEsTgjhJO\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0UHA-GQ_m5wRkvJ3IitlGB\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -686,14 +686,14 @@
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgtPKWWsMJi/",
-    "reach": 207,
-    "views": 247,
+    "reach": 210,
+    "views": 256,
     "saved": 0,
     "shares": 0,
     "comments": 0,
     "likes": 15,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 7310,
+    "ig_reels_avg_watch_time": 7377,
     "_sin_dato": [
      "follows",
      "profile_visits"
@@ -703,7 +703,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUNu9MYGiW5wm3MkFvpzCrS\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AkeNjhg4jJMnfrinZpPw-Bn\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -723,8 +723,8 @@
     "media_product_type": "FEED",
     "media_type": "CAROUSEL_ALBUM",
     "permalink": "https://www.instagram.com/p/Dgv0kSgDeCX/",
-    "reach": 14,
-    "views": 29,
+    "reach": 15,
+    "views": 30,
     "saved": 0,
     "shares": 0,
     "comments": 0,
@@ -756,18 +756,18 @@
    "publicado": "2026-12-11T00:39:33.352963+00:00",
    "instagram": {
     "comments_count": 0,
-    "like_count": 8,
+    "like_count": 9,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgydkOCBr7j/",
-    "reach": 125,
-    "views": 152,
+    "reach": 128,
+    "views": 158,
     "saved": 0,
     "shares": 0,
     "comments": 0,
-    "likes": 8,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 8193,
+    "likes": 9,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 8728,
     "_sin_dato": [
      "follows",
      "profile_visits"
@@ -777,7 +777,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHPTAL0zY9lkhscOIJ5g76D\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9xQQ2BKtNeBhrcCl8g6_kN\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -793,18 +793,18 @@
    "publicado": "2026-12-12T00:28:46.547568+00:00",
    "instagram": {
     "comments_count": 0,
-    "like_count": 11,
+    "like_count": 14,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg1BICMhV72/",
-    "reach": 531,
-    "views": 638,
+    "reach": 546,
+    "views": 652,
     "saved": 0,
     "shares": 0,
     "comments": 0,
-    "likes": 11,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 13438,
+    "likes": 14,
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 13572,
     "_sin_dato": [
      "follows",
      "profile_visits"
@@ -814,7 +814,7 @@
     "compartidos": null,
     "comentarios": null,
     "reacciones": null,
-    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMjW5mR5dLVFz4yIErNvJse\"}}",
+    "_error": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtvoyP-AoslNvLS70xuVTaS\"}}",
     "_sin_dato": [
      "post_impressions_unique",
      "post_media_view",
@@ -830,17 +830,17 @@
    "publicado": "2026-12-12T17:08:07.829281+00:00",
    "instagram": {
     "comments_count": 0,
-    "like_count": 2,
+    "like_count": 3,
     "media_product_type": "FEED",
     "media_type": "CAROUSEL_ALBUM",
     "permalink": "https://www.instagram.com/p/Dg2zifjGksB/",
-    "reach": 14,
-    "views": 24,
+    "reach": 18,
+    "views": 31,
     "saved": 0,
     "shares": 0,
     "comments": 0,
-    "likes": 2,
-    "total_interactions": 3,
+    "likes": 3,
+    "total_interactions": 4,
     "follows": 0,
     "profile_visits": 0,
     "_sin_dato": [
