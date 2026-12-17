@@ -1,0 +1,440 @@
+{
+ "fecha": "2026-12-17",
+ "dias": 4,
+ "series": {
+  "Fallo de la semana (constitucional)": [
+   {
+    "titular": "Tras tutela de la Defensoría del Pueblo, Corte Constitucional ordena a Vanti reubicar estación de gas para proteger a 600 estudiantes en La Mesa, Cundinamarca - Defensoría del Pueblo de Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQaGJ1d1lfaS0yOE5GSkp4ekhseC0wOTlOdEJhQk1UMjJBR3dMMUJMMjFuSEo1aW9iS3dJXzMwZnJrSHJwRmd1TDZ4bExObGlIUjNhVFl6V1hhbkpyUW8xWDFKLW9SdXVjX2pKdkJ0NG1SeWx6NTJUc2JMbTlTZTlwMUZaeE5DM2FEU2VqcUYtNkNUdDdhQlI1V0lDaFdxOWYzYmE1eEtLRlh2NjltZkRyT0dXSzVGMmRwcHJtVk5CSUFxSlV2NTRjNTh2WUEwZUVRV2FmQTJuSzhnb3EwZHhpcTM0c3ZPWEE1SkU1UnZOU003S0lCaUY2eWFJTWx0eHotWlFYYm1JVEdUckVJZGVXTmhZbHpFWlliOE5MVzVHUHoteGhj?oc=5",
+    "fuente": "Defensoría del Pueblo de Colombia",
+    "fecha": "2026-12-16",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional y Consejo de Estado chocan por el plazo de dos años para que víctimas de lesa humanidad demanden al Estado - CAMBIO Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObHFKSmpxdTFyWVFmb0lReEtleXZjaUZWVVRiTG5qWUUyNHBzalhiR283QmwxTHUxNnpsc2tKLW5hWFN4V2d2Y2taaERIUVJPdHg1TFFLdF9QNXJyRW0wdlZDR2VvSmVuSjE0QmhNbnNIUmhJYzVGcHJCdm9aUFM1WkFoTk5jOGtGUG9kSERCMGRFRHlHOE9HSmtsRThoam9EVlNFU2Q0cFZ3bkYwYldUVEJtb0t5WWQ5cjBwcUh2aFJKeXZCNk1GekhNSzFuUldSdi1YcHNQZzV3VGlOM1p1YzVLRXEybXpVTXFZUGlmLUhRNUxpZTEzczROako4ejQ?oc=5",
+    "fuente": "CAMBIO Colombia",
+    "fecha": "2026-12-16",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional frena intento de Colpensiones de aplazar la reforma pensional hasta 2028 - Bloomberg Línea",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa1p5c0NwVXZOcWdUVjZrTGdma1FqZzFXSThGSDBhMGtrUmdETlJjVzFDam1TSTNwUmxaT21SZEUtUkZqT3R1WnJ3ZUpGVnBKR3JHamFPVUZqTVhSRGhra0R3azZNc0h1YUhVbGxjS05qOUxpTWlhbVRTcnBuQk9FYUlFOWZMb09jYkJ4Qk85aElyaUQtZmhJN3VMdlNHeTMtY2JOaE5OZ09FSUxhT0xZd3FMUGtJSFlSTVdUQ3d3VmhUM0hwYnphVjR3NHRHRUhKNHM2WDFERzBEaEduUWpGR2ZB0gH2AUFVX3lxTE9ZcjFNUHNoa0owRUR0ZmtocVUzS09ZSkF2VUsySXYzUmFETVNJdzZpSWtBQkU5TW54V2VXLTBteWV5cDB2VzhiMVdYRHVOYmZTZHZaNGlCT1YzRmZCVEFBbE96TnplQ1dycGhRUUxFQjluU1htYko0Z0dhd3ZZaFZ5NlZmeWtpQVB3bXRvSk9faUpxYnRuZHJyT3ZjZXpsUHBmRkVfcEVWelFsb3hySEMtbXIzTnpoc01JakI1TGdVSmV6Mnl6Q2dIVHRjX2hQXzZSN293SDJiOFROXzlyTXdXQkJWa1A5QXhuNXd6RzZPdHFoZThYZw?oc=5",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-14",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Consejo de Estado cuestiona alcance de tutelas y pide respetar competencias de las altas cortes - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdXZqMFMyendIelAwbHdrWDQ3YXQ0YkxzOXlGR0dSbGhGNU5lWFFWdWpvbHRRMWZKcWgyb1hlbTlid0VKaHB1STZUNkFRb1NscW9KWW5GVVJOX01CYWlvRllfYnZwNGhoay1ybDRqSnRCcnVJM0RFQ3RPR3J4TzU1YXc3dWl4NVB5dlduVzdsQkt0ZkxNWXV3dHdPUHZlUmRmeVE1R2RzRTdFblhNTWlzb1FxOGhyQmxtWjlpdHZfUnpEQ1hYMGRtUkk5Yy11Y0RqTlBCWTRfb9IB8gFBVV95cUxNdldKbkNLV05ZVkdQaF96djZNbXNiSjQ3a1RieU9ySEY5OXVzcUQ3RnZtU2p5MnE3aHBjTUxaQllPREt3emQ4MHM3LWhuT3JKcXlmTEpucDV2TjJ1VTV0eGNyVGNjRlpyVmVYRDQ0VHE0RGxDS1d2bFNQcjBrSklKV0JLZXVOeFNYa1ctclBkcnNrLWJOVldiTEZxYklZYUNVTEZ3SWJDRFZjMzJXR1dJSDRMaVpnU1NJTUI1SmhYeTRyU2VVaHZ4LVJaeUlOOExCeUVob3JpVlRONmNpYkhHV2k3UnlDRDRMSVVUMWtkdDdOdw?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-16",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Colombia, los «recicladores» y el largo camino hacia los derechos - Vatican News",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQl9SSm0xdWJPS1owWm1HQzZzQzRfS3pUam9kQlY5ZVo1MW9tc1RHWnlwSVhydTU4VGdhbDFoa3J4LXVsSjU2dU5zTlJoaGNUUTB5Q1lGTU5yQzJwd05ENVRTN2dXaEVFLURsSVBYVmdlQkt4VXd1UXZjcVo2ZDh1OERsUld1ZW5qcGhZSzhvZ0pTUUJIYUpOREdqSVBCMi1sS0kwOFVsek1JTms?oc=5",
+    "fuente": "Vatican News",
+    "fecha": "2026-12-15",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte rechaza aplazar la reforma pensional a 2028 y señala que el plazo podría revisarse en el incidente fiscal - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTVQtTjhKWUNPUUdzR2hHcTY5MlhIRUhEdTVOWmhlQklrQkU5VGl2WW9vVU1HT29Tc19oY1hiNnczVC1xVi1jX0s1OVZXRUJZWVZMVmZJYWRKVDgwdHlvV2dfTzNvM1lXdXJKVlJsd2VZbHRtOGxOQnp0V3A5ZjlfeW5ueWpSZ2N0UnUtQXMtU2VPMENnVkJjNFl0SnN4VFNGNDN4VkxDajIyZ0hHaUh6Skh5eXlvS3hBa3RBRlpReXRhZTZ1T2lNbzl1ZmlxRURndjBNbDNSSGtHV2piMEptZ3luaG11SE0yNnhYeWlYdjFERElr0gH6AUFVX3lxTFA0UDNJczYxT29FTzBJX0pFUDR6V3A5eEdFb1RQOHpWcHRKdkp6YmV1bm1uVUk3WE5xOVRXTmstd1d3Y3VVWUZQRE81VGI4b2JfS0FJY09SSkpCQzFOUDVGVmNxeV9uTWJrZmMzRWJWal9EX29UNHg5UGFVRDl4cVBNV0F0TEhNODlwdXVSRnh4dm5yblBLX1Q2TUlZaGJpT3JjeE9aQkx5dS1pb3U4NDdiZmpVQzJaaUwzYnRLMkZWOUxCLUlyQjZiNk1HSWJUcW5TNW1NdkJYQjZwX3ZTOFFOQS13M0dTR3l4dmFxcmhkLTZvNlBIMV9mN1E?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-14",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "¿Por qué el Consejo de Estado le pidió a la Corte Constitucional respetar sus competencias? - La FM",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRng5QTJZNzc3c05OYVdSdFVMTFVESmtKVXh2SnhDQkJTa1BDX0JfN09LU3dad1g5TC1LdGFVVWpPbnoyS2l4VDZTMmFBVFRiRVU5c1FZaVdBUFNrdmlhdmNia3lfSzVjTjRLYkpBLXhmcTVPdVpKSUwyRmFpaHcwQTB4NFdPcjVDQ1c0NDNIbVdzMGdzNmVsOXVBMU1kQzVNZWU1VFB4aHBHT1dpUlhPeDYtNk1jdjYzMExqRDNPQdIBvwFBVV95cUxNM1l2UjVqbjJYczhNX3F4OXFWaUpPSVpvRHB3RTFST0E0RnIyZWZZMXZwY1F2dTREdlVMeVZET2RsVGlVelRlUVVYR2NDTWNzbWY3dnNobTBwZHVDOU5PdFBiRnNHNkg5RmJqd29qUFJwNlBsYXR5cGFoLUJRdWRORnQ3aVZpVkR3eERaMk1aTFpJSG1VazhLVDc2dU9mbVRuVUNPRW9kNllLdU9ZNXFfSXk1VG9NZXdZNXNZeGJXdw?oc=5",
+    "fuente": "La FM",
+    "fecha": "2026-12-15",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional rechaza petición de Colpensiones de iniciar reforma pensional en 2028 - El Espectador",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmc3cWhnNi1GZTlRaUdyUzg2SzRTN3pTU0M0OXNYanNZUW9rU0tPeDcxV1BsWWV6T2dha1VfUnRFTFEzRzJiQURLS19oLU1YcEpQMG5oNXIxSTM0S1h2V01vQkItVHZBZW53eERxcFFPeWhOV2VFQVpFMnNDUk5EdHdhVWZMZDh3OXQ5aEwzVUozMzRvVktBeW1UMXFPcHMyRGprWFRuNWY3SlRDbm90OXFPMC12ekVZVUFxN2JvYUZaRzc2aWlwMtIB3AFBVV95cUxObzN0VUp3Q2ozOGlkMExETThIR0p2dHFSb0poY2xGTXZVb0psbVVmWDZRbU5wN01wa3BsRTZXQ1RfM1Q1dldQTGFYdUVRZ3pBckJHOXk4a3FmTFNseE5uWjM4RW1IVXlJUHR5d2U5S2dxck52Z3F2Y0Q3NWlPNTJQcm9PZE8yLWVmYXIyV0NwazFyUklIRC1TRlNOM2J3UHRtOHpVcHZMaG8yQl9ncWJsdFVFdzlSUEZZNVpWYTk1Y0VhN3Nsc1lqNDNwSW02Z0FqQ2N5aTdLOUxUV3Mw?oc=5",
+    "fuente": "El Espectador",
+    "fecha": "2026-12-15",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional deja en firme reforma pensional para 2027 y rechaza petición de Colpensiones - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcm9vRUxWbW81eHFiaXpWMUt1Z1Q3QzBTUk5ncTRPWktzMnhOZ2dhcll3U1pueHpkMlZWeVZKd2dURjhsUkh3OVQ5ZlBHWllJcm5NLVQ0MWtIZVgyZjV3c2ZBSTkxRXB0Y2JHVV9NR0MtOEFGYkN0bkkydjhxcHpzbTYwX0VvUUtRal9mOUhLWlRWc0owZ3ZqV19rUkdXVzlITlBSa0Y1VVRqMFVtQzVuYXAzLXZlMVBEbmF6YUhIcHAyZkcyMUJJU2tFa1Q4cXlxTm93OVhPZ3k5YnlL?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-14",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Justicia colombiana fija estándares estrictos de consentimiento para la producción y difusión de pornografía - Diario Constitucional",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOckdoYklJd0htQzZiQWltTWxKX1BmVDNsckliWWxSRThKZzdmbWtWc2pCMHBOM3hNQjdMNEhNc0FWUnVSZHhCdzgzeDVFMElUMmR6S0RyT1pFeHE4NWlZb25JQjNsX2pVRHJ0TWxMR2dKTEd6S2xvLTlaSERCUTlNb0xtMWlfNzNuUVpLVk4taW5NaFBiQnNjcU1zdHFVUTR3cnVEcllRc0R4bWdZNmQzNnFqWEsycURpaGY3RjF5M2U5UGJwZHQtX2tLTDFKeWt6a1FPMngyb3J5clBHOUdjM05KV0NCTy1qdUlSdDNR?oc=5",
+    "fuente": "Diario Constitucional",
+    "fecha": "2026-12-16",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional mantiene para abril de 2027 entrada en vigor de la reforma pensional - La Opinión Cúcuta",
+    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUFdZemRuT1lVaHVxTDBCVXA0U0xjY0tVbmlnWVRXM2lxd2lDblBuU0RHY1QxTkVmZ2ZOcEF6RDdGVTBIMEJHeC1YMWViU05leWtYc3R6V3ZmM3NKYjVESEJ5WjZWZnFKOGkwcHB2amJHa3BDNjVkTS1wekUzLV9KOEF2WG9YcVlDYlM2Nk93LUlDN0VxLWh6alNxbi01X0FJYzE2WDhuWDFPeW4xWlZYcEZtbWpfb3U1VkNV?oc=5",
+    "fuente": "La Opinión Cúcuta",
+    "fecha": "2026-12-15",
+    "consulta": "Corte Constitucional sentencia"
+   },
+   {
+    "titular": "Corte Constitucional estudiará las multas por portar sustancias prohibidas en espacios públicos - Howl.Link",
+    "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ibGlLbEhmSWt1MnUwZDcxUFBUNk41cjFMWmpKa0lFQzR5QkNaZEJYb3pMV0tfNTNqSmd3?oc=5",
+    "fuente": "Howl.Link",
+    "fecha": "2026-12-16",
+    "consulta": "Corte Constitucional sentencia"
+   }
+  ],
+  "Cláusula trampa (comercial)": [
+   {
+    "titular": "Claro, Tigo y Movistar acumulan multas de la SIC por más de $37.500 millones en 2026 - Portafolio.co",
+    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSC13UlVRM1ZfRGRic3BvQUYyak1DUnd4NU9uUTJ0NnkwS1pQc3U1WnFjVnlVdmY2SUE1MnJPeUV2SHh3R3J4SndTX0lXbEJRMXFnWnhLY1RLby01d3lFeHhYeFc1X042MUdRUlpwdFJFcTIwVWFkcmV1a3pRLVRzNUtTMVZhU01nU3FxT3pETDEwRENZeXVwTWp0bHF1dkdmUXN6dm1mc21QNVE3dnFtMS1SSzJMX3U2ck10OC1BYmRjbkMzZlQ00gHMAUFVX3lxTFAwQk9iNmlCSHNlY0RTbllJNHBncDFvcE5SNFZad25iSU4xUFphek5PQVp0OTZXcUpRT2tNa0FnbzFiN0FEZ2VjLURwVWdyTzNaYm5oeFN0akpoemp5aXVnLUVnNmJrb3RwVjdvVmtoaHM0UHMzRnh1WWttUlZlNnktd3lha2ozY0VQdnV6c1BvS19JSDdSUnpIN25zbTVNX3dWN3ZFY29xUDBDYThOYUg2bGJwSVBRRTlqTmJsbkNleDc2dU5RS0xYYVZDYQ?oc=5",
+    "fuente": "Portafolio.co",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "SIC reportó multas por más de $37.500 millones a Claro y Tigo/Movistar: sanciones responden a distintos incumplimientos - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZjJlNFVuMzQwOFJNMTcwWTlyUS1vS1Y5SHNSS2lwRXlkaEo3eTFvdjg0Zm9GM1hWQlhJWVVFRGJ3QXFwclcwQU0yTi1UeFplYjRJTk41OElacG5HeFhIM0c0U29aT1hZWmw0SERQTTBiZ2U5WE5RNURrRmNaNkZNc1M0aFg4V1lfeW55YzlTZklZY2JUTGhIY0NCaENkeTNyV3p4emJvTm5QcU9aRTdtY1FyWXpOVmM2NHc3SzhjT3A2eXlwb0N2MWNFeXNYSmdRaEEwR1lJcERPSE96QzNTQnJzUVA5ZHRjN0FnVXNuaHdwd9IBjAJBVV95cUxPMU92MzFyck1SQ2pzRnRQVXlTSS1LN2NvR1pHWEZsOUhvdmNQSDVfOHRVdWlxRVB6NEg0bDdsUjNrSFRCem1jTGI0RE9NcUg3eUpWZ3JQR0xvZ05ib29vbXl5dzdqSFJCRmdYdzZfblFNb08tQU8wWHJudklCZzBYX3FDRzVXN3J6X3kwc25INlFhZGNSXzhJdkFEbXBtV3dkemg3RVBsQzM3OEoyNEN5MnhWZ2trR0UyV21YX2RXTFdlaFotMXJTeGZxTzFEZDE3bllPMWd3bm1Sa0tuYWpZMUM2TEZ1dWl6YzRuN2w5Zkt1Q2tMbWFNZlpkenhVNWpjT2VTZU5sOERvTmNY?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "SIC ha impuesto multas por más de $37.500 millones a Tigo-Movistar y Claro por infracciones a usuarios - La FM",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZmVPTldHbzBOd09QcFIyUG5VeWp0VTlFNXhfOXBCZXlJa1VNX3gwN1ROcWxKWFRZZ3VNTkVCYnQtNGJ1SzhWS3hJRmZTWmRxV1FiUmRoWF9VT1F1MHNwOC1seWdWcS1OOTFXODZRQ2laRFlZT0hxRmxEbTB2SUZVLVNNMU0zTDhrNEJpMUZxUjBDZ3plYzI4czVMWnpRRVZKZTQwcVB3dUN6d3JYVUtUWG1uTTRabjZMRTdMVnV3TzVNTmY1S0Qtc0x4QnkyeUJPZlV3WVZka1hYZ9IB2gFBVV95cUxQVlF0LVRUTjNOYnEtU2lFSEFaVk9mSXFMQWlidDdQM3JNczZ5RUNGVzlqbGtKalhsUFVGRVhoS2FybEhPX0tSbEtKSWhRY1hRdkR0dXRSTFFkdFp1M2QtVUdyZVJmQUlfMmttODBSaVlvcTVRMFYyRmVtaG50NnFodUx5dWNJSFFEVTd3WG9CUkRxYUxBczZjOHlJNmc2bEI4MWxLNWFvQUtGM0VmLWRWdk5reVVRN2RlUllJU1ZSYmdDVDVYekJFNk5WMHp3endtYnREUk9XT1B3Zw?oc=5",
+    "fuente": "La FM",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Estas son las multimillonarias multas que ha impuesto la SIC a Claro, Tigo y Movistar en lo que va de 2026 - MSN",
+    "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbHVGd0ZiaDN0V1VLMi1rLTMyM0dmc3ZPbFZ4WUYweTNBRk5LdmJhYlV4SzdQNWVnMU5NLXVrcUFrc0t5Q2dvZ3ZRenE5WS1VdkdaN3hEbkxDZ2YySDBsNTV4LVFhd2xOZnVBOFJKc3JsY1hOMm1LNjdPT0lOLWx1bHQtbHNXUjhhY3ZMRHBjeWoybHVZTS1UaTgybnNWVFFqOVZQcERmTjBMVGJCQTc0ZUxmQl9UVnp4RUxSazlEdWxhOTg1MmczSjlDRnJJUWdUN1dyRHVNV2t6UExqQy1DeFdJZWxneGFlUG11dkdoUVB0aTVfLXp0RjNWcEFFcjJFbzFEcDM2cXdUQzhicy1ZSFRB?oc=5",
+    "fuente": "MSN",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "SIC impone multas por más de $37.500 millones a Claro, Tigo y Movistar: estas son las razones - Noticias Caracol",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVXhucVdMUExCZURMb3IycTNwMGE2eHdkY19makRLMDExelZtSzRJX1EzUGowTldGYnBENlZsRHo5eU9IRGI4amlFdHp5ZGNjdWtubVd4Zk5IUU1HZFI0dEVlck5JYm83YVliU0VPU0t4U1RDdldBbzZLZTJsTXhldjduZUJodDJmQ3FJMzdaUXlQdVRKeVJzcWw2ZHVkU19rcVpMMEJFY1JackVrMTM2eFRseEd2X0hQYjJKSlJPS1ZHUlFDU1hSREo4VUtoOTljMVHSAd8BQVVfeXFMUFdvQUhmQngwaS1oZzNzOHpmVEliSlRjRXlzeUhJaUlZTTNqV1gwTEZRbk1kZnBQa1Vqc1pIM1FQOXdHblo1S3ZWSW5iTUxweFRFRHFBbW12UWZLMm1SNXphNXctZnUxR0JMR0ZOcENMRXQtZzVYWDI3UkZYT0E2clM0UzdfRnA5Z1NfV1ZBMzRmZjJEcTlGaDU4enVIZ2V4MUozMG5QeEcwMEtnT0tvZkpHd3I4SW1nWVJWX1BWMGZiOG4ydmRDejZpUGV3QlVSVXhBUWZpQ2lQc294Q1o0aw?oc=5",
+    "fuente": "Noticias Caracol",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "SIC impuso millonarias multas a Claro, Tigo y Movistar por más de $37.500 millones: estos son los motivos - El País",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb0c5ZlJ5T05LSWd6eExxRGtlem9yTWVlZ0tpN1BxS1ZYb3Zqcm81LU9RN29JRUM4TDhHSkNEZG5DcDhVTzRkQnU1cmp3WEsyU01aNjBkcXUyQWF4UkZfc3M3a29kNnJ6X1JydWVNYzktb1dEWEdsODJfRXlPcFRWOHhmZDJFTkxqdFJYMmgxcktPREtWSmZWbkctNS1pUXJBQTZiTURxcW9OcjExQzVLQnQwUEV3N3FFXzE4TmdmalpnQXVTTUhRMTFQVnJDaWJ4VjVaRTloT3hoQWtRMkNR0gHkAUFVX3lxTE9TMTdpWVA3M3R1X0ZUWlg3eGJzNzdRTTQ4aVZSeGFOcHlleW1Sb2lvLTZFMlU1a21BT2pFOThvS0RkcUg2cGhmaWFOeVo2ZXNhaXZJSGYzdkVJRmdxLXdVa2NaazcwRm1IRWFRc0hLN0pqTTdJcjRLOGU0TU11Xy1URF9DNmJQZUdzQTVYMG9INUNfSDNKY1BHcnU0R2dHa3NZRUJsSDcyY3F6NWxmS3RyVFhaV1pzcnJUZ1JEVE1JMlozZU43QjJoOWtyQmtTbGozaXU5bWt6WTVpSWd0TDAtdzh2aA?oc=5",
+    "fuente": "El País",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Multas a Claro, Tigo y Movistar superan los $ 37.500 millones por incumplir normas - Blu Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWF3eDlvNnBQTEhieFN4VkpWUjRYWVZxREpxUDV1TW0zZFRzczhNa3k5WE1QTEhSazluY1BmeEh5QzM1WUYxU3pBN2ZzYWFaMEhLWklXLUtlUXB3Qjk4S1ZncWJOWFhmNW5DSVVlekhLZUJRcDNBZDJ6c1RZOFBFVmZkTUZHeXZKOHdac0EwVzNvUUhNdHg2Z1BVa2ViaTVjVkd1Rk5TVjJSUUljSHdsTS1VOERHQlHSAcQBQVVfeXFMUFdQSEVKTFVqb3ZwSGNyMmV6XzlJNUtkMXFoc0l2eVltYjR3ZGIwQWNBQjdya3U3X3FJVU5ERm1YVWk3WlEyQ2Z0eVJod2tNVW42Vzl3ZkNZZ0dPMUdpVzVsZklTSXVJTHI2TjFScmp1UWVyOFNnX0ZEeEVObGxoVE5xdXpoUHRwSHNGaXpOaDc0bjVTVGtFeEVMTTlSZl9UNzdUd01NWmtlS3FNZkg2UkQwLXZZbVlRV2ZSU1YxZ1lzQ1hBZQ?oc=5",
+    "fuente": "Blu Radio",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Claro, Tigo y Movistar reciben millonarias multas - Opanoticias",
+    "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalh5SmpqUEZlVkwxdTJxbGdUSWVXcXVxbUZKc2xmZktJX1hZSnlydHg2M29FRDNpSEVpVlJFcjlVSEZrdlBySDhXSkI3U0VhLS11ZWFtSS01MUstU2N0TWo2QTRmeGVKV2FHeUdzdkdPNnRKb25QU0JrVm9Ibk5lX3BsdmlDdw?oc=5",
+    "fuente": "Opanoticias",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "SIC multa a Claro, Tigo y Movistar con más de $37.532 millones por incumplir normas de protección al consumidor y datos personales - ELHERALDO.CO",
+    "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeEo5aEZvRUJSb2xjUUFpVHVXU1VFVG8tS1N5UDh5MVNTOUhoNzdBdUxad0tpcHJfQndSeTZIYXMydjlWR0ZPSFpPdk5xbjFkVmlzZlRaU0FlNGpJazhRTG1EYWoxdHRJZUhjM3UtdWlXWmpNR1hzWEJEU2dJMy1TWGxLU1RlYXZrb0lSQmI2amZrbk85Uzg4LXJ3Tmt0bGI3dnpkR3NObklDQkFCUFNHdjFPZkk1M1BVaHBMRXFENHB6S19FaXI3VzcwN25odUx6TFg1dW8tdlU0cmNxU2xKMWt0VHpCajZXdnNOaHR1WllRU1ppWEpmX0ZpMnA5YmJTbUhV0gGeAkFVX3lxTE44aVpyZ1FNdm9aelJaU2t1bFFFZ0l2cWhqNEZuLVdTWjJ1eGF5bUFfV3o2SkUtMXZLUDRnVVliay1zY0xLM1hVUXVNT3M2TXY4RmRfNFZaNUNhdmhicWpMZnJjdmthSzQ0UkpsYXpyVndsbEpmSFdyQVVQbmh4QjZscFNMek9ncmw3WXJRWXB1dmFKSUxORVBoMHg3dFpOaHN1Q3VFZ0ZuOHRjcEZUbkNXc3FhY2dOVlFSYndCMHktZWI2cTBPVUdJUkw3NDVlYnJPU0FONk1qeTVWbmE5aWtDQjhrVHFHbFpQNDdUTzZ6MlFkczRHeVRZaWxXcDZfVTZzdmRCNFRvRzU0cnM0SXFEWW1zYWhYQkM1cGFRUVE?oc=5",
+    "fuente": "ELHERALDO.CO",
+    "fecha": "2026-12-17",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Sancionan a Claro con 2.809 millones de pesos por contactar usuarios de otros operadores sin permiso previo - El Expreso",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOVJ6YmtGb2ZhTi0wakJmSFVYTEljN3NibExrRS1fX08xc3QwYmNGNWttTnAwMmFVRk1QbnJTRU9JOGlncjFfdDlCTGhUcURIVmtvUlB1Ym1yVGE4Tmprb0hQV3VWaHVwVmpENzJHdndMNy02dENEcHNoMWRxRURQVzBvTUpoMkdkck1kM1BvbnlpbWhnSXBGWlh1OVQ2NV9YNjhzd2lqbmdOaE5BZXdJb2N5ZXBjLUNka3d2R3pheUhuUTlKd2VWMWdoNXA1UQ?oc=5",
+    "fuente": "El Expreso",
+    "fecha": "2026-12-16",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Claro contactaba sin permiso a clientes de la competencia: SIC le impuso multa de $2.809 millones - CAMBIO Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkVSc2pzOGVFYjlGZjNidTFJN1haNWc2LWMxUkF0cjBBaWRyek84MDRXcGxPY1dkUldKaGdlclczOTBEdWJBQ1VoVDVrQ0F5WU5DRnVjc2hVeHBTdncydGtjNEJfNXJuZXhNZGt6R1R5V2p2TFBUcG1zVmRPeUJDZWdRb19FWndGaTRBcHdBczg0Z3JDbmR3RVFJOVR5bnBBY0lpYkZEaXhmSG1rRlllbEtlNWcyZk9EcU55dDFXb3lLVWJ5NkxFTnJFTjN2azlVaDR4d3JfSGM3aVRz?oc=5",
+    "fuente": "CAMBIO Colombia",
+    "fecha": "2026-12-16",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   },
+   {
+    "titular": "Claro, sancionado con millonaria multa por SuperIndustria; llamaban a usuarios de otros operadores sin la debida autorización - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ1JvUDhFVU1XS1pYWFJBbEU2dk13S2o0QVc4M191UTN6WUhTaG1udHRKS1NfZnd2c1pRTFNnVWU1LWpIY2xXeDg2X2h6QmhGcllFY1p3MjZIUkpNUy02VTVHTXpVZnUtNTc5NThIenJialVyNmFqeTl0LUpzS2pvN2l1OGpmaXhqZ2haXzJWc3d3d0l3RTk3Vzh0MS1QN05DemZXWF9BZFc0SlJ2bGJ1Wk1wVmxlSDMyeVZ3clJ2YzhTRndTV3RJNWpzRUp1aVNfWFNlazU1c3NsN3NKOFp5WHJRS2JGdlAxRlFITDYzMHZueXVONWtyVFJ0VGQ2bzg0aGJscGhtTURMa1JFX19HRVhkUdIBkwJBVV95cUxNQ1JvUDhFVU1XS1pYWFJBbEU2dk13S2o0QVc4M191UTN6WUhTaG1udHRKS1NfZnd2c1pRTFNnVWU1LWpIY2xXeDg2X2h6QmhGcllFY1p3MjZIUkpNUy02VTVHTXpVZnUtNTc5NThIenJialVyNmFqeTl0LUpzS2pvN2l1OGpmaXhqZ2haXzJWc3d3d0l3RTk3Vzh0MS1QN05DemZXWF9BZFc0SlJ2bGJ1Wk1wVmxlSDMyeVZ3clJ2YzhTRndTV3RJNWpzRUp1aVNfWFNlazU1c3NsN3NKOFp5WHJRS2JGdlAxRlFITDYzMHZueXVONWtyVFJ0VGQ2bzg0aGJscGhtTURMa1JFX19HRVhkUQ?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-15",
+    "consulta": "Superintendencia de Industria y Comercio sanción consumidor"
+   }
+  ],
+  "Aduana sin cuento (aduanero)": [
+   {
+    "titular": "Comercio electrónico en Colombia: los cambios tributarios que podrían modificar el mercado - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMVB2dkxlZXJPSXNUcWhEeGtFSzIyX3dBU2ZxcC1hY2xELXZIdHZJRDB1M2pxendLT2daTTBCSWFtenFiVVg5VmdFVkNMYktwTF9qdU5RMHdZcVYzYTNyVjhOOVBFelNrRklKTzJyT2V1b09hSVFfdFZKYmtnRjJpejJCdGdrb09qNmNqdUhTemF2S3ZpcEtBWU1ncU8wY1hIRmpEQmhOS2dyVUpGTEtBZ2dTRlh1dV9vbDJoZ3lnaDhhaDlKTlNKM0E2dnBQbEJoSEMySUg1Q3BYVEhCdHIzNnJaQVlab0HSAewBQVVfeXFMTnpFYVV5bm0zN2lwd2JHTWRabmpWSDRmTVJwdjNFLWItclpYdzRaMF9zRVJKc1BkNFJkTWtiTTMyUTFtd0NXdmkyeEVkTVY0a3AyaklBOUN4S0R3UTNETUVfai1jYnNfLWxseTgtRXRVSFl4bzBlcFUxOTYtYldtWGF4Z3BLNmU5WkVJSlE3VUNUczU4M1VwMUg0aE1ldDBhckRfd0tZU0p5MkZ4N0RSYWVZZkhEc3J0bEZUa0RkTVU0clA3bndyX1JkWVprQ0RpOG15Z2VYTHk5ZWtSV25GU2xrTVkyc0tVRnJDajU?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-16",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios - Actualícese",
+    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYXFVVDhmSjFaRjZvUExlcllFa1loX3EwNW8zUWtpMTUweG5HMGsySWNJU0JlNnBjVDFySHJPZVJCSGRCMkRjWUROTGNJNmFyTFJUaWJGeHVkQ3ZBTk9kY0EzSzFsOExYN1ZzeXlIODVienBn?oc=5",
+    "fuente": "Actualícese",
+    "fecha": "2026-12-16",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Colombia debate la aplicación del IVA del 19 % a las compras por plataformas internacionales - FashionNetwork France",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYmpzZFVUM3V3cHRPMTNjcnZPaHZsMWhuUEk2LTlvOU9UWjRORVB2SF85X1hCR0E4ZUg5SGltblR0b1ZNRTdFd3RLaEZPNGgtV0YxeUFsUU5MYjBoYnZ0bm5sWmVrZlp0dzVybjBvVFZDX3hPQS1ScXJJb19kdzQ0Mk9vVTBpZk1DUHllSGU5TjN5SkgzOWEwalJvQ3NBcTIyNzJjQktUTW1LbzdBU09qV1pwbXhaNDNOZkZWNnFGR3owZEhVd1d4akNoNFR6RVFuaFNVNA?oc=5",
+    "fuente": "FashionNetwork France",
+    "fecha": "2026-12-14",
+    "consulta": "DIAN compras internacionales"
+   },
+   {
+    "titular": "Presidente De La Espriella anuncia acuerdo entre Colombia y EE. UU. para eliminar aranceles: más del 80 % de las exportaciones entraría sin impuestos - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYnhuVjhSNlpBOHFxNjN3dTdiTDA3SUpsbGljcTJZTXlvdnlTX0EwM0N2eUtncmp1UDVPdDdyV0JEMHpSWnV1WVUzamkwNk43UjcxZHZaWTEybjcwOWhDUmFxSUhkaWliYlh1LXlRcE9qZHhtTlQ4cjBqSE5uM3hWaWtBWUhLdl9vNkdZeUpXcjJoYUlZOXk1dktSTFJ1SkpZM0ZyNG9JaXdBR1UxaFNPcmxsN01raG5VRXFQMF9LTkZSTmRGbGlISEkwYzJfeVVSblNGQWtSa1Rrbkx3LXJLbjFNbGs4aXBkSm44RzJydkUyYUVWbUU3UTZqcXdjTlpmd2RhTWNzTGNDWXo0MG1DTWZsNTUyOFVtS0k3aEJqZXTSAaYCQVVfeXFMT0tDaUM2OWZhc05GOGFNUjNPVVFaY3NNcVFNSmlVbkdZdGE4YkFEX0NXVXNrMXNlVnRjT3hFOEQ0OElLbkpxNHFlMG1UTGY0VlBWTDN1aEt3ekF1aTRVaFEteEdSSUs2WEZHM1hHRFRNaHRkMFZaVHQ0YXJsbUhlMlhEQ2dPUmphczlaTXdrNUdzY19ydVQ3dDR4VWdJWGNBVHc1UzgzRlRGcVhpelBoNDVvdWdHYmpsbTNTekJNalRiQ3Fiek5zakEzQ0ROcW1NTFRTZElMUG42WERSTmNyUVFpTVNrdDFmT0plX2h5TmlENGtESEJqUWR6enZvTlhBZ1ZDYmYxTjlSc3Y0dVJ2eWVPVDdac1JYTElBTXMyVXNNalhvT0J3?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Colombia y EEUU anuncian acuerdo para eliminar aranceles a varios productos de exportación - Telemundo San Diego",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2dULUJOR0lnWXctNGV0OFVtN1pTSFpYV2dIWWtLcWM2R2dBS21WcDhPUFNOZUJqdzc3SF9Ka3l2aWxCNWRTWHhzb0RqVF9hVjlTQVR2T0xubzlRay0xR182WHMyQWNDbUVJeF9yZE9paV82b2o2cG9WQ2U3NWFWN0lJMkt0aGF0YUF2MkFfVXc5ZEJzXzRoUE5OVHprUXJJcUxpcDhISFnSAbABQVVfeXFMUGRXaXJZaEhsaGVKeW1mUTNhc01NY3k4Q3YzNVh3Y081ZkpDdzA1RG5qaG4yMFNLRmFCeDNLRmZtODJ1T0VrY3JpM3AwOFRydUhJckxfcUVqZS1PaThOY0Jqc1RUMEQ3OFF1c01lWnlkSVRnTmZCUE1RMTBQRWlpTGZESGlWa2h1M1JlTUNrbHlfajZmRUVLRkxVX3Nndk13YmtyRlZPZUJ1QXhheko3cXI?oc=5",
+    "fuente": "Telemundo San Diego",
+    "fecha": "2026-12-17",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Abelardo de la Espriella anunció un acuerdo comercial con Estados Unidos: flores, artesanías y otros productos no pagarán el arancel que impuso Donald Trump - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQmR1TWU5REdlWDBRZU93bExKREFtTTRUSDhHcG03M2U3MzM0anVjVmRLS3U4TW1obW0wLVpRcThHeXB1by1sRlY4akJwc1lIMWxtai14SjVRSWZDVVo3STVjbGlGT3dzMjVTenFQUGl4ZW45NGY0Q0EybDVtQlFkUlNwYl9PbXRSNTdlcXJ5dWJBUHZJbjJ3Zkx0WWY3U1FvT3JFWk95QlZqcWtMVEIwTVExZGVPTk1iYVYwamw3LThQb2hHQVFjTXBOY19hbkVtWlMtTG41MWZ4WE5WTzcteURSQm5VUlBfREFncU1VX294NUE1ZjZxRXdYdDdEQlVGUlMzam14eEkybnd3bkYxWS12S2N4MUtsZFJlYm85WG1yQy1UWUHSAcACQVVfeXFMTVFlYUdxaTNKQlRlLVExb041aldyVEF1cG4wS0lEY243ak9VbWFmLWNPSFVJMTB3Tk8wZGJrOVhLT1VfM0czMHZfM0xxU3IwVlBfYjlSMDNlSGRpTy1RNXJ3WGE1QnVrbTBCUXpaRDc2UERwVGlVLTE4MVd2TFhPTmdQRkg1dVZlUFo1cENpSUFiaHp1RlBRNEdhZjhiUHpFOUdveGV2TzJyZmxQSmgxQndwNjZIcWdYbTRBajdMRzZtakozU2MwRm5JbFJabzVneTRRU3Zka00xalhCaWRqVmhVNGxDSTFWX2VobVphN0l6X3BJcDR3cEtzR0xyRjdPX3FGX1phUFVWMTNFRVpjdG9rLVVBamVHam85LUZGZGZ0QjZqN3lISXUzUDlpUTVPb1VDMHpVeG5NMy1kQlFyQno?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "EEUU elimina aranceles para el 81% de las exportaciones colombianas - Corrillos",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3dFX1VyMXJSaF9mZUJvdXVINmNLM0hZaEFiZElZM0JlMkFCZTY1YUdZa2xKMF9lblpLU1hROFY5U0xQTmFGM0Y0X19pYXNTM0RSTy1kWlJPcGZxd1liMlg1aVFXYTBWQ1B1SVVRS1BqdFZRV0FON1BKa2UzUDllendJeDA1cFVFMVRmRzg1MUJNdW9RXzhmRThKQkQ?oc=5",
+    "fuente": "Corrillos",
+    "fecha": "2026-12-17",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Abelardo de la Espriella anuncia acuerdo con Estados Unidos para reducir los aranceles a Colombia - CAMBIO Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkRQNmtxVzJGVlZnVUd3dTF5YUx4aXlZQnFrUEstdnZjS0NYQk5mOXF4eTdYcXdxekVMWEh2dGtHc2hnZDNKeTFCWUVaRU5XREdpLWlRTThzeE5QVVhXeGQxRTk4VXY2NmFFaVRJMGpES1k2YXdLVXIxcXEwVEYxbnpZaHprYmtFXy1qMWJDTmdwZw?oc=5",
+    "fuente": "CAMBIO Colombia",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Gobierno alista alza de aranceles al aluminio y alambrón hasta el 35 % - El Espectador",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZjbW9tQWMxRE1OYXRNeWlMSzNobENiNXZqd3JTRmUwT1U1YjU0enFXX3N3OEpFQzZtNDRQVm03ckliZ2dsVWY4Mm0ybTNLLTV1YTdWeUdDdWk0Zk1yRkZDUUtVNENXY0xhTmNfQ2dxMlRDUElPdmpiaXFrb3pJQVl4WlZRalVyRUR0UmNKU0I2Qkg2Vi12ODVYS3g0bDJxN0JFa0JCR1U5eFpINUV0MVdmNVVmMjJ1enJmOGp30gHSAUFVX3lxTE4zRHRvcmxNdnN3UWZxc2pHUTVmZTZuSmVYUnpwdGt3dXdzU0FEei1OaS15ZHhSekE2VEQwLXpXSDdFZkFfU3l1TTF1Vy1WZENVVEh0YTJHQW84MUV0ckU4U1AxRE9TS2FhOVZkNlhtb3ZxUlhteHBPcWpTeVFBaC12TkF4VVRzb3BNYTctWENVQnNaUzNEcnJ6NkJWcWl6Y2xRNDlmUFdLZEQxUkVEY3RmM3hOYV9jOGI3MHNWdGJhRUVIRjNlV0gwRlVUUGdDTFFRZw?oc=5",
+    "fuente": "El Espectador",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "La Casa Blanca se pronunció tras el acuerdo con el que Colombia y Estados Unidos buscan eliminar aranceles: estos son los temas que se negociaron - El Tiempo",
+    "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZXlCTWEtUzVGbUQ2RUxWTFlwZ0swNVBhZG00bm0yek9vdXItV1Vid01ZNGF0MWZydEI4LWpZdkdOUWtsSTkyMVV2QWM4U3lHZHpBNzlsd1I4Yk55Q1hVSlVicmo5THgyTlFDenRGUEFOSlhQd3Rnbm9YWEI1YWJ1WVR6akpiQzh3eHdCTGp6MHJfOXNqTEt3aEFEaEYwdVRSZTB2ODdXR1lEb0ZMNi0xWFNnNnhWcDdaMHBRb1ZJLXVjTm5HUnhXN3AtcUlQUW1UOVlLZWFfSTUzSlJDSWNoNVBCVGNaejFZeV9fSS1abF8wSkxOTlBfWW9VSU4xNTBmSEJ1djdqSUxaWnBHY2hiRzFrTHQ0UEl1WGZaMWo3a2VuVFFr0gGqAkFVX3lxTE44RldxMFJoa1ViQmpOX1pqUm9ueXNWa2J3T1VWRHlmSl95VFNBdDJYdi03Qk5xczFhSFhrUnBnbDIzdWZZb09fdXZDX3o4SHVkeVFUbGhjWW9hQVUyVENjNERYTUhkWGltdXV2Q0dQX0l0a0Fpdi1FOGVQa0N4VFRYQ3NuS05oN1dFdjNZY0JCdXVKS1VMZFM1ZlJtckQ5cWRyajNaRjhpZ0ZLa1p3dFdvVHkwQ052d0tLeERHaXliMDRZS1hBOU9seXZBWHpnalRYUndZaG4yZ2FZdHpVMlE4OUQ1S1hxdWRMaEg4ejZLaU5faE0weE0wS0J4QTlzdXpWaDQ5QllhbnhqNUlYa255eWZTc05ieEc3SFZycFl4bUdYM0FNbmJkaVE?oc=5",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Colombia elimina aranceles para exportaciones por US$2.100 millones - Opinion Caribe",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFQwd1BtbkpoTVNsNmpLY2dtZWtoa2tVMXJOSGozaUJqd1ZTZWhDU3kxRHFzZHBjTXlabFhxVDZKcUFaRFRpYmQxdVhyOVd3MERGSE80dkYwc29EY3NVT0lQRmJEZG5oRjJNZkJ0QXpGTDBoSW5pTklyZkNOOHhOX1ZJQlBQNTI0WFVEZzhqRm1WalY0cFJKdUFKWjhhRHJPQlNzWlRzd1JfcUNT?oc=5",
+    "fuente": "Opinion Caribe",
+    "fecha": "2026-12-16",
+    "consulta": "aranceles Colombia decreto"
+   },
+   {
+    "titular": "Estados Unidos revela los detalles del acuerdo comercial con Colombia para eliminar aranceles: estos son los compromisos negociados - ELHERALDO.CO",
+    "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS05VZm55VmpnQmp0RHZvX0VxYnpQVEFfX056eGxadk4zTzY0azhFM1ctMDZ4VHo0YVFVLW5LVlptTWF0NVNpZkhac190YkJraXNGcFA0WVI1UlVLMm5WOVV3aGY1dHEwejRZd3dGeW83UGJhdVRGLU1DYUlXSUNZaGJGczNkNzFyVm1kTGxtbERJUEFaSTlsMzgtVmpJNnlSbTNBOEVxRXJZT3hPOWl0a1JzaXFiX2k0V01LRTgxc05xWlRCNXF1dHZaMHZLellrbWplU1ByaGNfOW5wVThjeWRSNkFQbDluOFdwaDB2LXd1MVJlSFREZENjVXNpRGYzdURzbkdSUdIBogJBVV95cUxPUGIzb196YTJxbDVHMDFZd3RnOG1xdGRONWxRWGZQS1BVT1pxSmxyNGdWSWYyQnJxVm9mNHJQLVlSMVNsLXp5QjZqNHhxc3BZMHdSOFYtWHpUVXEtSWVnTmVxU1RmTTlvZXJ1NGlGRHBvSXY1dWpneWRXeGpaa2hLejdYdkxLcGk1Z052VHl3Nk5vNEJBUHVmWDh0TlkzWG9nLXNEeDllMVppMjdFQXlJMy1XLTJzRjNQWVhDN3hmRXNXeWVPdTFZa05VeEhlbExDVEpWQ3FFMmpJNnRsa21LODZsdmQyOFhIUVJqWEtMTVV5Q3gzUklKYXNPNzJ3YTRxS2liYW04X2lrY05kcFZLQlBmX2EzQWtpNE8ydXRBc2tRQQ?oc=5",
+    "fuente": "ELHERALDO.CO",
+    "fecha": "2026-12-17",
+    "consulta": "aranceles Colombia decreto"
+   }
+  ],
+  "El Estado te debe (administrativo)": [
+   {
+    "titular": "Los detalles del fallo que tumbó millonaria indemnización al magistrado Vladimir Fernández - Revista Semana",
+    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3I5dTVDX19VdzZfUFpzTHFkRk5TbkNBLVlCU3VrVmZxbHp4QnhNZEVlRXlQTm1iRDFNRk1KOHhmYzA0VlpZdm01V1N2TW5nazNwLXRsNHFyT1NhTjRLYkJiMGJVaUtXOXVvSTBvQzZPdV9FV2FmWVlNLUVCQjZLRE1iUWUyVnFrbUZyVlNWWno4Qk9YTzIxNVFMQW1SNVJKSW0xZU9MZWdOMDhhUXpJY1E0eEhEUXJVWklaVjlNcUhxaXlSdXE5Y0FoamZ1QXJndmxz?oc=5",
+    "fuente": "Revista Semana",
+    "fecha": "2026-12-16",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado frena tercera tutela de Krasnov y califica su actuación como temeraria - Caracol Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUtoakZCN1VNTThDbWhhbUVFcHE2bmJCcnYwd1FQdHhXOGlTNzdUYXZuM3IwejVoNDNoajdQRUFqOVdXRFI1X1BmcWhITjNVRFl3enF6SXphd09NTVNWVGpwV2hEQ0FFZldHWEYyVENIb3hDLXNMOWRHUjdvaVBneFpqLXBzc1V4VmFBcXhMNUMxdE9xLTV5aFo2NDU2MHBoZElGWHY0T1ZJbFczc19mS3BrdGRjZ1hOUUxUaGg1cW3SAdQBQVVfeXFMTjM1UkQ5alRFQlRqNnEzWVQ4aVh0aW43ek5nWkxRUWZ0anN1ejRuVUdfUk5TU19GTkRBeVo4eHFzNk9odC1GNTR3MjYweDlpenltS1VfM0t2enMteVFlM1JhX19nN214RDBNaF90REFhRkJWX3VMMU9yTEtPWXFCVGtXTkJQcU85Y3FKVW1NYVR3UEZCME5uNnlsU3FRekNUWjZ2cFp2cDVoQTQ3U1kzZ0VmR0xiV0V6SWRpWEVlSWZGbkpLOG03MXQwT2M2Qlpxc2lzTWU?oc=5",
+    "fuente": "Caracol Radio",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado negó demandas que buscaban tumbar elección de gobernadora del Magdalena - El Espectador",
+    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTmVHdkdRbXBjTFV0SnBWekNyV1I4OEhLRUM4NXdNNTN4LVFJVlBucUM4MW05Um5BRFdQaG10NXRfemVnQkZSNFVHTTBmQmhzSWVEWHVxLWcwa21uZ2lhWnltNVdGeGVuS3NJX2ppMXRIa1ZRMHFyV25DdmF5T0ZycGhFZnpUTHFYQUxFbkg4b3hLWnBnZzBDanoxZ1Z2amJMcG9XSHAwandUSG9nakRKTXY5Vm9oYXkxclpXWm9aVGpZT3Iyazk3MWFXUG5GQVRVZXc0MjhFYjHSAewBQVVfeXFMTTloa1NoWjg1MzdVeHV6UFdVS3U4ZVI3aDVjM21xQ3VxWXVvMXhJS1VzTURsX0hvd01ETGlLOU95QjhWRnAtZlFXUWZNeDRsdkd3cUpDY2hXZnlVM3lnT2N4NlR6dWRzdjJodWF3VnZlMGlxblQ0MjRpaGo2MHdYZGZONlNnQTdXS2I0c2c1ZGRrb25LdUMwSXM2U0VCdHVMOGpqZ1dVblZKUDcwNmROZkNBZUFjb01pNFlWU29zQllTZ0x0dGxsUWFpLTZ1S3ZvaVlVb0RLWlhsWnFRZjhqcmRCTXFVRmRPN3poNzc?oc=5",
+    "fuente": "El Espectador",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado tumba fallo de $1.400 millones a favor del magistrado huilense Vladimir Fernández - La Última – La Ultima Noticias",
+    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWHdNU1FrcnVfLXhodmZ0Sm9BU2RqYWF0dnRJa2JFWnJCZDhlRWdkVWlnNzJ6NGZ5bTZmYk5hZnp1eDZvaEhXZWRmb3k4OU9BV3NPVFp6OUM5ME1DQ296ZXpKbDNZTU9uYjdLN0thbzB1WlNKS3FiUUpIbjhCNlduUlBMVzh5bDNLUFpZeVZ6YVZHRDVyR2ZoakY2bnF5akFVUXVOTFNmTHJjSkFLX2NyNzJWelM5c2xJdE9XMjlKZmlWU2l5bXBDc3Vram9LTXc?oc=5",
+    "fuente": "La Última – La Ultima Noticias",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Mikhail Krasnov esperaba que el Consejo de Estado le devolviera su cargo como alcalde de Tunja #Tolditos7Días - Boyacá 7 Días",
+    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDVDb0VIa1NGR0NnM2dyNlNZX2MyMnljbkh4QlBsRGFqb2h3Uk5DQ3VzYVFBakxJbkEzV09qYWRsRTJJY29TcE8zSUxrZThSckoxVTExMVltSmhaTC1NWnVpME9FeDVwVGhtTTJ4MXg1M2kxcXVFUjBXeWxyMF9IUjlEYmFTbWtWUlpDUHRFc3dqWWhjNHViNDlIZ0ZHZ0ZTQThfMDFMN3NmdjNqR3Z6djdwRl9vdWg1Nk9fLW11SnoxbTN0Y1psaXVKMU90dlE2eWVWbTVLNlNWcjFoUk5NZQ?oc=5",
+    "fuente": "Boyacá 7 Días",
+    "fecha": "2026-12-16",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Colombia. ¿Qué ha pasado en 2026? - Cuatrecasas",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aVEExelFYSG1kOWVENjBqLW52aWJab0lCOVhNc3d6dWRhMW11YTZ2R2JCOHotYVBiQVdkdDNaRmx3TU9KSnlqLUJDNTJBTmVWVnBZa0tzeElSS1RwSUM3Szd3R0dablBjc2ZISWE1bFgtQ01fSTRv?oc=5",
+    "fuente": "Cuatrecasas",
+    "fecha": "2026-12-14",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Corte Constitucional mantiene en firme fallo sobre reforma pensional, pero aún podría cambiar su fecha de - Valora Analitik",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZUZWMVBGS2NQaHY2bVNxYUVtbjdUQXV0RHA3TWJOdjhOY1R0VTd1SDNjOTNUV1BSenBfQzFhVVlzZm0xdHQzUXZsaldoeUgzOUpRZkFlSWNFX0pBeEpGNmtsMkVDQ1lMcHBRcWZVRlVvMU16Z1RSZXJOXzNCQzVwNmpDQVp4c1lnQTNkeUhzYTB0WUU3aW5tRXJTQ3JFd2MxWmZmTjl1ZjNJd3V6SXNvTjhfaGlxVFU3UTJPcDVmSnNWYWFJSy1vTFpSR3pWWWNlMENZcnBtQUNSLXFkYTRYbW93NzNscFpV0gHuAUFVX3lxTE90aDFFclkyNXpkY2NLTkdjMTRjMnNzZ1VtcEVXZHdFZkx3YVhySTlXQkZzWnFZbXRwbk1TOU8yYXpUaF9kX1cyUnhNaXg1QU85VVljSzZ6WkowdU9YWXJyQmlVSnBWRFFVcmRFNHRPYTlaM09XQ2RqNF9aUUJGZzZSNmR4Wk5JWWlqT09LTnNhZ1JRWkw1T00taThlNkVCX0Q2OEJiYUo2QUpGTFBWS3p2YzR6ZVRiMG5ITTRVYWxSSlRMdDQtU2k3Z1lyZmw1NVZpZzVZY09WQlpZTThhczZXbUpQQWotSUYxdVVrQXc?oc=5",
+    "fuente": "Valora Analitik",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consejo de Estado le niega al magistrado Vladimir Fernández indemnización de $1.400 millones - Agencia de Periodismo Investigativo",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWRYRmRhNUdNbzNrQWtJY3E2M29CX2lGOVhpbGpobU5scW9wT1kzQ09KWkxUaVRBNlZGbFJwYlV3WEhRb3ZhUDFrT3k4YWhfb3FwRHMtR1VhVWlGaEllUE5OZlp6SllHejc4WWRXanhJSU9DVUtmUTBHbF9ubWFQS251RWNvUEdUeWx6eGljWnM5TGNjYlN5ZDRQdXpKdUJBYWpLMnFxYXhpT1VpN0pMdVYwODBEMGRwV3VSMTVmdVRrVjRrSlpGZGdhM1g?oc=5",
+    "fuente": "Agencia de Periodismo Investigativo",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Tumban indemnización de $1.400 millones a magistrado Vladimir Fernández - La Silla Vacía",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2lPSi1lb09iSUN0RlZFTGVJNkNXQU56NUtCOFlZaG5SVlRLMl9RN2FOQmxtQ3FrM2FvM3hPWXllQWZlZTE3ODRJekM3bGQ3bnpNMVl2cGdoelk0M1RsOGFjWTJXVVRLQjZ0aHpTY0o4alFOWExweS0xUFBScUQ2Rm5Nc2llajVkZmhUdExMQlRMR2pCeW1vRUZJb1RPdDN3dkwzWVo3bDJFOGFTS2FVbHFWYmJJZw?oc=5",
+    "fuente": "La Silla Vacía",
+    "fecha": "2026-12-14",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "El enemigo como forma de gobierno - Las2orillas",
+    "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0bVh1a25PUmJ4V0hQakNnQTRzUnAyTm5KWGFYMm1fTUdia0o3ZHp3RXFrRWpqT1dwelNZbHFKV3FCSGtrZGZYT09OTkpPNUlaa2RSbjh1VDN0SHR1Q0pOMVFIWHN5bnU5bWdmamRB?oc=5",
+    "fuente": "Las2orillas",
+    "fecha": "2026-12-15",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Desde Cormanizales y Cotelco celebraron fallo del Consejo de Estado que permitirá feria taurina - Caracol Radio",
+    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGZnU1VSUDA1bHh4aVRkckxwYU9PWXc5NVVZeHVuUkZ6NHZJZFR1N3l4SzhMa1dGTEp5dnQ0YkxpejhRNlNlS2hWTzlWTVM0aXJjbHRDVUhjdXlHbzlDNy1aeTBzS2IwS0tXb1p2bXlTOWNkUGdaZFpjZF9CTGRYU2VwdUhrX3YybWNoOWVqMlEwNGhETnBOYlp6R09HNl83aldmQ3ZiVFRQc1NDRnFVcW5kTjhrMExCdHRPTUZFQW53OTZfVWxz0gHbAUFVX3lxTE9hQUJLaVZXZ2picHQ5bVNlenZpdHJ6dlpHbGZ0V1M5eWtBSk84RTBkLXRRWWJBWjdPS3AtdmVOT0ljdDVDNnlOMllPNXZSSUVZRjZUYWJoUDVBSnUzbkhQWF91TGZLSG55YmEwZ1ZLeDJCTFd1Yy1jaU5EeHNGbUxFNE95NldkTHp1Qld4emc3Sy13V25DMVNfRGhtNlBnSHp0ZVlSMVZFSVE1QlFSZlUyQThYVUtDUnhCYVNOVUxXcTR1dy11ZXozRXhHUXJpYXJSRDltaVFMLTJydw?oc=5",
+    "fuente": "Caracol Radio",
+    "fecha": "2026-12-14",
+    "consulta": "Consejo de Estado fallo"
+   },
+   {
+    "titular": "Consulta ‘previa’, pero después: el atajo de De la Espriella que desafía tres décadas de fallos de la Corte - CAMBIO Colombia",
+    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVko4M1lrOTNsX3pKVG9WcmxVZ055WVYzbTVCWVlBanRwRng5MTdlMmxLRTEwN1lKUHg4bkNBZV81Z0hYdVVFazBOZElCaERQak10UFdSN0ZjZ3RUekZkcUpuSTZnX01VRGtCdUdNa3RBQTNUVWFwX0R4YnVIVGZfdWZjSDh4N0stcmVfRzNsNnBhUmwtbTg5bXdQNGFnMXVrbFNvNXdPdkVreTd4WjZWdVlWQ0RQbWwyUGRBczRBNkpPMk9WUlBQeGUzc0ZwYzRtdEpGal9SU0J0YXNPQ3c4YmQ0dkg0YkxC?oc=5",
+    "fuente": "CAMBIO Colombia",
+    "fecha": "2026-12-14",
+    "consulta": "Consejo de Estado fallo"
+   }
+  ],
+  "Mito civil (civil)": [
+   {
+    "titular": "Ley de Rentas Justas: qué cambia para inquilinos y propietarios en la Ciudad de México - WIRED",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGFBbVc1Nmg3Z2VaenhjYzNjYzZZbHZ1QWZHU2daTXFxS2FCcTVMTWY0cnJCczlLN193LU13dmZiWmtCeGJUVW1LOEJEZEI5cmFrS0RyMERYckFFaXcwUG9pbjhkZXA3STJtclo2aC04aUtVVnQyRG5WSUc4MlllOG9JRDN2eDlwSFZYNzBPNldWc0szV24taWZjZjZ2Q21tUUJSYlp2RTVNM2FNcVdWUUZkU3dUdGc?oc=5",
+    "fuente": "WIRED",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Nueva Ley de Rentas Justas de la CDMX: por qué está desatando polémica y qué cambia para propietarios e inquilinos - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPekpiWTBFZ1ZyZTF4T2JEelVDRkF2bmpfMVpUQTM0Yk5IVS0yeTlQM3RpM3M2aklGUVFDakdXWXc4SFRFR2Yzc1NKZE1FbDB2VnRHQWUxd2ZxNkNFVUZucU95MjhnZDhNa2RRUXBpQmRqQk5JUlBReHNkYjdDczk5WXFHdHh3LWtFd1RkTmwwa1c4eWo0VlQySUY3WHh1MlJsR0wteVFobVRZdGtEMHFaeV9yRng0aEZSX1NMRlpoSmQ5MWh5RE5JU0l1Y1lxVEx1YVV0VkJrU3FMNlZHNkdISjVwNXNzLWl6U3FIY3NSZ2NiNXRCWnkxWkFR0gGUAkFVX3lxTFA3U1ZwajQ5Q2Vsa3VWckdRWGVwaXMzMDRfZE53OFJvdDV1WmJGMGZSakR3UHZsWVM4b0xWN1RUTm5URWNfRm83M0JfRDMzdnEwQnZDc1Rldmpvc0hIOHBHbndNajZQcDZ5bXdoMXAwZWlPMzNXUnZPN2dBQkl5ZGVhYnlhVGpobl9oUUdNY1hfRGNPdUpkdmVZRElPS252Tmdwczh0Nk82SXpRNHJLY2pWU3pKN0xDUVNnY3Q1aWN1TDhQdFJhZHhhUmFqMjdyUzFSLVhVTWItS1NuUmNHYURnQkk0ekp4eGphTlBlQUdoWVFzczRBOGtFWkRfSlRGMjctYV9BbW1IZVRfQ1dyS1FzRUJlWQ?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "¿Rentas más justas o menos viviendas disponibles? Los efectos de la nueva ley en CDMX - UnoTV",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnRlSmVWZ2M4Q0EtTGRwNWxkNS0weGlzMG5aZmlQOUI3Z0VtSGdkRHF5Sk1xakhXNHhXRm1CQ0xuVVhKeEVyZF9qSGJ4dDZQT3lQV0JISXpzZzFubFJOU0U3b2twUHlad3ROTFFsOVFhWjFuM1pNZ0NJZkJJYWNHbnZseEFQcFlrYlpwMi1Db0RMMDJ5eHVIb05lUVJwRzFmR3ZjUmJCMUI?oc=5",
+    "fuente": "UnoTV",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "PAN advierte riesgos para propietarios e inquilinos por nueva Ley de Rentas Justas en CDMX - UnoTV",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVS1kVzJVNzFWNElkQzhKUGhLbFY3U1FObUdxRWVoaW9oUjlKZEd1cnJPQ3pkX2JOVkhPNkJIc1JRWlZDTkMtZmlGNmVzMTYtVXFmbVBSdTliOVZtQTZCM2tScmlpQUV3a3ZlT0NSUkY4NTY4LU1HY1NvVnlzRkJIX0pMcnN4aXhyR2RZQW41eXl3NFllSzBkdlRja1llZjRqTkhmX01KRUVkbk80WUFQV19RMGVwVHF5dUo4aFBZbFg3VVJKc2FXaTRfejYwSU1NRjlQcg?oc=5",
+    "fuente": "UnoTV",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Ciudad de México aprueba la ley que liga el aumento del alquiler al de la inflación aunque cambie el inquilino del inmueble - EL PAÍS",
+    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDByRllzT3RURk5qa29PSWlPUEZkYnVzTmZCLVJVcGlINjdTa2w3c2pDOTFYSERqQ0VwTXh2ZHZjSngzOHlFeFdqZ0VSUXlLSXBMYVgzVUJPUjVWQW1JUzJaekVyaGw4MnpOS1d0TkpUeUxvMlI5b2htQWlMTGNpd3pwS1RRZzVFejZJU0kzc3VybXFCdnNRSV9LRWJUVmUzMGtnMUpCRnhoZU5sZW9kRi1jcHB2bEFMcmoweV9CYlZEaDlPQm9FMXQ2eTVfZTcxSkxWVnA4QmwtblpaSDh6aVNxYXpHXzBrWG5rbThMLWtTc0k5b3NqaNIBjAJBVV95cUxPMDJ6Nm4yYWZCd2FMMFZhQWtreGlWNzE2TGlBVVpmYXRKZlhzMWJLLU10d0d3eWdxNC1NVEpUN1NMOGRCckthX1FXWi1ZV3ZGdXlPV0d3eGFoSkdSeTJVN0VSNTl3Yk1tNnRjZlRfZVhWNTlhb2o4Uy1nN1pWNjJLU0tLTlFkcTItNjZHaE9VOVlKei1ybG15SkYwQjY0QnpLRVpCaUtaQXljcGV1VGdwVVFIMzl6TGVwZ19HbFJMRnQzSkhoWEJ2NG9HUU9fZ2lIT2dnVVQ0Znl0d1BtTE1keUFsZ2Z2TmRPR1FEeDJoMHdSbVI0bm9GWmJpZURCNk1WX1ZReEJFS1RMNGdK?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "El mercado de alquiler de CDMX, bajo nuevas reglas - El Economista",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzVVdVc3cXF2dmx1M3daQjRrMVZSam1WY1E2YjNubmx4OGVyTXZmSk00NHRjbjFybDBwSEJYak8wUTBsRWlCTmt5eUtQU1FHU05jT3RHSlh1WGhpV3ItR2k5VU0zTHpIOTNTRzBjUEJmXzVhTTd5R1BLdGdodkgwUURUSDcxOE9WUWMycHJKX0dncVlnS1RxTGpkZ3VLdFBZUDRZ0gGoAUFVX3lxTE9IbUJGUG1yZHZPdmRFOHpHaG5ybzFKdk9rZERpdXA4cTVQWXNRZkR5YjlUdGFVc2ZUdVlqOEYwU0U2ZGd0S1lsMzZ5Uy05ZGI5c2tOaUVfQzd5YkRWRzV5REU1STNISngzUTNCYmxROVFsTDRLc256Q0t6UFo5dDViclI2ejB1akNVUWtuQlM0SU9xQkZLOGZpbTJiMldhS01DOXpWVVUwSQ?oc=5",
+    "fuente": "El Economista",
+    "fecha": "2026-12-17",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Ley de Rentas Justas en CDMX no basta para garantizar vivienda a precios accesibles, advierte especialista - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbEtjWlBvV21yZUV5RGNyOXBzREFLSUJIU09kdW03eDhfSVJtQnh6ODJpUjFtVFNoeElURV91NkJBWU1lMHRtb01JUUc5NWYtTTZCcHdEcTdqZXZSRmFNNFBfcVBjdmpKa3Y4MG1yTlhIM3ZWS0c5eXdWbzZpNDNuaVJVcjBrM3MtajZGSExBdkJjZl9ia0VYVVhZN0FrYXMza0hWN0lIRTduT2FfSHlXZFVDYlRzb0gwRDJhTVhRQkJFLWdVb1REd0VXREoxTVJ4akJtakctbG9OZDl6MGZlbkVR0gH8AUFVX3lxTFBIYjg3cmVEQ1lPTUk0SjNaZ294VjZYbDJXYlZJMFg5TmVNMmdOMzFCcUNzcVZRZ2hTbEFnZ2JuMC1LcFFHcG5LZE1obU9tT25JSGRsYWJMYjVoaFg2aEFGWU4zQXFXTTVaYUFqUmhRaGIwMEM1VUNsWEhvOHZxRVBBRTh6ZC1TejJucnBvQ2pQYlZwYmRBRHdWRlQ0WWxVYUV3Q3dFY3ViaUtjbTBOOUwtTW00TDBrdEhHSlNmMmplLWwyM3FDVVU2ZzlRLUg5ZENHSlJTRURiSzNYWTMxeVBWWFJacnRpeDA0b05QZ2VvSHJwWFlGbEJHOElkcQ?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Congreso de CDMX aprueba ley de rentas justas para frenar aumentos - TresPm",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3o4cldYSVF6MjdKRkRQdWF6MzhTR3hvdWEzQjczMzc3REdIdldVeVU4M2hLVGZxZEtNU1JZN0xUVExiOU5raVc2aGI3dFVKLWdCaGIyMVNEbmRSYjdkaFdQUEJIejJRTVhTTktKdHM4aHIxV2pFcV92V0EzYXNqSmhPaW9xMmY1S1NmSnJnYS16V1Ywd3lqN2xxekZUN21iV090MzBxM2VyMjc3TkZkRQ?oc=5",
+    "fuente": "TresPm",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Ley de Rentas de CDMX divide al Congreso; aprueban límite a aumentos - El Economista",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWJ5VmZTaDN3bVJyWEVfeDJSR2RQZy04UENJNFFZaG9wRjQ2WkI5S3hrcE1RWS1mSVNZWTBkZFNQS0ZOTVJGZ3lEaVd0MDRXNkd3Y0doNWQ2enZmbVhkM2E1dl9ZWHJPbXhLLXlXZ2dEdkRpZW5iMi01VWZjT2lPczljbmg0V0o3RGV0V3pIeHNfZWRsdkhpbmpnVU0yaXhPQkdUMHkxV3N4LXJrc3Q2bUlPcVAxaWx1RHVNMF9vc9IBxAFBVV95cUxPMlhMUzZXcWJHLXRFeWtrZm9KR3F5YTZaMWQ3S1FmdDcxcHdseHg3dm9VX21GVlBscG0zcEM0bWJWTHF5by1UWndFWWFHYnB2eUtvclc4T2ZpWldIU2RoTTMycFg2Rjc4NUpXWTFIVTh4b1BjNG9jelpuMnY0ckg1MTFnQ3ZSd2xLYjUyeTZyVXVIVHlreURhMWFncDQ2U29KWmUxcWZZeFNPbWg1dkVrZ3BNRm9XVE5UZUNqY2RpM0tYejNQ?oc=5",
+    "fuente": "El Economista",
+    "fecha": "2026-12-16",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Estalla protesta frente al Congreso de CDMX por la Ley de Rentas Justas: “¡Desalojo no!” - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEtubFNLSjhOUUs2QXc1MHdvcEJpWTZnM2ROc0ZKMGZrU05URnZFWnJQbENtaWREVWRDSm5BZmUwZW1ic3V2WjRuX25HSE1SQVdxY0M2ckRNUUYtaVF0OVI4RzBvLVRDaFZqY01zTGdUbklJVllDak80S3dHRnFWazhkNmg1R1lRaWc1NVV5a3Y3dUpWZERNWVVjbWlpczJvb3ZiX1BQRzRMN0hTYzZadEc5MUo2eTFFemd3YTBUcmR1TGRO0gHfAUFVX3lxTE1pV3NoUVZUSnVqUm9VZThlTXc1Qm9ZdExUNFNRWTdobzlVSWpUV1pLSnlWSFBQb0ZEbmRBN2NqSEFfYTQzUjVuWU9xbFY1S1U3NkN1TVJzb2pzUnZGQUhPUGRLSzZqNGhyMU9ZQzhWQ2JpWDRUTlNQcXc2NUtMUnZEdmV6Ri1DTGc0MmpBTnVzbk84cVI3UVkzY0hwS2dJTFhRdHBZeXZSYm1CY25ZMWh5UTVuUnJ0ZnRzY2lUZ0xodktsdUZSaVRqTzByUW9RMlFKLXBqR3oyVWJYZEo1c1U?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-15",
+    "consulta": "arrendamiento inquilinos ley"
+   },
+   {
+    "titular": "Cinco consecuencias patrimoniales y pensionales de permanecer casado tras una separación de hecho en Colombia - areacucuta.com",
+    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWF3VHhMZVRnUENpblB4dDlrZDJGX0U5Si1ERTNGeFhpbnR0akwzVlJXOHd3U1VPMFl4MFF1bVlkQzlibFdLSV9JWk5lN3ZzTVFoWnQzQkp5S0VhT3RlMkZFZ1oxaWhoQTFzdTlKS2ZDT2ZXbDViQ3hYcGJmaTZUX1hGcDR0ZnVUYXQ3ZlhOTFVac0xQNG9oQnYzMUt1QUt1Q0oydmptLVptS0VYV3NMVFFuekpWeUpFYXB3ZkJxcDFNTDlYQWtWWlQ1WjlFR2laMkdJ?oc=5",
+    "fuente": "areacucuta.com",
+    "fecha": "2026-12-16",
+    "consulta": "unión marital de hecho Corte"
+   }
+  ]
+ },
+ "alertas_conflicto": [
+  {
+   "titular": "Proyecto de carbono negó información a indígenas en Colombia - Periodismo de medio ambiente y turismo de Bolivia - Laregion.bo",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSDVQMTVLcGlmVk1CS29hY3l4RkFwcXVqMUEtRVU3UmY3eFBlYmxSWGNVM0t4MEM0YUR5S2t1SXN1SHljVzRiSHF0RExlbXUxRzREbFJxQTljaTEwRXRyY0x5eXFTUFRENzd0MTFPZkxnb1hGZ0R1d3RhSDI?oc=5",
+   "fuente": "Laregion.bo",
+   "fecha": "2026-12-16",
+   "serie": "Fallo de la semana (constitucional)",
+   "motivo": "posible conflicto de interés"
+  }
+ ],
+ "errores": []
+}
