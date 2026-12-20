@@ -12,6 +12,7 @@ Actúas como productor audiovisual y director de fotografía de video vertical p
 | --- | --- | --- |
 | Grabación real | Juan Camilo graba con el celular el guion aprobado y lo edita con el ritmo de la sección 8. Su video se sube a `redes/<id>/reel.mp4` (en el JSON, `"formato": "grabado"`; el robot no lo produce) | Formato principal desde el 6-dic-2026 |
 | Avatar a cámara | Guion aprobado → voz clonada en ElevenLabs → lip-sync del avatar realista en Higgsfield → subtítulos y titular con el robot | Cuando Juan Camilo no pueda grabar |
+| Voz con imágenes de apoyo | Voz clonada + 4 imágenes de Higgsfield (sin caras, textos ni logos) que entran con una palabra del guion, con zoom lento y fundido; titular arriba, subtítulos con contorno abajo, números y recuadros encima (`video/render_voz.py`, campo `tomas`). Caption: "Voz e imágenes de apoyo generadas con IA" | Plan B cuando no hay grabación ni créditos para el avatar (instrucción de Juan Camilo, 20-dic-2026) |
 | Voz sobre texto | Voz clonada + texto animado con números, recuadros y zoom de entrada (`video/render_voz.py`, campo `edicion`). La foto real de Juan Camilo (`video/marca/cara.jpg`, sacada de su video de carros eléctricos) sale grande en el gancho y pequeña junto a la firma; `"cara": false` en el JSON la quita | Plan B: solo si no hay grabación ni avatar |
 | Carrusel | Láminas de 1080×1350 hechas por el robot o en Canva | Miércoles y sábado |
 
@@ -71,6 +72,14 @@ Diagnóstico del 6-dic-2026: los reels de voz sobre una lámina quieta llegaron 
 2. La pieza lleva `"formato": "avatar"`. Al aprobarla, el workflow "Producir piezas" genera solo la voz: `redes/<id>/voz.mp3` y sus tiempos en `voz.json`.
 3. Lip-sync en Higgsfield con Sync Lipsync 3 (`sync_so`), `sync_mode: cut_off`: video base + `voz.mp3`. Unos 3,6 créditos por segundo. El resultado se guarda como `redes/<id>/avatar.mp4`, o se deja su URL en `redes/<id>/avatar_url.txt` y el workflow lo descarga. Desde las sesiones de Claude en la nube la subida directa a Higgsfield está bloqueada: se importa con `media_import_url` desde la URL pública (`https://hablaelderecho.github.io/video/base/juan-camilo-base.mp4`, media_id `5d32eace-b453-43d3-9b1b-092d3790a455`, y `https://hablaelderecho.github.io/redes/<id>/voz.mp3`).
 4. Al subir `avatar.mp4`, el workflow arma el reel final: franja azul arriba con serie y titular (el video baja para dejar la cara libre), subtítulos con contorno sobre el pecho, números a la derecha, recuadros bajo la franja y "Voz e imagen generadas con IA".
+
+## 7c. Voz con imágenes de apoyo (desde el 20-dic-2026)
+
+1. Se usa cuando Juan Camilo no graba y no hay créditos para el lip-sync del avatar (unos 150 créditos por reel de 40 s). Una imagen cuesta 0,75 créditos.
+2. Cuatro imágenes por reel, 9:16, en Higgsfield (`model: auto`). La instrucción sigue la sección 6: "Vertical 9:16 editorial photo. [QUÉ SE VE]. Deep ink-blue and warm ivory palette. Upper third kept clean. Realistic, calm, no faces, no text, no numbers, no logos." Solo manos o personas de espaldas.
+3. En el JSON: `"formato": "voz"` y `"tomas": [{"imagen": "video/tomas/<semana>/NN.png", "url": "<url de Higgsfield>", "en": "<palabra>"}]`. La primera no lleva `en` (arranca en el segundo 0). El robot baja la imagen desde `url`, porque las sesiones de Claude en la nube no pueden descargar desde Higgsfield.
+4. Antes de programar, revisar un cuadro de cada toma: si el modelo metió texto legible, caras o logos, se cambia la toma y se vuelve a producir (borrando `redes/<id>/reel.mp4`).
+5. Las reglas de la sección 5 aplican igual.
 
 ## 8. Ritmo de edición (referencia: video de carros eléctricos, cerca de 500.000 reproducciones)
 
