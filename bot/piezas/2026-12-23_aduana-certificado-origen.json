@@ -53,7 +53,7 @@
    "titulo": "Antes de importar de la CAN",
    "lista": [
     "Pide el certificado al proveedor",
-    "Revisa que no tenga más de un año",
+    "Que no tenga más de un año",
     "Con Bolivia y Ecuador, el XML",
     "Que cumpla las reglas de origen",
     "Sin certificado, pagas arancel"

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-23_aduana-certificado-origen",
+ "publicar_en": "2026-12-23T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tipo": "carrusel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "¿Le compras mercancía a Ecuador, Perú o Bolivia? Entre los países de la Comunidad Andina hay libre comercio, pero el trato preferencial solo aplica si pruebas que el producto es originario, con un certificado de origen expedido por la autoridad del país exportador (Decisión 416 de 1997, art. 12). Vale un año desde su emisión (Decisión 923 de 2024). Con Bolivia y Ecuador ya se intercambia en digital: el certificado es el XML y el PDF es solo referencial (DIAN; Resolución CAN 2455 de 2024). Ojo: la etiqueta 'Hecho en' no basta; operaciones mínimas como empacar o reetiquetar no confieren origen. Cada importación es distinta.\n\nMándaselo a quien importa para su negocio.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #ComercioExterior #Importar #HablaElDerecho",
+ "imagenes": [
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/01.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/02.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/03.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/04.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/05.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/06.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/07.jpg",
+  "https://hablaelderecho.github.io/redes/2026-12-23_aduana-certificado-origen/08.jpg"
+ ],
+ "verificar_norma": [
+  "Acuerdo de Cartagena (Decisión 563), Programa de Liberación, arts. 72 y ss.",
+  "Decisión 416 de 1997, arts. 7 y 12",
+  "Decisión 923 de 2024 (art. 14 de la Decisión 416: validez de un año)",
+  "Resolución CAN 2455 de 2024 y nota DIAN del 29-abr-2025 (certificado digital con Ecuador; Bolivia ya intercambia)"
+ ],
+ "norma_verificada": true
+}
