@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-25_mito-codeudor",
+ "publicar_en": "2026-12-25T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "'Soy codeudor, a mí solo me cobran si el deudor no paga.' Casi siempre es falso. Si firmaste como deudor solidario, debes la totalidad de la deuda y el acreedor puede cobrarle a cualquiera de los deudores, empezando por ti (Código Civil, art. 1571). Solo el fiador simple puede pedir que primero se persigan los bienes del deudor principal: es el beneficio de excusión (art. 2383). Ojo: ese beneficio no procede si se renunció expresamente o si el fiador se obligó como deudor solidario (art. 2384), y en los negocios mercantiles la solidaridad se presume (Código de Comercio, art. 825). Antes de firmar, lee cómo te estás obligando. Cada caso es distinto.\n\nMándaselo a quien te pidió que le sirvieras de codeudor.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Codeudor #Deudas #Pagare #CodigoCivil #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2026-12-25_mito-codeudor/reel.mp4",
+ "verificar_norma": [
+  "Código Civil, art. 1571 (solidaridad pasiva)",
+  "Código Civil, arts. 2383 y 2384 (beneficio de excusión y sus requisitos: no renunciado; fiador no obligado como deudor solidario)",
+  "Código de Comercio, art. 825 (presunción de solidaridad)"
+ ],
+ "norma_verificada": true
+}

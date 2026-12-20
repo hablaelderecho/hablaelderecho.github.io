@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-21_fallo-reserva-bancaria",
+ "publicar_en": "2026-12-21T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "'Es reserva bancaria.' Esa frase no sirve para negarte tus propios datos. En la sentencia T-412 de 2026, la Corte Constitucional dijo que la reserva bancaria no es oponible al titular de la información: si te hicieron una transacción que no autorizaste, puedes pedirle al banco los datos de tu propia operación, como el dispositivo desde el que se hizo, cómo se autenticó y a qué número se enviaron las alertas de seguridad. Ojo: el derecho no es absoluto. El banco puede restringir algo para proteger derechos de terceros, pero debe justificarlo; invocar la reserva de forma genérica no basta. La Corte le comunicó el fallo a la Superintendencia Financiera. Cada caso es distinto.\n\nMándaselo a quien le robaron por la app del banco.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#ReservaBancaria #FraudeBancario #CorteConstitucional #Bancos #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2026-12-21_fallo-reserva-bancaria/reel.mp4",
+ "verificar_norma": [
+  "Corte Constitucional, T-412 de 2026 (9-dic-2026, Sala Sexta de Revisión, exp. T-12.060.568): verificada en la relatoría oficial el 20-dic-2026"
+ ],
+ "norma_verificada": true
+}
