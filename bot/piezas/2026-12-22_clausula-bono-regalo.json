@@ -40,7 +40,7 @@
  "caption": "'Este bono vence en tres meses.' Si el bono de regalo se pagó por anticipado, su vigencia mínima es de un año, contado desde que se expide o se activa; pueden darte más tiempo, nunca menos (Circular Única de la SIC, num. 2.18.3.2). Si es por un valor en dinero, lo puedes usar en consumos parciales hasta agotarlo (num. 2.18.3.1), y el bono debe informar quién lo emite, su valor, la fecha de expedición, la vigencia, qué pasa al vencer y sus exclusiones (num. 2.18.4). Ojo: usarlo por partes no alarga el plazo, el saldo que sobra no se devuelve en efectivo salvo que se pacte, y los cupones promocionales o los puntos no entran en esta regla. Cada caso es distinto.\n\nMándaselo a quien está regalando bonos esta Navidad.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#BonosDeRegalo #DerechosDelConsumidor #SIC #Navidad #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
- "aprobado": false,
+ "aprobado": true,
  "edicion": [
   {
    "en": "año.",
@@ -90,5 +90,6 @@
   "brillo": 0.88,
   "calidez": 1.04,
   "subir": 260
- }
+ },
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
 }

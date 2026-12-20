@@ -31,15 +31,15 @@
   "basta"
  ],
  "guion": "[confidently] 'No le podemos dar esa información, es reserva bancaria.' A ti no te pueden decir eso. [short pause] Lo dijo la Corte Constitucional en la sentencia T-412 de 2026. [seriously] La reserva bancaria protege tus datos frente a otros, no frente a ti. Si te hicieron una transacción que no autorizaste, puedes pedir los datos de tu operación: desde qué dispositivo se hizo, cómo se autenticó y a qué número llegaron las alertas. [short pause] Ojo: no es absoluto. El banco puede negar algo para proteger a otra persona, pero tiene que explicarte por qué. 'Reserva' a secas no basta. [warmly] Mándaselo a quien le robaron por la app del banco.",
- "fuente": "Fuente: Corte Constitucional, Sentencia T-412 de 2026 (Sala Sexta de Revisión; comunicada el 18-dic-2026)",
+ "fuente": "Fuente: Corte Constitucional, Sentencia T-412 de 2026 (9-dic-2026)",
  "verificar_norma": [
-  "Corte Constitucional, T-412 de 2026: confirmar fecha y texto en la relatoría oficial (por ahora solo hay reseñas de prensa del 18 y 19-dic-2026: La República, El Tiempo)"
+  "Corte Constitucional, T-412 de 2026 (9-dic-2026, Sala Sexta de Revisión, exp. T-12.060.568): verificada en la relatoría oficial el 20-dic-2026"
  ],
- "norma_verificada": false,
+ "norma_verificada": true,
  "caption": "'Es reserva bancaria.' Esa frase no sirve para negarte tus propios datos. En la sentencia T-412 de 2026, la Corte Constitucional dijo que la reserva bancaria no es oponible al titular de la información: si te hicieron una transacción que no autorizaste, puedes pedirle al banco los datos de tu propia operación, como el dispositivo desde el que se hizo, cómo se autenticó y a qué número se enviaron las alertas de seguridad. Ojo: el derecho no es absoluto. El banco puede restringir algo para proteger derechos de terceros, pero debe justificarlo; invocar la reserva de forma genérica no basta. La Corte le comunicó el fallo a la Superintendencia Financiera. Cada caso es distinto.\n\nMándaselo a quien le robaron por la app del banco.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#ReservaBancaria #FraudeBancario #CorteConstitucional #Bancos #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
- "aprobado": false,
+ "aprobado": true,
  "edicion": [
   {
    "en": "eso.",
@@ -77,5 +77,6 @@
  "fondo": "video/base/fondos/kiosko.jpg",
  "fondo_opciones": {
   "calidez": 1.02
- }
+ },
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
 }

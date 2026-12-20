@@ -40,7 +40,7 @@
  "caption": "Si trabajas en una entidad pública y pides tus cesantías, parciales o definitivas, la entidad tiene 15 días hábiles para expedir la resolución que las liquida (Ley 1071 de 2006, art. 4) y 45 días hábiles para pagarlas desde que esa resolución queda en firme (art. 5). Si no paga a tiempo, debe reconocer un día de salario por cada día de retardo, hasta que pague (art. 5, parágrafo). El Consejo de Estado unificó que esto cubre cesantías parciales y definitivas, también de los docentes oficiales (SUJ-012-S2 de 2018). Ojo: si la solicitud está incompleta, te deben avisar dentro de 10 días hábiles, y la sanción no se paga sola: hay que reclamarla. Cada caso es distinto.\n\nMándaselo a quien trabaja en una entidad pública.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Cesantias #EmpleadoPublico #Docentes #ConsejoDeEstado #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
- "aprobado": false,
+ "aprobado": true,
  "edicion": [
   {
    "en": "día.",
@@ -91,5 +91,6 @@
   "brillo": 0.86,
   "calidez": 1.05,
   "subir": 160
- }
+ },
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
 }

@@ -27,7 +27,7 @@
   {
    "titulo": "Cómo es hoy",
    "texto": "La reserva bancaria no se te puede oponer sobre tus propios productos y operaciones. El banco puede negar algo solo si lo justifica, por ejemplo para proteger a un tercero.",
-   "fuente": "Corte Constitucional, T-412 de 2026"
+   "fuente": "Corte Constitucional, T-412 de 2026 (9-dic-2026)"
   },
   {
    "titulo": "A favor de entregar todo",
@@ -48,10 +48,11 @@
   }
  ],
  "verificar_norma": [
-  "Corte Constitucional, T-412 de 2026: confirmar texto en la relatoría oficial"
+  "Corte Constitucional, T-412 de 2026 (9-dic-2026, Sala Sexta de Revisión, exp. T-12.060.568): verificada en la relatoría oficial el 20-dic-2026"
  ],
- "norma_verificada": false,
+ "norma_verificada": true,
  "caption": "Opinión y debate. Esta semana la Corte Constitucional dijo, en la sentencia T-412 de 2026, que la reserva bancaria no es oponible al titular de la información: si hubo una transacción que no autorizaste, el banco no puede negarte los datos de tu propia operación invocando la reserva de forma genérica; solo puede restringir algo si lo justifica, por ejemplo para proteger derechos de terceros. La pregunta es hasta dónde: ¿la IP, el dispositivo, los registros, los datos de la cuenta que recibió la plata? Mi opinión, y es opinión: los datos de tu operación, siempre y rápido; los de terceros, por orden de una autoridad. Cada caso es distinto.\n\n¿Todo, sí o no? Te leo.\n\nInformación general, no asesoría para un caso concreto.\n#ReservaBancaria #FraudeBancario #Bancos #Debate #HablaElDerecho",
  "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el cierre de los reels (compartir en vez de guardar).",
- "aprobado": false
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
 }

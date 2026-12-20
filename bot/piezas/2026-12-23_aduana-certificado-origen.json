@@ -74,5 +74,6 @@
  "norma_verificada": true,
  "caption": "¿Le compras mercancía a Ecuador, Perú o Bolivia? Entre los países de la Comunidad Andina hay libre comercio, pero el trato preferencial solo aplica si pruebas que el producto es originario, con un certificado de origen expedido por la autoridad del país exportador (Decisión 416 de 1997, art. 12). Vale un año desde su emisión (Decisión 923 de 2024). Con Bolivia y Ecuador ya se intercambia en digital: el certificado es el XML y el PDF es solo referencial (DIAN; Resolución CAN 2455 de 2024). Ojo: la etiqueta 'Hecho en' no basta; operaciones mínimas como empacar o reetiquetar no confieren origen. Cada importación es distinta.\n\nMándaselo a quien importa para su negocio.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #ComercioExterior #Importar #HablaElDerecho",
  "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el cierre de los reels (compartir en vez de guardar).",
- "aprobado": false
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
 }
