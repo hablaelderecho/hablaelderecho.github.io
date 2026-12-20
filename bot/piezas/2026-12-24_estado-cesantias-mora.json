@@ -37,7 +37,7 @@
   "Consejo de Estado, SUJ-012-S2 de 2018 (aplica a cesantías parciales y definitivas y a docentes oficiales)"
  ],
  "norma_verificada": true,
- "caption": "Si trabajas en una entidad pública y pides tus cesantías, parciales o definitivas, la entidad tiene 15 días hábiles para expedir la resolución que las liquida (Ley 1071 de 2006, art. 4) y 45 días hábiles para pagarlas desde que esa resolución queda en firme (art. 5). Si no paga a tiempo, debe reconocer un día de salario por cada día de retardo, hasta que pague (art. 5, parágrafo). El Consejo de Estado unificó que esto cubre cesantías parciales y definitivas, también de los docentes oficiales (SUJ-012-S2 de 2018). Ojo: si la solicitud está incompleta, te deben avisar dentro de 10 días hábiles, y la sanción no se paga sola: hay que reclamarla. Cada caso es distinto.\n\nMándaselo a quien trabaja en una entidad pública.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Cesantias #EmpleadoPublico #Docentes #ConsejoDeEstado #HablaElDerecho",
+ "caption": "Si trabajas en una entidad pública y pides tus cesantías, parciales o definitivas, la entidad tiene 15 días hábiles para expedir la resolución que las liquida (Ley 1071 de 2006, art. 4) y 45 días hábiles para pagarlas desde que esa resolución queda en firme (art. 5). Si no paga a tiempo, debe reconocer un día de salario por cada día de retardo, hasta que pague (art. 5, parágrafo). El Consejo de Estado unificó que esto cubre cesantías parciales y definitivas, también de los docentes oficiales (SUJ-012-S2 de 2018). Ojo: si la solicitud está incompleta, te deben avisar dentro de 10 días hábiles, y la sanción no se paga sola: hay que reclamarla. Cada caso es distinto.\n\nMándaselo a quien trabaja en una entidad pública.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Cesantias #EmpleadoPublico #Docentes #ConsejoDeEstado #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
  "aprobado": true,
@@ -83,14 +83,28 @@
    "texto": "Reclámala por escrito"
   }
  ],
- "formato": "avatar",
- "base": "video/base/juan-camilo-gris.mp4",
- "fondo": "video/base/fondos/estudio_escritorio.jpg",
- "fondo_opciones": {
-  "escritorio": 0.75,
-  "brillo": 0.86,
-  "calidez": 1.05,
-  "subir": 160
- },
- "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
+ "formato": "voz",
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-21/08.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155014_2d65baad-706e-4f62-bd27-6ace644c0b62.edc6665cf23a18682cacfda77535fbd66b8ecdd389b7d13571adad1fd378d5be.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/09.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155016_528a766a-1ff9-487f-b852-db67975edad1.7a15183782944fb1fae08ce4af848ef5f2398f02fbdd245161ebf1802a2e800d.png",
+   "en": "Dos:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/10.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155013_9d943754-f5eb-43ee-a7ed-2b43bdd7928a.943c4a37ad5b9c719dfc8d8a5e4286e79dc9669e5a2e0e21ba43786e9c09a3ce.png",
+   "en": "Tres:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/11.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155015_4411e3ec-934a-4c11-b491-3aba0b3c5dea.png",
+   "en": "Ojo:"
+  }
+ ],
+ "nota_formato": "20-dic-2026 (chat): sin créditos en Higgsfield para el lip-sync; Juan Camilo pidió reel de voz con imágenes de apoyo (Higgsfield, 0,75 créditos c/u)."
 }

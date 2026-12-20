@@ -37,7 +37,7 @@
   "Ley 1480 de 2011, art. 23 (información)"
  ],
  "norma_verificada": true,
- "caption": "'Este bono vence en tres meses.' Si el bono de regalo se pagó por anticipado, su vigencia mínima es de un año, contado desde que se expide o se activa; pueden darte más tiempo, nunca menos (Circular Única de la SIC, num. 2.18.3.2). Si es por un valor en dinero, lo puedes usar en consumos parciales hasta agotarlo (num. 2.18.3.1), y el bono debe informar quién lo emite, su valor, la fecha de expedición, la vigencia, qué pasa al vencer y sus exclusiones (num. 2.18.4). Ojo: usarlo por partes no alarga el plazo, el saldo que sobra no se devuelve en efectivo salvo que se pacte, y los cupones promocionales o los puntos no entran en esta regla. Cada caso es distinto.\n\nMándaselo a quien está regalando bonos esta Navidad.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#BonosDeRegalo #DerechosDelConsumidor #SIC #Navidad #HablaElDerecho",
+ "caption": "'Este bono vence en tres meses.' Si el bono de regalo se pagó por anticipado, su vigencia mínima es de un año, contado desde que se expide o se activa; pueden darte más tiempo, nunca menos (Circular Única de la SIC, num. 2.18.3.2). Si es por un valor en dinero, lo puedes usar en consumos parciales hasta agotarlo (num. 2.18.3.1), y el bono debe informar quién lo emite, su valor, la fecha de expedición, la vigencia, qué pasa al vencer y sus exclusiones (num. 2.18.4). Ojo: usarlo por partes no alarga el plazo, el saldo que sobra no se devuelve en efectivo salvo que se pacte, y los cupones promocionales o los puntos no entran en esta regla. Cada caso es distinto.\n\nMándaselo a quien está regalando bonos esta Navidad.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#BonosDeRegalo #DerechosDelConsumidor #SIC #Navidad #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
  "aprobado": true,
@@ -83,13 +83,28 @@
    "texto": "Solo bonos pagados"
   }
  ],
- "formato": "avatar",
- "base": "video/base/juan-camilo-blazer.mp4",
- "fondo": "video/base/fondos/estudio_estanteria.jpg",
- "fondo_opciones": {
-  "brillo": 0.88,
-  "calidez": 1.04,
-  "subir": 260
- },
- "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
+ "formato": "voz",
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-21/04.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155018_2bf2a2ac-1395-4225-b206-b01ff63a3b2c.83afa67dee89ba9b966f5091f410dfbeae7eff2fbb27d2eacaa52466f5db59e7.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/05.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155017_74f19257-a04e-45f9-b2ef-59d2b6d80e72.9fc3bcc66ed944217207d3006d1ae9467e9644e26a6f6fc100fe91e5bf7da7e8.png",
+   "en": "Uno:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/06.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155016_676312d7-7984-4b06-9bbc-413cce39452b.png",
+   "en": "Dos:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/07.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155017_c487b3a5-44f7-44ea-9ee1-0741b287d1a3.6f1b3dce1ba523c2648f97e86b2ef3d73d322be34ceff8a7d8ecba8fbfa2fba8.png",
+   "en": "Ojo:"
+  }
+ ],
+ "nota_formato": "20-dic-2026 (chat): sin créditos en Higgsfield para el lip-sync; Juan Camilo pidió reel de voz con imágenes de apoyo (Higgsfield, 0,75 créditos c/u)."
 }

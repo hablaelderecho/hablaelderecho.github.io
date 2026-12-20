@@ -185,6 +185,63 @@ class VideoFondo:
         return self.ultimo.copy()
 
 
+class Tomas:
+    """Imágenes de apoyo (campo "tomas" del JSON): cada una entra cuando suena su palabra ("en"),
+    ocupa la pantalla bajo la franja del titular con un zoom lento y se funde con la siguiente."""
+    FUNDIDO = 0.4
+
+    def __init__(self, lista, palabras, tw):
+        self.items = []
+        norm = [_norm(w) for w in palabras]
+        desde = 0
+        for i, tm in enumerate(lista):
+            ruta = os.path.join(RAIZ, tm["imagen"])
+            if not os.path.exists(ruta) and tm.get("url"):
+                os.makedirs(os.path.dirname(ruta), exist_ok=True)
+                try:
+                    urllib.request.urlretrieve(tm["url"], ruta)
+                except Exception as e:
+                    print(f"No se pudo bajar {tm['url']}: {e}")
+            if not os.path.exists(ruta):
+                print(f"Falta la toma {tm['imagen']}; se omite"); continue
+            ini = 0.0
+            if i > 0 and tm.get("en"):
+                obj = _norm(tm["en"].split()[0])
+                for k in range(desde, len(norm)):
+                    if norm[k] == obj or (obj and norm[k].startswith(obj)):
+                        ini = tw[k][0]; desde = k + 1; break
+            alto = H - CABECERA
+            im = Image.open(ruta).convert("RGB")
+            esc = max(W * 1.1 / im.width, alto * 1.1 / im.height)
+            im = im.resize((int(im.width * esc), int(im.height * esc)), Image.LANCZOS)
+            # oscurece un poco para que el texto con contorno se lea
+            im = Image.blend(im, Image.new("RGB", im.size, INK), 0.28)
+            self.items.append((ini, im))
+        self.items.sort(key=lambda x: x[0])
+
+    def _vista(self, im, p):
+        alto = H - CABECERA
+        s = 1.0 + 0.09 * p
+        cw, ch = int(W * 1.1 / s), int(alto * 1.1 / s)
+        x, y = (im.width - cw) // 2, (im.height - ch) // 2
+        return im.crop((x, y, x + cw, y + ch)).resize((W, alto), Image.BILINEAR)
+
+    def cuadro(self, t, total):
+        img = Image.new("RGB", (W, H), INK)
+        if not self.items:
+            return img
+        idx = max(i for i, (a, _) in enumerate(self.items) if a <= t) if self.items[0][0] <= t else 0
+        ini, im = self.items[idx]
+        fin = self.items[idx + 1][0] if idx + 1 < len(self.items) else total
+        v = self._vista(im, (t - ini) / max(0.1, fin - ini))
+        if idx > 0 and t - ini < self.FUNDIDO:
+            pi, pim = self.items[idx - 1]
+            prev = self._vista(pim, min(1.0, (t - pi) / max(0.1, ini - pi)))
+            v = Image.blend(prev, v, (t - ini) / self.FUNDIDO)
+        img.paste(v, (0, CABECERA))
+        return img
+
+
 def ease(p):
     p = max(0.0, min(1.0, p))
     return 1 - (1 - p) ** 3
@@ -229,7 +286,7 @@ def circulo(foto, d):
     return f, m
 
 
-def poner_cara(img, foto, t, handle_w):
+def poner_cara(img, foto, t, handle_w, pequena=True):
     """Cara grande en el gancho y pequeña junto a la firma el resto del video."""
     d = ImageDraw.Draw(img)
     if t < GANCHO_CARA + 0.4:
@@ -242,6 +299,8 @@ def poner_cara(img, foto, t, handle_w):
             f, m = circulo(foto, 2 * r)
             capa.paste(f, (int(W / 2 - r), 680 - r), m)
             img = Image.blend(img, capa, p)
+    if not pequena:
+        return img
     f, m = circulo(foto, 76)
     x = int(W / 2 - handle_w / 2 - 96)
     d = ImageDraw.Draw(img)
@@ -432,9 +491,14 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voz, "-af", f"apad=whole_dur={total:.2f}", mezcla], check=True)
 
     modo_avatar = os.path.exists(avatar)
-    if modo_avatar:
+    modo_tomas = not modo_avatar and bool(pieza.get("tomas"))
+    if modo_avatar or modo_tomas:
         L.update(bloque_y=1640, num=(W - 150, 650), contorno=7, recuadro_y=430, fuente_y=360)
-        fondo_video, sup = VideoFondo(avatar), capa_avatar(pieza)
+        sup = capa_avatar(pieza)
+    if modo_avatar:
+        fondo_video = VideoFondo(avatar)
+    if modo_tomas:
+        tomas = Tomas(pieza["tomas"], palabras, tw)
     base = fondo(pieza)
     foto = Image.open(CARA).convert("RGB") if os.path.exists(CARA) and pieza.get("cara", True) and not modo_avatar else None
     handle_w = ImageDraw.Draw(base).textlength("@hablaelderecho", font=SANSB(34))
@@ -446,8 +510,8 @@ def main():
     inicio_fuente = max(0.0, dur_voz - 4.0)
     for fr in range(int(total * FPS)):
         t = fr / FPS
-        if modo_avatar:
-            img = fondo_video.cuadro().convert("RGBA")
+        if modo_avatar or modo_tomas:
+            img = (fondo_video.cuadro() if modo_avatar else tomas.cuadro(t, total)).convert("RGBA")
             img.alpha_composite(sup)
             img = img.convert("RGB")
         else:
@@ -465,9 +529,9 @@ def main():
         if pieza.get("fuente") and t >= inicio_fuente:
             fuente_final(img, pieza["fuente"], ease((t - inicio_fuente) / 0.5))
         if foto is not None and not en_cierre:
-            img = poner_cara(img, foto, t, handle_w)
+            img = poner_cara(img, foto, t, handle_w, pequena=not modo_tomas)
         if en_cierre:
-            if modo_avatar:  # oscurece el video para que la mascota y el texto se lean limpios
+            if modo_avatar or modo_tomas:  # oscurece el video para que la mascota y el texto se lean limpios
                 pc = min(1.0, (t - (total - CIERRE)) / 0.3)
                 img = Image.blend(img, Image.new("RGB", (W, H), INK), 0.82 * pc)
             cierre_mascota(img, st, (t - (total - CIERRE)) / CIERRE)

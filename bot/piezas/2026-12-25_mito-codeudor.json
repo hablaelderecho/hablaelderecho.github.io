@@ -38,7 +38,7 @@
   "Código de Comercio, art. 825 (presunción de solidaridad)"
  ],
  "norma_verificada": true,
- "caption": "'Soy codeudor, a mí solo me cobran si el deudor no paga.' Casi siempre es falso. Si firmaste como deudor solidario, debes la totalidad de la deuda y el acreedor puede cobrarle a cualquiera de los deudores, empezando por ti (Código Civil, art. 1571). Solo el fiador simple puede pedir que primero se persigan los bienes del deudor principal: es el beneficio de excusión (art. 2383). Ojo: ese beneficio no procede si se renunció expresamente o si el fiador se obligó como deudor solidario (art. 2384), y en los negocios mercantiles la solidaridad se presume (Código de Comercio, art. 825). Antes de firmar, lee cómo te estás obligando. Cada caso es distinto.\n\nMándaselo a quien te pidió que le sirvieras de codeudor.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Codeudor #Deudas #Pagare #CodigoCivil #HablaElDerecho",
+ "caption": "'Soy codeudor, a mí solo me cobran si el deudor no paga.' Casi siempre es falso. Si firmaste como deudor solidario, debes la totalidad de la deuda y el acreedor puede cobrarle a cualquiera de los deudores, empezando por ti (Código Civil, art. 1571). Solo el fiador simple puede pedir que primero se persigan los bienes del deudor principal: es el beneficio de excusión (art. 2383). Ojo: ese beneficio no procede si se renunció expresamente o si el fiador se obligó como deudor solidario (art. 2384), y en los negocios mercantiles la solidaridad se presume (Código de Comercio, art. 825). Antes de firmar, lee cómo te estás obligando. Cada caso es distinto.\n\nMándaselo a quien te pidió que le sirvieras de codeudor.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Codeudor #Deudas #Pagare #CodigoCivil #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
  "aprobado": true,
@@ -79,11 +79,28 @@
    "texto": "Solidaridad presunta · C. de Co., art. 825"
   }
  ],
- "formato": "avatar",
- "base": "video/base/juan-camilo-lino.mp4",
- "fondo": "video/base/fondos/kiosko.jpg",
- "fondo_opciones": {
-  "calidez": 1.02
- },
- "aprobado_por": "Juan Camilo (chat, 20-dic-2026)"
+ "formato": "voz",
+ "aprobado_por": "Juan Camilo (chat, 20-dic-2026)",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-21/12.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155022_653cf524-025a-4357-8697-8c68316b0a8e.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/13.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155025_b79e77ec-b63d-476f-afce-11b7b445d416.png",
+   "en": "acreedor"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/14.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155024_e50e2d2c-d6b2-4948-887e-3015687adb71.074526cf5547fd5a3e72d3630830de00712fd0350dba68145739e6f20d7981c0.png",
+   "en": "fiador"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-21/15.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261220_155023_4d9d9c55-6601-40de-a3fd-3dc011e214f0.413682dc53e8bc3220bab811a9ba35cd314db4f8c93eb41e6c1409c42d5fea18.png",
+   "en": "Ojo:"
+  }
+ ],
+ "nota_formato": "20-dic-2026 (chat): sin créditos en Higgsfield para el lip-sync; Juan Camilo pidió reel de voz con imágenes de apoyo (Higgsfield, 0,75 créditos c/u)."
 }
