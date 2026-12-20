@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-22_clausula-bono-regalo",
+ "tipo": "reel",
+ "serie": "CLÁUSULA TRAMPA",
+ "titular": [
+  "¿Tu bono de regalo",
+  "vence en tres meses?"
+ ],
+ "publicar_en": "2026-12-22T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'Este bono de regalo vence en tres meses.' Si alguien lo pagó, dura mínimo un año.",
+  "Un bono de regalo que se pagó no puede vencer antes de un año.",
+  "Te regalaron un bono en Navidad y te dicen que ya venció. Revisa esto."
+ ],
+ "tipos_gancho": [
+  "Frase que escuchaste",
+  "La cifra o el plazo",
+  "Te pasó a ti"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "año",
+  "mínima",
+  "partes",
+  "vence",
+  "pagó",
+  "cupones"
+ ],
+ "guion": "[confidently] 'Este bono de regalo vence en tres meses.' Si alguien lo pagó, dura mínimo un año. [short pause] Son tres cosas. [seriously] Uno: los bonos pagados por anticipado tienen una vigencia mínima de un año desde que se expiden o se activan. Dos: si el bono es por un valor en plata, lo puedes gastar por partes hasta agotarlo. Tres: debe decir quién lo emite, cuánto vale, cuándo vence y qué pasa al vencer. Circular Única de la Superindustria, numeral 2.18. [short pause] Ojo: esto es para bonos que alguien pagó. Los cupones gratis y los puntos tienen otras reglas. [warmly] Mándaselo a quien está regalando bonos esta Navidad.",
+ "fuente": "Fuente: SIC, Circular Única, Título II, num. 2.18.3.1, 2.18.3.2 y 2.18.4 (Circular Externa 006 de 2014) · Ley 1480 de 2011, art. 23",
+ "verificar_norma": [
+  "SIC, Circular Única, Título II, numeral 2.18 (instrumentos de pago anticipado): confirmar que sigue vigente sin cambios (la SIC publicó un proyecto de modificación en 2020)",
+  "Ley 1480 de 2011, art. 23 (información)"
+ ],
+ "norma_verificada": true,
+ "caption": "'Este bono vence en tres meses.' Si el bono de regalo se pagó por anticipado, su vigencia mínima es de un año, contado desde que se expide o se activa; pueden darte más tiempo, nunca menos (Circular Única de la SIC, num. 2.18.3.2). Si es por un valor en dinero, lo puedes usar en consumos parciales hasta agotarlo (num. 2.18.3.1), y el bono debe informar quién lo emite, su valor, la fecha de expedición, la vigencia, qué pasa al vencer y sus exclusiones (num. 2.18.4). Ojo: usarlo por partes no alarga el plazo, el saldo que sobra no se devuelve en efectivo salvo que se pacte, y los cupones promocionales o los puntos no entran en esta regla. Cada caso es distinto.\n\nMándaselo a quien está regalando bonos esta Navidad.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#BonosDeRegalo #DerechosDelConsumidor #SIC #Navidad #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "año.",
+   "tipo": "alerta",
+   "texto": "Mínimo 1 año"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "activan.",
+   "tipo": "recuadro",
+   "texto": "Vigencia mínima: 1 año · num. 2.18.3.2"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "partes",
+   "tipo": "recuadro",
+   "texto": "Consumos parciales · num. 2.18.3.1"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "vencer.",
+   "tipo": "recuadro",
+   "texto": "Debe decir cuándo vence · num. 2.18.4"
+  },
+  {
+   "en": "pagó.",
+   "tipo": "alerta",
+   "texto": "Solo bonos pagados"
+  }
+ ],
+ "formato": "avatar",
+ "base": "video/base/juan-camilo-blazer.mp4",
+ "fondo": "video/base/fondos/estudio_estanteria.jpg",
+ "fondo_opciones": {
+  "brillo": 0.88,
+  "calidez": 1.04,
+  "subir": 260
+ }
+}

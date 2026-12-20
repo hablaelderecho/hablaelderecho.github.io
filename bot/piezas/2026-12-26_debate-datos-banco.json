@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-26_debate-datos-banco",
+ "tipo": "carrusel",
+ "serie": "¿TÚ QUÉ OPINAS?",
+ "publicar_en": "2026-12-26T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿El banco debería entregarte todos los datos técnicos de un fraude en tu cuenta?",
+  "Te robaron por la app. ¿El banco te debe mostrar la IP y el celular del ladrón?",
+  "'La reserva bancaria no es oponible al titular.' ¿Hasta dónde?"
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "Te pasó a ti",
+  "Frase que escuchaste"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿El banco debería entregarte todos los datos técnicos de un fraude en tu cuenta?",
+   "texto": "Opinión. Abro debate."
+  },
+  {
+   "titulo": "Cómo es hoy",
+   "texto": "La reserva bancaria no se te puede oponer sobre tus propios productos y operaciones. El banco puede negar algo solo si lo justifica, por ejemplo para proteger a un tercero.",
+   "fuente": "Corte Constitucional, T-412 de 2026"
+  },
+  {
+   "titulo": "A favor de entregar todo",
+   "texto": "Sin la IP, el dispositivo y los registros, el cliente no puede probar que no fue él. El banco tiene toda la información y el cliente ninguna."
+  },
+  {
+   "titulo": "En contra",
+   "texto": "Algunos datos son de terceros, como el titular de la cuenta que recibió la plata. Y revelar cómo funcionan los controles de seguridad puede ayudar a los estafadores."
+  },
+  {
+   "titulo": "Mi opinión",
+   "texto": "Opinión: el banco debería entregar siempre los datos de tu operación en un plazo corto. Lo que sea de terceros, que lo pida un juez o la Superfinanciera, no que se niegue sin más."
+  },
+  {
+   "cierre": true,
+   "titulo": "¿Tú qué opinas?",
+   "texto": "¿Todo, sí o no? Te leo en los comentarios."
+  }
+ ],
+ "verificar_norma": [
+  "Corte Constitucional, T-412 de 2026: confirmar texto en la relatoría oficial"
+ ],
+ "norma_verificada": false,
+ "caption": "Opinión y debate. Esta semana la Corte Constitucional dijo, en la sentencia T-412 de 2026, que la reserva bancaria no es oponible al titular de la información: si hubo una transacción que no autorizaste, el banco no puede negarte los datos de tu propia operación invocando la reserva de forma genérica; solo puede restringir algo si lo justifica, por ejemplo para proteger derechos de terceros. La pregunta es hasta dónde: ¿la IP, el dispositivo, los registros, los datos de la cuenta que recibió la plata? Mi opinión, y es opinión: los datos de tu operación, siempre y rápido; los de terceros, por orden de una autoridad. Cada caso es distinto.\n\n¿Todo, sí o no? Te leo.\n\nInformación general, no asesoría para un caso concreto.\n#ReservaBancaria #FraudeBancario #Bancos #Debate #HablaElDerecho",
+ "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el cierre de los reels (compartir en vez de guardar).",
+ "aprobado": false
+}

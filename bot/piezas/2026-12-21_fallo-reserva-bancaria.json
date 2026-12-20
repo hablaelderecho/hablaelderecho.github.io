@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-21_fallo-reserva-bancaria",
+ "tipo": "reel",
+ "serie": "FALLO DE LA SEMANA",
+ "titular": [
+  "¿El banco te niega tus datos",
+  "por 'reserva bancaria'?"
+ ],
+ "publicar_en": "2026-12-21T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'No le podemos dar esa información, es reserva bancaria.' A ti no te pueden decir eso.",
+  "La Corte acaba de decir que el banco no puede esconderte los datos de tu cuenta.",
+  "Te sacaron plata de la cuenta y no te dicen desde qué celular. Puedes exigirlo."
+ ],
+ "tipos_gancho": [
+  "Frase que escuchaste",
+  "El fallo que cambia algo",
+  "Te pasó a ti"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "reserva",
+  "T-412",
+  "ti",
+  "dispositivo",
+  "absoluto",
+  "basta"
+ ],
+ "guion": "[confidently] 'No le podemos dar esa información, es reserva bancaria.' A ti no te pueden decir eso. [short pause] Lo dijo la Corte Constitucional en la sentencia T-412 de 2026. [seriously] La reserva bancaria protege tus datos frente a otros, no frente a ti. Si te hicieron una transacción que no autorizaste, puedes pedir los datos de tu operación: desde qué dispositivo se hizo, cómo se autenticó y a qué número llegaron las alertas. [short pause] Ojo: no es absoluto. El banco puede negar algo para proteger a otra persona, pero tiene que explicarte por qué. 'Reserva' a secas no basta. [warmly] Mándaselo a quien le robaron por la app del banco.",
+ "fuente": "Fuente: Corte Constitucional, Sentencia T-412 de 2026 (Sala Sexta de Revisión; comunicada el 18-dic-2026)",
+ "verificar_norma": [
+  "Corte Constitucional, T-412 de 2026: confirmar fecha y texto en la relatoría oficial (por ahora solo hay reseñas de prensa del 18 y 19-dic-2026: La República, El Tiempo)"
+ ],
+ "norma_verificada": false,
+ "caption": "'Es reserva bancaria.' Esa frase no sirve para negarte tus propios datos. En la sentencia T-412 de 2026, la Corte Constitucional dijo que la reserva bancaria no es oponible al titular de la información: si te hicieron una transacción que no autorizaste, puedes pedirle al banco los datos de tu propia operación, como el dispositivo desde el que se hizo, cómo se autenticó y a qué número se enviaron las alertas de seguridad. Ojo: el derecho no es absoluto. El banco puede restringir algo para proteger derechos de terceros, pero debe justificarlo; invocar la reserva de forma genérica no basta. La Corte le comunicó el fallo a la Superintendencia Financiera. Cada caso es distinto.\n\nMándaselo a quien le robaron por la app del banco.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#ReservaBancaria #FraudeBancario #CorteConstitucional #Bancos #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "eso.",
+   "tipo": "alerta",
+   "texto": "A ti no te lo pueden negar"
+  },
+  {
+   "en": "T-412",
+   "tipo": "recuadro",
+   "texto": "Corte Constitucional · T-412 de 2026"
+  },
+  {
+   "en": "ti.",
+   "tipo": "alerta",
+   "texto": "No es oponible al titular"
+  },
+  {
+   "en": "dispositivo",
+   "tipo": "recuadro",
+   "texto": "Dispositivo · autenticación · alertas"
+  },
+  {
+   "en": "absoluto.",
+   "tipo": "alerta",
+   "texto": "Puede haber límites"
+  },
+  {
+   "en": "basta.",
+   "tipo": "recuadro",
+   "texto": "La negativa se justifica"
+  }
+ ],
+ "formato": "avatar",
+ "base": "video/base/juan-camilo-lino.mp4",
+ "fondo": "video/base/fondos/kiosko.jpg",
+ "fondo_opciones": {
+  "calidez": 1.02
+ }
+}

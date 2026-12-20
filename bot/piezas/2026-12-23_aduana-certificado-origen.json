@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-23_aduana-certificado-origen",
+ "tipo": "carrusel",
+ "serie": "ADUANA SIN CUENTO",
+ "publicar_en": "2026-12-23T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Le compras a Ecuador, Perú o Bolivia? Sin este papel, pagas arancel",
+  "Importaste de Ecuador y te cobraron arancel. Te faltó un documento",
+  "'Entre países andinos no se paga arancel.' Solo si pruebas el origen."
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "Te pasó a ti",
+  "Mito y falso"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Le compras a Ecuador, Perú o Bolivia? Sin este papel, pagas arancel",
+   "texto": "Se llama certificado de origen."
+  },
+  {
+   "titulo": "La respuesta corta",
+   "texto": "Entre los países de la Comunidad Andina hay libre comercio. Pero el beneficio solo aplica si pruebas que el producto es originario.",
+   "fuente": "Acuerdo de Cartagena, Programa de Liberación · Decisión 416 de 1997, art. 12"
+  },
+  {
+   "titulo": "Qué es",
+   "texto": "El documento que dice que la mercancía cumple las normas de origen andinas. Lo expide la autoridad del país que exporta.",
+   "fuente": "Decisión 416 de 1997, art. 12"
+  },
+  {
+   "titulo": "Dura un año",
+   "texto": "El certificado vale un año desde que se emite.",
+   "fuente": "Decisión 923 de 2024 (sustituye el art. 14 de la Decisión 416)"
+  },
+  {
+   "titulo": "Ya es digital",
+   "texto": "Con Bolivia y Ecuador se intercambia en digital. El certificado es el archivo XML; el PDF es solo de referencia.",
+   "fuente": "DIAN, 29-abr-2025 · Resolución CAN 2455 de 2024"
+  },
+  {
+   "titulo": "Ojo con la etiqueta",
+   "texto": "'Hecho en Ecuador' no basta. Empacar o reetiquetar allá no vuelve andino un producto de otro país.",
+   "fuente": "Decisión 416 de 1997, art. 7"
+  },
+  {
+   "titulo": "Antes de importar de la CAN",
+   "lista": [
+    "Pide el certificado al proveedor",
+    "Revisa que no tenga más de un año",
+    "Con Bolivia y Ecuador, el XML",
+    "Que cumpla las reglas de origen",
+    "Sin certificado, pagas arancel"
+   ]
+  },
+  {
+   "cierre": true,
+   "titulo": "Mándaselo a quien importa para su negocio",
+   "texto": "Cada importación es distinta."
+  }
+ ],
+ "verificar_norma": [
+  "Acuerdo de Cartagena (Decisión 563), Programa de Liberación, arts. 72 y ss.",
+  "Decisión 416 de 1997, arts. 7 y 12",
+  "Decisión 923 de 2024 (art. 14 de la Decisión 416: validez de un año)",
+  "Resolución CAN 2455 de 2024 y nota DIAN del 29-abr-2025 (certificado digital con Ecuador; Bolivia ya intercambia)"
+ ],
+ "norma_verificada": true,
+ "caption": "¿Le compras mercancía a Ecuador, Perú o Bolivia? Entre los países de la Comunidad Andina hay libre comercio, pero el trato preferencial solo aplica si pruebas que el producto es originario, con un certificado de origen expedido por la autoridad del país exportador (Decisión 416 de 1997, art. 12). Vale un año desde su emisión (Decisión 923 de 2024). Con Bolivia y Ecuador ya se intercambia en digital: el certificado es el XML y el PDF es solo referencial (DIAN; Resolución CAN 2455 de 2024). Ojo: la etiqueta 'Hecho en' no basta; operaciones mínimas como empacar o reetiquetar no confieren origen. Cada importación es distinta.\n\nMándaselo a quien importa para su negocio.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #Aduana #ComercioExterior #Importar #HablaElDerecho",
+ "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el cierre de los reels (compartir en vez de guardar).",
+ "aprobado": false
+}

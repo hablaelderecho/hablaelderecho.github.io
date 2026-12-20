@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-24_estado-cesantias-mora",
+ "tipo": "reel",
+ "serie": "EL ESTADO TE DEBE",
+ "titular": [
+  "¿El Estado te paga tarde",
+  "las cesantías?"
+ ],
+ "publicar_en": "2026-12-24T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿El Estado te paga tarde las cesantías? Te debe un día de salario por cada día.",
+  "Cesantías pagadas tarde por una entidad pública: un día de salario por día de mora.",
+  "Si trabajas con el Estado y te pagaron tarde las cesantías, revisa esto."
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "La cifra o el plazo",
+  "Te pasó a ti"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "día",
+  "quince",
+  "cuarenta y cinco",
+  "retardo",
+  "escrito",
+  "1071"
+ ],
+ "guion": "[confidently] ¿El Estado te paga tarde las cesantías? Te debe un día de salario por cada día. [short pause] Son tres plazos. [seriously] Uno: pides tus cesantías, parciales o definitivas, y la entidad tiene quince días hábiles para sacar la resolución. Dos: cuando esa resolución queda en firme, tiene cuarenta y cinco días hábiles para pagarte. Tres: si se pasa, te debe un día de salario por cada día de retardo, hasta que pague. Ley 1071 de 2006, artículos 4 y 5. [short pause] Ojo: la sanción no llega sola. Hay que reclamarla por escrito. [warmly] Mándaselo a quien trabaja en una entidad pública.",
+ "fuente": "Fuente: Ley 1071 de 2006, arts. 4 y 5 (adiciona la Ley 244 de 1995) · Consejo de Estado, Sección Segunda, SUJ-012-S2 de 18-jul-2018",
+ "verificar_norma": [
+  "Ley 1071 de 2006, arts. 4 y 5 (15 días hábiles, 45 días hábiles, un día de salario por cada día de retardo)",
+  "Consejo de Estado, SUJ-012-S2 de 2018 (aplica a cesantías parciales y definitivas y a docentes oficiales)"
+ ],
+ "norma_verificada": true,
+ "caption": "Si trabajas en una entidad pública y pides tus cesantías, parciales o definitivas, la entidad tiene 15 días hábiles para expedir la resolución que las liquida (Ley 1071 de 2006, art. 4) y 45 días hábiles para pagarlas desde que esa resolución queda en firme (art. 5). Si no paga a tiempo, debe reconocer un día de salario por cada día de retardo, hasta que pague (art. 5, parágrafo). El Consejo de Estado unificó que esto cubre cesantías parciales y definitivas, también de los docentes oficiales (SUJ-012-S2 de 2018). Ojo: si la solicitud está incompleta, te deben avisar dentro de 10 días hábiles, y la sanción no se paga sola: hay que reclamarla. Cada caso es distinto.\n\nMándaselo a quien trabaja en una entidad pública.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Cesantias #EmpleadoPublico #Docentes #ConsejoDeEstado #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Cierre: los 4 reels piden compartir con alguien concreto ('Mándaselo a…') en vez de 'Guárdalo', porque en 6 semanas hubo 0 guardados. Se mantiene la rotación de looks del avatar; no se cambia nada más.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "día.",
+   "tipo": "alerta",
+   "texto": "1 día de salario por día de mora"
+  },
+  {
+   "en": "Uno:",
+   "tipo": "numero",
+   "texto": "1"
+  },
+  {
+   "en": "resolución.",
+   "tipo": "recuadro",
+   "texto": "15 días hábiles: resolución · art. 4"
+  },
+  {
+   "en": "Dos:",
+   "tipo": "numero",
+   "texto": "2"
+  },
+  {
+   "en": "pagarte.",
+   "tipo": "recuadro",
+   "texto": "45 días hábiles: pago · art. 5"
+  },
+  {
+   "en": "Tres:",
+   "tipo": "numero",
+   "texto": "3"
+  },
+  {
+   "en": "retardo,",
+   "tipo": "alerta",
+   "texto": "Sanción moratoria"
+  },
+  {
+   "en": "escrito.",
+   "tipo": "alerta",
+   "texto": "Reclámala por escrito"
+  }
+ ],
+ "formato": "avatar",
+ "base": "video/base/juan-camilo-gris.mp4",
+ "fondo": "video/base/fondos/estudio_escritorio.jpg",
+ "fondo_opciones": {
+  "escritorio": 0.75,
+  "brillo": 0.86,
+  "calidez": 1.05,
+  "subir": 160
+ }
+}
