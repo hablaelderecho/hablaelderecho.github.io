@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-02_clausula-anticipo",
+ "publicar_en": "2027-01-02T17:00:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "'El anticipo no es reembolsable.' Esa frase no te quita tu plata si el que incumplió fue el vendedor. El anticipo es parte del precio: si no te entregan, puedes pedir la resolución del contrato con la devolución de lo pagado y la indemnización de perjuicios, o exigir que cumpla (Código de Comercio, art. 870). Si compras como consumidor, son ineficaces las cláusulas que limitan la responsabilidad del proveedor o te hacen renunciar a tus derechos (Ley 1480 de 2011, art. 43). Ojo: las arras son otra cosa. Si se pactaron arras, cualquiera puede retractarse: quien las dio las pierde y quien las recibió las devuelve dobladas (Código de Comercio, art. 866). Antes de firmar, mira cómo llama el contrato a lo que estás pagando. Cada caso es distinto.\n\nMándaselo a quien está dando un anticipo para su carro.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Contratos #Anticipo #Consumidor #CompraDeCarro #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2027-01-02_clausula-anticipo/reel.mp4",
+ "verificar_norma": [
+  "Código de Comercio, art. 870 (mora en contratos bilaterales: resolución con perjuicios o cumplimiento)",
+  "Código de Comercio, art. 866 (arras de retractación: las pierde quien las dio o las restituye dobladas quien las recibió)",
+  "Ley 1480 de 2011, art. 43, nums. 1 y 2 (ineficacia de cláusulas que limiten la responsabilidad del proveedor o impliquen renuncia de derechos del consumidor)"
+ ],
+ "norma_verificada": true
+}
