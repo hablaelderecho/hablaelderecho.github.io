@@ -1,0 +1,77 @@
+{
+ "id": "2027-01-07_rescate-luz",
+ "tipo": "reel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "titular": [
+  "Desde julio, tu recibo",
+  "de luz trae un cobro nuevo"
+ ],
+ "publicar_en": "2027-01-07T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Desde julio, cada kilovatio de luz trae un cobro nuevo de 25 pesos.",
+  "Tu recibo de luz va a subir en julio. Te digo cuánto, con tu consumo.",
+  "¿Cuánto más vas a pagar de luz por la Ley de Rescate? Haz la cuenta."
+ ],
+ "tipos_gancho": [
+  "La cifra o el plazo",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "clave": [
+  "25",
+  "tarifa",
+  "3.800",
+  "7.600",
+  "67",
+  "inflación"
+ ],
+ "gancho_elegido": 0,
+ "guion": "[confidently] Desde julio, cada kilovatio de luz trae un cobro nuevo de 25 pesos. [short pause] [seriously] La Ley de Rescate creó una contribución para sostener el servicio de energía. La pagan las empresas del sector, pero la ley ordena reconocerla en lo que cobran, y eso llega a la tarifa. Son 25 pesos con 25 centavos por kilovatio hora. Ejemplo: si tu casa gasta 150 kilovatios al mes, son unos 3.800 pesos más. Si gasta 300, unos 7.600. Artículo 67. [short pause] Ojo: ese valor se reajusta cada enero con la inflación. [warmly] Mándaselo a quien paga la luz en tu casa.",
+ "fuente": "Fuente: Ley 2646 de 2026, art. 67 (contribución parafiscal para la estabilidad y continuidad del servicio de energía eléctrica)",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 67 (tarifas: generadores $10,34, transmisores $1,71, distribuidores $8,37 y comercializadores $4,83 por kWh = $25,25; causación desde el 1-jul-2027; reajuste anual con el IPC; parágrafo 2: la CREG la reconoce en la remuneración de cada actividad; parágrafo 3: sujeta al esquema de subsidios y contribuciones): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Desde el 1 de julio de 2027 se causa una contribución de $25,25 por kilovatio hora en la cadena de la energía: $10,34 la generación, $1,71 la transmisión, $8,37 la distribución y $4,83 la comercialización (Ley 2646 de 2026, art. 67). La pagan las empresas, pero la ley ordena a la CREG reconocerla en lo que cada una cobra, así que llega a la tarifa. Ejemplo: con un consumo de 150 kWh al mes, son unos $3.800; con 300 kWh, unos $7.600. Ojo: las tarifas se reajustan cada 1 de enero con el IPC, y el valor final en tu recibo depende de tu estrato y de cómo lo aplique la CREG. Cada caso es distinto.\n\nMándaselo a quien paga la luz en tu casa.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Energia #ReciboDeLuz #LeyDeRescate #ServiciosPublicos #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
+ "aprobado": false,
+ "formato": "voz",
+ "edicion": [
+  {
+   "en": "25",
+   "tipo": "alerta",
+   "texto": "$25,25 por kWh desde julio"
+  },
+  {
+   "en": "tarifa.",
+   "tipo": "recuadro",
+   "texto": "La CREG la reconoce en la tarifa"
+  },
+  {
+   "en": "3.800",
+   "tipo": "numero",
+   "texto": "150 kWh → ≈ $3.800/mes"
+  },
+  {
+   "en": "7.600.",
+   "tipo": "numero",
+   "texto": "300 kWh → ≈ $7.600/mes"
+  },
+  {
+   "en": "67.",
+   "tipo": "recuadro",
+   "texto": "Ley 2646, art. 67"
+  },
+  {
+   "en": "inflación.",
+   "tipo": "alerta",
+   "texto": "Se reajusta cada enero con el IPC"
+  }
+ ],
+ "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (bombillo encendido, contador de luz sin números, cables al atardecer, mano con recibo genérico)"
+}

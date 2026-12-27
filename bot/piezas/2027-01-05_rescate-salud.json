@@ -1,0 +1,83 @@
+{
+ "id": "2027-01-05_rescate-salud",
+ "tipo": "reel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "titular": [
+  "¿Ganas más de 3 mínimos?",
+  "Te descuentan más para salud"
+ ],
+ "publicar_en": "2027-01-05T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Si ganas más de tres salarios mínimos, desde enero te descuentan más para salud.",
+  "Revisa tu desprendible de enero: el descuento de salud ya no es del 4 % para todos.",
+  "Con 10 millones de salario, pagas 150 mil pesos más de salud al mes."
+ ],
+ "tipos_gancho": [
+  "Lo que pierdes",
+  "Te pasó a ti",
+  "La cifra o el plazo"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "tres",
+  "4 %",
+  "35",
+  "150",
+  "25",
+  "14 %"
+ ],
+ "guion": "[confidently] Si ganas más de tres salarios mínimos, desde enero te descuentan más para salud. [short pause] [seriously] La Ley de Rescate cambió el aporte del trabajador, que era del 4 % para todos. Ejemplo: si ganas 5 millones, sigues en el 4 %: 200 mil pesos. Si ganas 7 millones, pasas al 4,5 %: 315 mil, o sea 35 mil más al mes. Si ganas 10 millones, pasas al 5,5 %: 550 mil, 150 mil más. Artículo 25 de la Ley 2646. [short pause] Ojo: los independientes también suben, del 12,5 % hasta el 14 %. [warmly] Mándaselo a quien todavía no ha revisado su desprendible de enero.",
+ "fuente": "Fuente: Ley 2646 de 2026, art. 25 (modifica el art. 204 de la Ley 100 de 1993) · Salario mínimo 2027: $1.927.746",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 25 (desde el 1-ene-2027: trabajador 4 % hasta 3 SMLMV, 4,5 % de 3 a 4, 5,5 % de 4 a 10, 6 % de 10 a 20, 6,5 % de 20 a 25; independientes 12,5 % a 14 %): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "Salario mínimo 2027 de $1.927.746 (decreto de diciembre de 2026): confirmar número del decreto. Ejemplos: 3 SMLMV = $5.783.238; 4 SMLMV = $7.710.984"
+ ],
+ "norma_verificada": true,
+ "caption": "Desde el 1 de enero de 2027, el aporte a salud del trabajador ya no es del 4 % para todos. La Ley 2646 de 2026 (art. 25) lo fija por tramos de salario: 4 % hasta 3 salarios mínimos, 4,5 % de 3 a 4, 5,5 % de 4 a 10, 6 % de 10 a 20 y 6,5 % de 20 a 25. Con el mínimo de 2027 ($1.927.746): si ganas $5.000.000 sigues pagando $200.000; con $7.000.000 pagas $315.000 (antes $280.000, +$35.000 al mes); con $10.000.000 pagas $550.000 (antes $400.000, +$150.000 al mes, $1,8 millones al año). Ojo: los independientes pasan del 12,5 % a tarifas del 13 % al 14 % según su ingreso base. Cada caso es distinto.\n\nMándaselo a quien todavía no ha revisado su desprendible de enero.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Salud #Nomina #LeyDeRescate #Salario #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
+ "aprobado": false,
+ "formato": "voz",
+ "edicion": [
+  {
+   "en": "tres",
+   "tipo": "alerta",
+   "texto": "Más de 3 salarios mínimos"
+  },
+  {
+   "en": "todos.",
+   "tipo": "recuadro",
+   "texto": "Antes: 4 % para todos"
+  },
+  {
+   "en": "200",
+   "tipo": "numero",
+   "texto": "$5 M → $200.000"
+  },
+  {
+   "en": "315",
+   "tipo": "numero",
+   "texto": "$7 M → $315.000 (+$35.000)"
+  },
+  {
+   "en": "550",
+   "tipo": "numero",
+   "texto": "$10 M → $550.000 (+$150.000)"
+  },
+  {
+   "en": "25",
+   "tipo": "recuadro",
+   "texto": "Ley 2646, art. 25"
+  },
+  {
+   "en": "independientes",
+   "tipo": "alerta",
+   "texto": "Independientes: hasta 14 %"
+  }
+ ],
+ "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (manos con desprendible de nómina, oficina, calculadora, consultorio genérico sin caras)"
+}

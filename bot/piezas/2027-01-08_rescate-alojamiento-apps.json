@@ -1,0 +1,76 @@
+{
+ "id": "2027-01-08_rescate-alojamiento-apps",
+ "tipo": "reel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "titular": [
+  "¿Reservas alojamiento",
+  "por una app? Paga 16 % más"
+ ],
+ "publicar_en": "2027-01-08T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Si reservas un alojamiento por una app, desde julio puedes pagar un 16 % más.",
+  "Dos noches de 560 mil por una app: desde julio, 89.600 pesos más.",
+  "¿Viajas a mitad de año? Ojo con lo que vas a pagar al reservar por una app."
+ ],
+ "tipos_gancho": [
+  "La cifra o el plazo",
+  "La cifra o el plazo",
+  "Te pasó a ti"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "16 %",
+  "persona natural",
+  "89.600",
+  "66.",
+  "vivienda"
+ ],
+ "guion": "[confidently] Si reservas un alojamiento por una app, desde julio puedes pagar un 16 % más. [short pause] [seriously] La Ley de Rescate creó un impuesto al consumo para los alojamientos turísticos que se contratan por plataformas digitales, cuando el anfitrión es una persona natural que no cobra IVA. Ejemplo: dos noches a 250 mil y 60 mil de aseo suman 560 mil. El impuesto es de 89.600 pesos, y lo cobra la plataforma. Artículo 66. [short pause] Ojo: no aplica al arriendo de vivienda, y la comisión que la app te cobra aparte no entra en la cuenta. [warmly] Mándaselo a quien ya está planeando las vacaciones.",
+ "fuente": "Fuente: Ley 2646 de 2026, art. 66 (nuevo art. 512-23 del Estatuto Tributario, INCAT)",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 66 (art. 512-23 ET: INCAT desde el 1-jul-2027; 16 % sobre el precio total incluidos cobros obligatorios como aseo; excluye el impuesto y la comisión que la plataforma cobra aparte al consumidor; anfitrión persona natural no responsable de IVA con ingresos inferiores a 3.500 UVT; a cargo del consumidor; responsable el operador de la plataforma; no aplica a arrendamientos de vivienda): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Desde el 1 de julio de 2027 empieza el impuesto nacional al consumo sobre el alojamiento turístico intermediado por plataformas digitales (INCAT): 16 % sobre el precio total del alojamiento, incluidos cobros obligatorios como el aseo, cuando el anfitrión es una persona natural no responsable de IVA (Ley 2646 de 2026, art. 66, nuevo art. 512-23 del Estatuto Tributario). Lo paga el huésped y lo cobra la plataforma. Ejemplo: 2 noches a $250.000 más $60.000 de aseo = $560.000; el impuesto es de $89.600. Ojo: no aplica a los arriendos de vivienda, y la comisión que la plataforma te cobra aparte no hace parte de la base. Cada caso es distinto.\n\nMándaselo a quien ya está planeando las vacaciones.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Turismo #Alojamiento #LeyDeRescate #Impuestos #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
+ "aprobado": false,
+ "formato": "voz",
+ "edicion": [
+  {
+   "en": "16",
+   "tipo": "alerta",
+   "texto": "16 % desde julio"
+  },
+  {
+   "en": "persona",
+   "tipo": "recuadro",
+   "texto": "Anfitrión persona natural sin IVA"
+  },
+  {
+   "en": "560",
+   "tipo": "numero",
+   "texto": "2 noches + aseo = $560.000"
+  },
+  {
+   "en": "89.600",
+   "tipo": "numero",
+   "texto": "Impuesto: $89.600"
+  },
+  {
+   "en": "66.",
+   "tipo": "recuadro",
+   "texto": "Ley 2646, art. 66"
+  },
+  {
+   "en": "vivienda,",
+   "tipo": "alerta",
+   "texto": "No aplica al arriendo de vivienda"
+  }
+ ],
+ "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (maleta en la puerta de un apartamento, celular sobre una cama de hotel sin pantalla legible, llaves sobre una mesa, balcón con vista al mar)"
+}
