@@ -1,0 +1,101 @@
+{
+ "id": "2027-01-02_clausula-anticipo",
+ "tipo": "reel",
+ "serie": "CLÁUSULA TRAMPA",
+ "titular": [
+  "'El anticipo",
+  "no es reembolsable'"
+ ],
+ "publicar_en": "2027-01-02T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'El anticipo no es reembolsable.' Si el que no cumplió fue el vendedor, esa frase no te quita tu plata.",
+  "Diste un anticipo y nunca te entregaron. Te lo tienen que devolver.",
+  "¿Pierdes el anticipo si el vendedor no te entrega? No."
+ ],
+ "tipos_gancho": [
+  "Frase que escuchaste",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "vendedor",
+  "precio",
+  "870",
+  "43",
+  "arras",
+  "dobladas"
+ ],
+ "guion": "[confidently] 'El anticipo no es reembolsable.' Si el que no cumplió fue el vendedor, esa frase no te quita tu plata. [short pause] [seriously] El anticipo es parte del precio. Si el vendedor no entrega, puedes pedir que se termine el negocio, que te devuelva lo pagado y que te pague los perjuicios. Código de Comercio, artículo 870. Y si compras como consumidor, la cláusula que lo libere de eso no vale: Ley 1480, artículo 43. [short pause] Ojo: si lo que diste fueron arras, cambia. Si tú te retractas, las pierdes. Si se retracta el vendedor, te las devuelve dobladas. [warmly] Mándaselo a quien está dando un anticipo para su carro.",
+ "fuente": "Fuente: Código de Comercio, arts. 866 y 870 · Ley 1480 de 2011, art. 43, nums. 1 y 2",
+ "verificar_norma": [
+  "Código de Comercio, art. 870 (mora en contratos bilaterales: resolución con perjuicios o cumplimiento)",
+  "Código de Comercio, art. 866 (arras de retractación: las pierde quien las dio o las restituye dobladas quien las recibió)",
+  "Ley 1480 de 2011, art. 43, nums. 1 y 2 (ineficacia de cláusulas que limiten la responsabilidad del proveedor o impliquen renuncia de derechos del consumidor)"
+ ],
+ "norma_verificada": true,
+ "caption": "'El anticipo no es reembolsable.' Esa frase no te quita tu plata si el que incumplió fue el vendedor. El anticipo es parte del precio: si no te entregan, puedes pedir la resolución del contrato con la devolución de lo pagado y la indemnización de perjuicios, o exigir que cumpla (Código de Comercio, art. 870). Si compras como consumidor, son ineficaces las cláusulas que limitan la responsabilidad del proveedor o te hacen renunciar a tus derechos (Ley 1480 de 2011, art. 43). Ojo: las arras son otra cosa. Si se pactaron arras, cualquiera puede retractarse: quien las dio las pierde y quien las recibió las devuelve dobladas (Código de Comercio, art. 866). Antes de firmar, mira cómo llama el contrato a lo que estás pagando. Cada caso es distinto.\n\nMándaselo a quien está dando un anticipo para su carro.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Contratos #Anticipo #Consumidor #CompraDeCarro #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Sin variable nueva: se repite el formato de voz con imágenes de apoyo (instrucción de Juan Camilo, 27-dic-2026) y el cierre 'Mándaselo a…'. Cambia el calendario: no se publica el 31-dic ni el 1-ene; sábado y domingo al mediodía.",
+ "aprobado": true,
+ "edicion": [
+  {
+   "en": "plata.",
+   "tipo": "alerta",
+   "texto": "Si incumple el vendedor, no la pierdes"
+  },
+  {
+   "en": "precio.",
+   "tipo": "recuadro",
+   "texto": "Anticipo = parte del precio"
+  },
+  {
+   "en": "870.",
+   "tipo": "recuadro",
+   "texto": "Código de Comercio, art. 870"
+  },
+  {
+   "en": "43.",
+   "tipo": "recuadro",
+   "texto": "Cláusula ineficaz · Ley 1480, art. 43"
+  },
+  {
+   "en": "arras,",
+   "tipo": "alerta",
+   "texto": "Arras: otra regla"
+  },
+  {
+   "en": "dobladas.",
+   "tipo": "numero",
+   "texto": "x2"
+  }
+ ],
+ "formato": "voz",
+ "nota_formato": "27-dic-2026 (chat): Juan Camilo pidió seguir con voz e imágenes de apoyo de Higgsfield, sin avatar, esta semana.",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-28/09.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164938_071ec6e7-aa57-4707-99f9-66e592bd1bf1.5bb55b39d3c52e1aad4c338de0d6c87a0cbc2307cab50b2acbd2312c37052d0e.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/10.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164940_2765ab8d-463b-4399-8452-5f99398eae17.743721d001e9ac079aae64e6324edd2f51ad034013189d738875e857f17601b3.png",
+   "en": "entrega,"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/11.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164946_ce961b82-ed9a-47e2-8df0-83c248bd7e23.02a5bd9c8cb5c65049e3a03775cf15b0eb340748e97ae57e0ff0ff957521886f.png",
+   "en": "Ojo:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/12.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164947_57f86a5c-9070-4135-9093-187b173253cb.png",
+   "en": "dobladas."
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
+}

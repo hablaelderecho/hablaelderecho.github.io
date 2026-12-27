@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-28_estado-iva-hibridos",
+ "tipo": "reel",
+ "serie": "EL ESTADO TE DEBE",
+ "titular": [
+  "¿Tu híbrido y la",
+  "devolución del IVA?"
+ ],
+ "publicar_en": "2026-12-28T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'La devolución del IVA del híbrido se acaba el 31 de diciembre.' Falso.",
+  "Si compraste un híbrido o un eléctrico y no has pedido la devolución del IVA, todavía estás a tiempo.",
+  "Tienes cinco años para pedirle a la DIAN el IVA de tu híbrido."
+ ],
+ "tipos_gancho": [
+  "Mito y falso",
+  "Lo que pierdes",
+  "La cifra o el plazo"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Falso.",
+  "particulares",
+  "cinco",
+  "152",
+  "turno",
+  "gratis"
+ ],
+ "guion": "[confidently] 'La devolución del IVA del híbrido se acaba el 31 de diciembre.' Falso. [short pause] [seriously] Con la Ley de Rescate cambian las reglas para los que compren desde ahora. Pero si el tuyo lo compraste antes, la DIAN dice que tienes cinco años desde la fecha de la factura para pedir la devolución. Comunicado 152 de la DIAN, del 22 de diciembre. [short pause] Ojo: en Bogotá, Medellín, Cali, Bucaramanga y Manizales ahora necesitas turno. Se pide al 601 552 5000, opción 9, de ocho a diez de la mañana. Y el trámite es gratis. [warmly] Mándaselo a quien compró híbrido este año.",
+ "fuente": "Fuente: DIAN, Comunicado de Prensa 152 de 2026 (22-dic-2026)",
+ "verificar_norma": [
+  "DIAN, Comunicado de Prensa 152 de 2026 (22-dic-2026): turnos en 5 seccionales, línea 601 552 5000 opción 9 de 8 a 10 a. m., plazo de 5 años desde la factura para vehículos adquiridos antes de la Ley de Rescate, no es necesario tramitar antes del 31-dic-2026, trámite gratuito: verificado en dian.gov.co el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "'La devolución del IVA del híbrido se acaba el 31 de diciembre.' Falso. Con la Ley de Rescate Económico cambian las reglas para quien compre desde ahora. Pero según la DIAN (Comunicado de Prensa 152 del 22 de diciembre de 2026), si tu vehículo lo compraste antes de que la ley entrara en vigencia, tienes un plazo de cinco años desde la fecha de la factura de venta para pedir la devolución, y no hace falta tramitarla antes del 31 de diciembre. Ojo: en Bogotá, Medellín, Cali, Bucaramanga y Manizales el trámite ahora es con turno (601 552 5000, opción 9, de 8:00 a 10:00 a. m.). Es gratis: no le pagues a nadie por el turno. Cada caso es distinto.\n\nMándaselo a quien compró híbrido este año.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#DIAN #Hibridos #CarrosElectricos #DevolucionIVA #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Sin variable nueva: se repite el formato de voz con imágenes de apoyo (instrucción de Juan Camilo, 27-dic-2026) y el cierre 'Mándaselo a…'. Cambia el calendario: no se publica el 31-dic ni el 1-ene; sábado y domingo al mediodía.",
+ "aprobado": true,
+ "edicion": [
+  {
+   "en": "Falso.",
+   "tipo": "alerta",
+   "texto": "Falso"
+  },
+  {
+   "en": "reglas",
+   "tipo": "recuadro",
+   "texto": "Ley de Rescate: cambian las reglas"
+  },
+  {
+   "en": "cinco",
+   "tipo": "numero",
+   "texto": "5 años"
+  },
+  {
+   "en": "152",
+   "tipo": "recuadro",
+   "texto": "DIAN, Comunicado 152 · 22-dic-2026"
+  },
+  {
+   "en": "turno.",
+   "tipo": "recuadro",
+   "texto": "601 552 5000 · opción 9 · 8 a 10 a. m."
+  },
+  {
+   "en": "gratis.",
+   "tipo": "alerta",
+   "texto": "Trámite gratis"
+  }
+ ],
+ "formato": "voz",
+ "nota_formato": "27-dic-2026 (chat): Juan Camilo pidió seguir con voz e imágenes de apoyo de Higgsfield, sin avatar, esta semana.",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-28/01.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164930_5fc3f4f9-b7a5-4590-a918-309fb38cdd4a.a9564d3845fed10437e16da5f99070d1ee9f21c4fcc56e60f7d52859b5575498.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/02.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164948_7350c4a9-c623-4806-9535-ba50f70152c3.488e887ea41e83e0a69018a91e63a3ca236a63b5a6157369088145381aac671b.png",
+   "en": "factura"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/03.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164931_21ad1188-b7f1-4deb-8b45-2fb63a27f9e2.png",
+   "en": "Ojo:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/04.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164932_2124d2eb-3638-461a-994e-97e77cd34d02.fb494bea10f70ceeb749abcf1f901f90641026d7d67c6c03103814b853212f9a.png",
+   "en": "gratis."
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
+}

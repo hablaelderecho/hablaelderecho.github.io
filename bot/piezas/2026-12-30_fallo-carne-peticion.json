@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-30_fallo-carne-peticion",
+ "tipo": "reel",
+ "serie": "FALLO DE LA SEMANA",
+ "titular": [
+  "¿De dónde viene la carne",
+  "de tu hamburguesa?"
+ ],
+ "publicar_en": "2026-12-30T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Le preguntaron a dos cadenas de hamburguesas de dónde sale su carne. La Corte las obligó a responder.",
+  "'Eso es secreto de la empresa.' A un derecho de petición no le puedes contestar así sin más.",
+  "¿Le puedes mandar un derecho de petición a una empresa privada? Sí."
+ ],
+ "tipos_gancho": [
+  "El fallo que cambia algo",
+  "Frase que escuchaste",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "obligó",
+  "T-354",
+  "privada",
+  "quince",
+  "medias",
+  "terceros"
+ ],
+ "guion": "[confidently] Le preguntaron a dos cadenas de hamburguesas de dónde sale su carne. No respondieron todo. La Corte Constitucional las obligó. [short pause] [seriously] Sentencia T-354 de 2026. A una empresa privada también le puedes presentar un derecho de petición cuando está en juego un derecho fundamental. Aquí era el ambiente sano. Lo dice el artículo 32 de la Ley 1755. Tiene quince días para responder, y una respuesta a medias no cuenta. [short pause] Ojo: no te tiene que dar datos protegidos de terceros. Pero solo puede negarse con una reserva que diga la ley. [warmly] Mándaselo a quien siempre pregunta de dónde viene lo que come.",
+ "fuente": "Fuente: Corte Constitucional, T-354 de 2026 (29-oct-2026, Sala Cuarta de Revisión) · Ley 1755 de 2015, arts. 14 y 32",
+ "verificar_norma": [
+  "Corte Constitucional, T-354 de 2026 (29-oct-2026, M. P. Juan Carlos Cortés González, exps. T-12.075.650 y T-12.104.901 AC): verificada en la relatoría oficial el 27-dic-2026",
+  "Ley 1755 de 2015, art. 14 (15 días) y art. 32 (petición ante organizaciones privadas; reserva solo la que fijen Constitución o ley): verificada en Función Pública el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Una organización le preguntó a dos cadenas de hamburguesas de dónde viene la carne que venden, quiénes son sus proveedores y cómo controlan que no venga de zonas deforestadas. Las respuestas se quedaron cortas y el caso llegó a la Corte Constitucional, que en la sentencia T-354 de 2026 les ordenó responder de forma clara, precisa y completa. La regla sirve para todos: puedes presentar un derecho de petición ante una empresa privada cuando lo haces para garantizar un derecho fundamental (Ley 1755 de 2015, art. 32), y la respuesta llega en 15 días (art. 14). Ojo: la empresa no tiene que revelar datos protegidos de terceros, y solo puede invocar reserva en los casos que fije la Constitución o la ley. Cada caso es distinto.\n\nMándaselo a quien siempre pregunta de dónde viene lo que come.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#DerechoDePeticion #CorteConstitucional #Consumidor #MedioAmbiente #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Sin variable nueva: se repite el formato de voz con imágenes de apoyo (instrucción de Juan Camilo, 27-dic-2026) y el cierre 'Mándaselo a…'. Cambia el calendario: no se publica el 31-dic ni el 1-ene; sábado y domingo al mediodía.",
+ "aprobado": true,
+ "edicion": [
+  {
+   "en": "obligó.",
+   "tipo": "alerta",
+   "texto": "La Corte las obligó a responder"
+  },
+  {
+   "en": "T-354",
+   "tipo": "recuadro",
+   "texto": "Corte Constitucional, T-354 de 2026"
+  },
+  {
+   "en": "privada",
+   "tipo": "recuadro",
+   "texto": "Petición a empresas privadas · Ley 1755, art. 32"
+  },
+  {
+   "en": "quince",
+   "tipo": "numero",
+   "texto": "15 días"
+  },
+  {
+   "en": "medias",
+   "tipo": "alerta",
+   "texto": "A medias no cuenta"
+  },
+  {
+   "en": "terceros.",
+   "tipo": "recuadro",
+   "texto": "Datos de terceros: protegidos"
+  }
+ ],
+ "formato": "voz",
+ "nota_formato": "27-dic-2026 (chat): Juan Camilo pidió seguir con voz e imágenes de apoyo de Higgsfield, sin avatar, esta semana.",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-28/05.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164932_e210e8a6-ecd9-4a47-a129-fc63a0b0dc48.392215eddd377580457a68e6d8c903dd1dfb5201bfe9b00a5d43772621adebcd.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/06.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164933_c7d14dac-ac4a-418e-b70b-1dc6129153a1.5a936d7ea79b7984e0a5dd55ecf6cffa42ce52f93c4d62ea998c5ff7ec7f18d8.png",
+   "en": "privada"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/07.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164933_f01fe1bb-f494-4fd4-9f3e-1fe25b6ba508.07091472329dd0a1c3a7a5e6e2f50c96769648fc5e1a126b3c46684cd0761039.png",
+   "en": "quince"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/08.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164936_bf091eff-8961-4fbc-a8b6-ab87df374afd.17306710d890608c39f4946c1856eaa0339c4692e1e5cd0dfbff43dbf53fb86a.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
+}

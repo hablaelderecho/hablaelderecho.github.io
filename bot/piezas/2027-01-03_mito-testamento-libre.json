@@ -1,0 +1,100 @@
+{
+ "id": "2027-01-03_mito-testamento-libre",
+ "tipo": "reel",
+ "serie": "MITO CIVIL",
+ "titular": [
+  "'En mi testamento le dejo",
+  "todo a quien yo quiera'"
+ ],
+ "publicar_en": "2027-01-03T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'Es mi plata y en el testamento se la dejo a quien yo quiera.' Falso, si tienes hijos.",
+  "Si tienes hijos, la mitad de tu herencia ya tiene dueño.",
+  "¿Puedes desheredar a un hijo en el testamento porque sí? No."
+ ],
+ "tipos_gancho": [
+  "Mito y falso",
+  "La cifra o el plazo",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Falso,",
+  "mitad",
+  "1242",
+  "quieras",
+  "padres",
+  "2019"
+ ],
+ "guion": "[confidently] 'Es mi plata y en el testamento se la dejo a quien yo quiera.' Falso, si tienes hijos. [short pause] [seriously] En Colombia, si tienes hijos, la mitad de tu herencia es de ellos por ley, en partes iguales. Se llama legítima rigorosa. Código Civil, artículo 1242. La otra mitad sí la repartes como quieras: a tu pareja, a uno de tus hijos, a un amigo o a una fundación. Si no tienes hijos, esa mitad es de tus padres. [short pause] Ojo: si tu testamento es de antes de 2019, revísalo. Se hizo con otras reglas. [warmly] Mándaselo a quien está pensando en hacer su testamento.",
+ "fuente": "Fuente: Código Civil, arts. 1240 y 1242 (mod. Ley 1934 de 2018)",
+ "verificar_norma": [
+  "Código Civil, art. 1242 (mitad legitimaria y mitad de libre disposición), vigente con la Ley 1934 de 2018 (rige desde el 1-ene-2019)",
+  "Código Civil, art. 1240 (legitimarios: descendientes y, a falta de ellos, ascendientes)"
+ ],
+ "norma_verificada": true,
+ "caption": "'Es mi plata y en el testamento se la dejo a quien yo quiera.' Si tienes hijos, es falso. La mitad de la herencia es la legítima rigorosa y se reparte por partes iguales entre los legitimarios: tus descendientes y, si no tienes, tus ascendientes (Código Civil, arts. 1240 y 1242). La otra mitad es de libre disposición: se la puedes dejar a tu pareja, a uno de tus hijos, a un amigo o a una fundación. Así funciona desde la Ley 1934 de 2018, que eliminó la cuarta de mejoras obligatoria y rige desde el 1 de enero de 2019. Ojo: si tu testamento es anterior a esa fecha, revísalo con un abogado, porque se otorgó con reglas distintas. Empezar el año ordenando esto es un buen regalo para tu familia. Cada caso es distinto.\n\nMándaselo a quien está pensando en hacer su testamento.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Testamento #Herencia #Sucesion #CodigoCivil #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Sin variable nueva: se repite el formato de voz con imágenes de apoyo (instrucción de Juan Camilo, 27-dic-2026) y el cierre 'Mándaselo a…'. Cambia el calendario: no se publica el 31-dic ni el 1-ene; sábado y domingo al mediodía.",
+ "aprobado": true,
+ "edicion": [
+  {
+   "en": "Falso,",
+   "tipo": "alerta",
+   "texto": "Falso, si tienes hijos"
+  },
+  {
+   "en": "mitad",
+   "tipo": "numero",
+   "texto": "50 %"
+  },
+  {
+   "en": "1242.",
+   "tipo": "recuadro",
+   "texto": "Código Civil, art. 1242"
+  },
+  {
+   "en": "quieras:",
+   "tipo": "recuadro",
+   "texto": "Otra mitad: libre disposición"
+  },
+  {
+   "en": "padres.",
+   "tipo": "recuadro",
+   "texto": "Sin hijos: tus padres · art. 1240"
+  },
+  {
+   "en": "2019,",
+   "tipo": "alerta",
+   "texto": "Testamento antes de 2019: revísalo"
+  }
+ ],
+ "formato": "voz",
+ "nota_formato": "27-dic-2026 (chat): Juan Camilo pidió seguir con voz e imágenes de apoyo de Higgsfield, sin avatar, esta semana.",
+ "tomas": [
+  {
+   "imagen": "video/tomas/semana-2026-12-28/13.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164951_087e84bc-43d3-456d-be73-4fbf30aa2bf5.7935973840f3d4affbc98c5d80674a908cbe9d2c42bd246dba4751aa04b034e6.png"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/14.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164956_7abaecc6-ec02-491f-82d5-b9d6062b2a99.png",
+   "en": "mitad"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/15.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164954_125a0a72-15fe-45ab-901e-5c3801824650.d1c7575861b980ce1b494e30dcc3682aa4f364ed5ab2732f649c686e877ea3a2.png",
+   "en": "quieras:"
+  },
+  {
+   "imagen": "video/tomas/semana-2026-12-28/16.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261227_164959_0f7ccb2a-aef8-4362-b2ac-c3affee2ee17.0d7c2063d514edf67f0c39bb65606cb6c999667b2b5143e9f9aa5903d8c07567.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
+}

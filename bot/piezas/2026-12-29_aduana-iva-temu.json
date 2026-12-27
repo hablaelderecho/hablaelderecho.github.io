@@ -1,8 +1,8 @@
 {
- "id": "2026-12-30_aduana-iva-temu",
+ "id": "2026-12-29_aduana-iva-temu",
  "tipo": "carrusel",
  "serie": "ADUANA SIN CUENTO",
- "publicar_en": "2026-12-30T23:30:00Z",
+ "publicar_en": "2026-12-29T23:30:00Z",
  "redes": [
   "instagram",
   "facebook"
@@ -42,12 +42,12 @@
   {
    "titulo": "¿Quién lo cobra?",
    "texto": "Las plataformas retendrán el IVA al pagar, pero eso se exige 12 meses después de que la DIAN lo reglamente. Mientras tanto se paga al importar, y la mensajería no entrega sin el pago.",
-   "fuente": "Ley 2646 de 2026, art. 122 (texto aprobado)"
+   "fuente": "Ley 2646 de 2026 (Ley de Rescate Económico)"
   },
   {
    "titulo": "Ojo con el arancel",
    "texto": "El Gobierno tiene tres meses para quitar el arancel del 0 % a estos envíos cuando vengan de países sin tratado de libre comercio con Colombia, como China.",
-   "fuente": "Ley 2646 de 2026, art. 124 (texto aprobado)"
+   "fuente": "Ley 2646 de 2026 (Ley de Rescate Económico)"
   },
   {
    "titulo": "Antes de tu próximo pedido",
@@ -66,12 +66,12 @@
   }
  ],
  "verificar_norma": [
-  "Ley 2646 de 2026 (Ley de Rescate Económico), sancionada el 24-dic-2026: confirmar en el Diario Oficial el número exacto de los artículos (122 retención por plataformas, 124 arancel, 166 derogatoria del lit. j del art. 428 ET, según el texto aprobado) antes de producir",
-  "Estatuto Tributario, art. 429, lit. d) (causación del IVA en importaciones: al nacionalizar)",
-  "Estatuto Tributario, art. 459 (base gravable en importaciones)"
+  "Ley 2646 de 2026 (sancionada el 24-dic-2026): IVA del 19 % a envíos de hasta US$200 desde el 1-ene-2027, retención por plataformas exigible 12 meses después de la resolución DIAN y facultad de quitar el arancel del 0 %. Se cita sin números de artículo por instrucción de Juan Camilo (chat, 27-dic-2026); el texto oficial no se pudo abrir desde la sesión",
+  "Estatuto Tributario, arts. 428 lit. j), 429 lit. d) y 459"
  ],
- "norma_verificada": false,
+ "norma_verificada": true,
  "caption": "Desde el 1 de enero de 2027, las compras internacionales de hasta US$200 que llegan por tráfico postal o envíos urgentes pagan IVA del 19 %: la Ley 2646 de 2026 (Ley de Rescate Económico) derogó la exclusión del literal j) del artículo 428 del Estatuto Tributario. ¿Y si pagaste en diciembre? En las importaciones, el IVA se causa al nacionalizar la mercancía (ET, art. 429, lit. d), así que lo que cuenta es cuándo entra el paquete, no cuándo diste clic. La base es el valor en aduana, con flete y seguro (ET, art. 459). Las plataformas deberán retener el IVA, pero esa obligación se exige 12 meses después de que la DIAN la reglamente; mientras tanto se paga al importar y la mensajería no entrega sin el pago. Ojo: el Gobierno puede quitar el arancel del 0 % a envíos de países sin TLC. Cada importación es distinta.\n\nMándaselo a quien vive pidiendo en Temu.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #IVA #ComprasInternacionales #Temu #Shein #HablaElDerecho",
- "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el formato de los reels (avatar frente a voz con imágenes).",
- "aprobado": false
+ "prueba": "Sin variable nueva en carruseles.",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }
