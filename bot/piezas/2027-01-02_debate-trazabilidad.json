@@ -1,0 +1,58 @@
+{
+ "id": "2027-01-02_debate-trazabilidad",
+ "tipo": "carrusel",
+ "serie": "¿TÚ QUÉ OPINAS?",
+ "publicar_en": "2027-01-02T17:00:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Una empresa debería contarte de dónde viene lo que te vende?",
+  "La Corte obligó a dos cadenas a contar de dónde viene su carne. ¿Bien o mal?",
+  "'Eso es secreto empresarial.' ¿Hasta dónde vale frente al consumidor?"
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "El fallo que cambia algo",
+  "Frase que escuchaste"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Una empresa debería contarte de dónde viene lo que te vende?",
+   "texto": "Opinión. Abro debate."
+  },
+  {
+   "titulo": "Cómo es hoy",
+   "texto": "La Corte ordenó a dos cadenas de hamburguesas responder sobre sus proveedores, la trazabilidad y la sostenibilidad de su carne, sin revelar datos protegidos de terceros.",
+   "fuente": "Corte Constitucional, T-354 de 2026 · Ley 1755 de 2015, art. 32"
+  },
+  {
+   "titulo": "A favor",
+   "texto": "Sin esa información no puedes saber si lo que compras sale de zonas deforestadas. La empresa conoce su cadena; tú no."
+  },
+  {
+   "titulo": "En contra",
+   "texto": "Los proveedores y los acuerdos con ellos son parte del negocio. Y contestar cada petición cuesta: una empresa pequeña no tiene cómo."
+  },
+  {
+   "titulo": "Mi opinión",
+   "texto": "Opinión: lo básico, de qué región viene y cómo se controla, debería ser público por regla, sin que nadie tenga que ir a tutela. Los contratos y los datos de cada proveedor, no."
+  },
+  {
+   "cierre": true,
+   "titulo": "¿Tú qué opinas?",
+   "texto": "¿Sí o no? Te leo en los comentarios."
+  }
+ ],
+ "verificar_norma": [
+  "Corte Constitucional, T-354 de 2026 (29-oct-2026): verificada en la relatoría oficial el 27-dic-2026",
+  "Ley 1755 de 2015, art. 32: verificada en Función Pública el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Opinión y debate. En la sentencia T-354 de 2026, la Corte Constitucional ordenó a dos cadenas de hamburguesas responder un derecho de petición sobre sus proveedores, la trazabilidad y la sostenibilidad de la carne que venden, sin revelar datos protegidos de terceros (Ley 1755 de 2015, art. 32). La pregunta de fondo: ¿una empresa debería contarte de dónde viene lo que te vende? A favor: sin esa información el consumidor no puede decidir. En contra: es información del negocio y responder cuesta. Mi opinión, y es opinión: lo básico debería ser público por regla; los contratos y los datos de cada proveedor, no. Cada caso es distinto.\n\n¿Sí o no? Te leo.\n\nInformación general, no asesoría para un caso concreto.\n#Consumidor #DerechoDePeticion #MedioAmbiente #Debate #HablaElDerecho",
+ "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el formato de los reels (avatar frente a voz con imágenes).",
+ "aprobado": false
+}

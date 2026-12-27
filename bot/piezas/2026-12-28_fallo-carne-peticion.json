@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-28_fallo-carne-peticion",
+ "tipo": "reel",
+ "serie": "FALLO DE LA SEMANA",
+ "titular": [
+  "¿De dónde viene la carne",
+  "de tu hamburguesa?"
+ ],
+ "publicar_en": "2026-12-28T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Le preguntaron a dos cadenas de hamburguesas de dónde sale su carne. La Corte las obligó a responder.",
+  "'Eso es secreto de la empresa.' A un derecho de petición no le puedes contestar así sin más.",
+  "¿Le puedes mandar un derecho de petición a una empresa privada? Sí."
+ ],
+ "tipos_gancho": [
+  "El fallo que cambia algo",
+  "Frase que escuchaste",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "obligó",
+  "T-354",
+  "privada",
+  "quince",
+  "medias",
+  "terceros"
+ ],
+ "guion": "[confidently] Le preguntaron a dos cadenas de hamburguesas de dónde sale su carne. No respondieron todo. La Corte Constitucional las obligó. [short pause] [seriously] Sentencia T-354 de 2026. A una empresa privada también le puedes presentar un derecho de petición cuando está en juego un derecho fundamental. Aquí era el ambiente sano. Lo dice el artículo 32 de la Ley 1755. Tiene quince días para responder, y una respuesta a medias no cuenta. [short pause] Ojo: no te tiene que dar datos protegidos de terceros. Pero solo puede negarse con una reserva que diga la ley. [warmly] Mándaselo a quien siempre pregunta de dónde viene lo que come.",
+ "fuente": "Fuente: Corte Constitucional, T-354 de 2026 (29-oct-2026, Sala Cuarta de Revisión) · Ley 1755 de 2015, arts. 14 y 32",
+ "verificar_norma": [
+  "Corte Constitucional, T-354 de 2026 (29-oct-2026, M. P. Juan Carlos Cortés González, exps. T-12.075.650 y T-12.104.901 AC): verificada en la relatoría oficial el 27-dic-2026",
+  "Ley 1755 de 2015, art. 14 (15 días) y art. 32 (petición ante organizaciones privadas; reserva solo la que fijen Constitución o ley): verificada en Función Pública el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Una organización le preguntó a dos cadenas de hamburguesas de dónde viene la carne que venden, quiénes son sus proveedores y cómo controlan que no venga de zonas deforestadas. Las respuestas se quedaron cortas y el caso llegó a la Corte Constitucional, que en la sentencia T-354 de 2026 les ordenó responder de forma clara, precisa y completa. La regla sirve para todos: puedes presentar un derecho de petición ante una empresa privada cuando lo haces para garantizar un derecho fundamental (Ley 1755 de 2015, art. 32), y la respuesta llega en 15 días (art. 14). Ojo: la empresa no tiene que revelar datos protegidos de terceros, y solo puede invocar reserva en los casos que fije la Constitución o la ley. Cada caso es distinto.\n\nMándaselo a quien siempre pregunta de dónde viene lo que come.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#DerechoDePeticion #CorteConstitucional #Consumidor #MedioAmbiente #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Formato: vuelven los reels con avatar (lip-sync en Higgsfield, hay 1.000 créditos) frente a la voz con imágenes de apoyo de la semana del 21-dic. Se mantiene el cierre 'Mándaselo a…' y la rotación de looks. No se cambia nada más.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "obligó.",
+   "tipo": "alerta",
+   "texto": "La Corte las obligó a responder"
+  },
+  {
+   "en": "T-354",
+   "tipo": "recuadro",
+   "texto": "Corte Constitucional, T-354 de 2026"
+  },
+  {
+   "en": "privada",
+   "tipo": "recuadro",
+   "texto": "Petición a empresas privadas · Ley 1755, art. 32"
+  },
+  {
+   "en": "quince",
+   "tipo": "numero",
+   "texto": "15 días"
+  },
+  {
+   "en": "medias",
+   "tipo": "alerta",
+   "texto": "A medias no cuenta"
+  },
+  {
+   "en": "terceros.",
+   "tipo": "recuadro",
+   "texto": "Datos de terceros: protegidos"
+  }
+ ],
+ "formato": "avatar",
+ "base": "video/base/juan-camilo-lino.mp4",
+ "fondo": "video/base/fondos/kiosko.jpg",
+ "fondo_opciones": {
+  "calidez": 1.02
+ }
+}

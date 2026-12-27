@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-30_aduana-iva-temu",
+ "tipo": "carrusel",
+ "serie": "ADUANA SIN CUENTO",
+ "publicar_en": "2026-12-30T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Pediste en Temu o Shein antes del 1 de enero? Lo que cuenta es cuándo llega",
+  "'Si lo pago antes del 1 de enero, me salvo del IVA.' No necesariamente.",
+  "Desde el 1 de enero, tu pedido de US$30 también paga IVA del 19 %"
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "Mito y falso",
+  "La cifra o el plazo"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Pediste en Temu o Shein antes del 1 de enero? Lo que cuenta es cuándo llega",
+   "texto": "Desde 2027, los envíos de hasta US$200 pagan IVA."
+  },
+  {
+   "titulo": "La respuesta corta",
+   "texto": "Desde el 1 de enero de 2027, las compras de hasta US$200 que llegan por correo o mensajería pagan IVA del 19 %. Se acabó la exclusión.",
+   "fuente": "Ley 2646 de 2026 (Ley de Rescate Económico), que deroga el lit. j) del art. 428 del Estatuto Tributario"
+  },
+  {
+   "titulo": "Manda la llegada, no el clic",
+   "texto": "En las importaciones, el IVA se causa cuando la mercancía se nacionaliza. Si pagaste en diciembre y el paquete entra en enero, puede pagar.",
+   "fuente": "Estatuto Tributario, art. 429, lit. d)"
+  },
+  {
+   "titulo": "¿Sobre qué valor?",
+   "texto": "Sobre el valor en aduana: el producto más el flete y el seguro, más el arancel si lo hay. Por eso puede salir más que el precio de la app.",
+   "fuente": "Estatuto Tributario, art. 459"
+  },
+  {
+   "titulo": "¿Quién lo cobra?",
+   "texto": "Las plataformas retendrán el IVA al pagar, pero eso se exige 12 meses después de que la DIAN lo reglamente. Mientras tanto se paga al importar, y la mensajería no entrega sin el pago.",
+   "fuente": "Ley 2646 de 2026, art. 122 (texto aprobado)"
+  },
+  {
+   "titulo": "Ojo con el arancel",
+   "texto": "El Gobierno tiene tres meses para quitar el arancel del 0 % a estos envíos cuando vengan de países sin tratado de libre comercio con Colombia, como China.",
+   "fuente": "Ley 2646 de 2026, art. 124 (texto aprobado)"
+  },
+  {
+   "titulo": "Antes de tu próximo pedido",
+   "lista": [
+    "Hasta US$200: IVA del 19 % desde el 1-ene",
+    "Cuenta la llegada, no la compra",
+    "Base: producto + flete + seguro",
+    "Sin pago, no te entregan",
+    "El arancel puede cambiar en 2027"
+   ]
+  },
+  {
+   "cierre": true,
+   "titulo": "Mándaselo a quien vive pidiendo en Temu",
+   "texto": "Cada importación es distinta."
+  }
+ ],
+ "verificar_norma": [
+  "Ley 2646 de 2026 (Ley de Rescate Económico), sancionada el 24-dic-2026: confirmar en el Diario Oficial el número exacto de los artículos (122 retención por plataformas, 124 arancel, 166 derogatoria del lit. j del art. 428 ET, según el texto aprobado) antes de producir",
+  "Estatuto Tributario, art. 429, lit. d) (causación del IVA en importaciones: al nacionalizar)",
+  "Estatuto Tributario, art. 459 (base gravable en importaciones)"
+ ],
+ "norma_verificada": false,
+ "caption": "Desde el 1 de enero de 2027, las compras internacionales de hasta US$200 que llegan por tráfico postal o envíos urgentes pagan IVA del 19 %: la Ley 2646 de 2026 (Ley de Rescate Económico) derogó la exclusión del literal j) del artículo 428 del Estatuto Tributario. ¿Y si pagaste en diciembre? En las importaciones, el IVA se causa al nacionalizar la mercancía (ET, art. 429, lit. d), así que lo que cuenta es cuándo entra el paquete, no cuándo diste clic. La base es el valor en aduana, con flete y seguro (ET, art. 459). Las plataformas deberán retener el IVA, pero esa obligación se exige 12 meses después de que la DIAN la reglamente; mientras tanto se paga al importar y la mensajería no entrega sin el pago. Ojo: el Gobierno puede quitar el arancel del 0 % a envíos de países sin TLC. Cada importación es distinta.\n\nMándaselo a quien vive pidiendo en Temu.\n\nInformación general, no asesoría para un caso concreto.\n#DIAN #IVA #ComprasInternacionales #Temu #Shein #HablaElDerecho",
+ "prueba": "Sin variable nueva en carruseles. La prueba de la semana es el formato de los reels (avatar frente a voz con imágenes).",
+ "aprobado": false
+}

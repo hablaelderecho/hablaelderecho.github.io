@@ -1,0 +1,78 @@
+{
+ "id": "2027-01-01_mito-testamento-libre",
+ "tipo": "reel",
+ "serie": "MITO CIVIL",
+ "titular": [
+  "'En mi testamento le dejo",
+  "todo a quien yo quiera'"
+ ],
+ "publicar_en": "2027-01-01T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "'Es mi plata y en el testamento se la dejo a quien yo quiera.' Falso, si tienes hijos.",
+  "Si tienes hijos, la mitad de tu herencia ya tiene dueño.",
+  "¿Puedes desheredar a un hijo en el testamento porque sí? No."
+ ],
+ "tipos_gancho": [
+  "Mito y falso",
+  "La cifra o el plazo",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "Falso,",
+  "mitad",
+  "1242",
+  "quieras",
+  "padres",
+  "2019"
+ ],
+ "guion": "[confidently] 'Es mi plata y en el testamento se la dejo a quien yo quiera.' Falso, si tienes hijos. [short pause] [seriously] En Colombia, si tienes hijos, la mitad de tu herencia es de ellos por ley, en partes iguales. Se llama legítima rigorosa. Código Civil, artículo 1242. La otra mitad sí la repartes como quieras: a tu pareja, a uno de tus hijos, a un amigo o a una fundación. Si no tienes hijos, esa mitad es de tus padres. [short pause] Ojo: si tu testamento es de antes de 2019, revísalo. Se hizo con otras reglas. [warmly] Mándaselo a quien está pensando en hacer su testamento.",
+ "fuente": "Fuente: Código Civil, arts. 1240 y 1242 (mod. Ley 1934 de 2018)",
+ "verificar_norma": [
+  "Código Civil, art. 1242 (mitad legitimaria y mitad de libre disposición), vigente con la Ley 1934 de 2018 (rige desde el 1-ene-2019)",
+  "Código Civil, art. 1240 (legitimarios: descendientes y, a falta de ellos, ascendientes)"
+ ],
+ "norma_verificada": true,
+ "caption": "'Es mi plata y en el testamento se la dejo a quien yo quiera.' Si tienes hijos, es falso. La mitad de la herencia es la legítima rigorosa y se reparte por partes iguales entre los legitimarios: tus descendientes y, si no tienes, tus ascendientes (Código Civil, arts. 1240 y 1242). La otra mitad es de libre disposición: se la puedes dejar a tu pareja, a uno de tus hijos, a un amigo o a una fundación. Así funciona desde la Ley 1934 de 2018, que eliminó la cuarta de mejoras obligatoria y rige desde el 1 de enero de 2019. Ojo: si tu testamento es anterior a esa fecha, revísalo con un abogado, porque se otorgó con reglas distintas. Empezar el año ordenando esto es un buen regalo para tu familia. Cada caso es distinto.\n\nMándaselo a quien está pensando en hacer su testamento.\n\nInformación general, no asesoría para un caso concreto. Voz e imagen generadas con IA.\n#Testamento #Herencia #Sucesion #CodigoCivil #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Formato: vuelven los reels con avatar (lip-sync en Higgsfield, hay 1.000 créditos) frente a la voz con imágenes de apoyo de la semana del 21-dic. Se mantiene el cierre 'Mándaselo a…' y la rotación de looks. No se cambia nada más.",
+ "aprobado": false,
+ "edicion": [
+  {
+   "en": "Falso,",
+   "tipo": "alerta",
+   "texto": "Falso, si tienes hijos"
+  },
+  {
+   "en": "mitad",
+   "tipo": "numero",
+   "texto": "50 %"
+  },
+  {
+   "en": "1242.",
+   "tipo": "recuadro",
+   "texto": "Código Civil, art. 1242"
+  },
+  {
+   "en": "quieras:",
+   "tipo": "recuadro",
+   "texto": "Otra mitad: libre disposición"
+  },
+  {
+   "en": "padres.",
+   "tipo": "recuadro",
+   "texto": "Sin hijos: tus padres · art. 1240"
+  },
+  {
+   "en": "2019,",
+   "tipo": "alerta",
+   "texto": "Testamento antes de 2019: revísalo"
+  }
+ ],
+ "formato": "avatar",
+ "base": "video/base/juan-camilo-base.mp4"
+}
