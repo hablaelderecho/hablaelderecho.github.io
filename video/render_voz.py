@@ -337,8 +337,20 @@ def marca(img, tipo, texto, p):
     if tipo == "numero":
         r = int(105 * s)
         cx, cy = L["num"]
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=LACRE + (a,))
-        d.text((cx, cy), texto, font=SANSB(int(130 * s)), fill=IVORY + (a,), anchor="mm")
+        fu = SANSB(int(130 * s))
+        if d.textlength(texto, font=fu) <= 1.6 * r:
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=LACRE + (a,))
+            d.text((cx, cy), texto, font=fu, fill=IVORY + (a,), anchor="mm")
+        else:
+            # Cifra larga ("$560 mil", "10 años"): cápsula ajustada al texto, siempre dentro del cuadro.
+            fu = SANSB(int(96 * s))
+            ancho = d.textlength(texto, font=fu) + 70
+            alto = int(150 * s)
+            x1 = min(cx + r, W - 40)
+            x0 = max(40, x1 - ancho)
+            x1 = x0 + ancho
+            d.rounded_rectangle([x0, cy - alto / 2, x1, cy + alto / 2], radius=alto // 2, fill=LACRE + (a,))
+            d.text(((x0 + x1) / 2, cy), texto, font=fu, fill=IVORY + (a,), anchor="mm")
     else:
         fondo_c, texto_c = (IVORY, INK) if tipo == "recuadro" else (LACRE, IVORY)
         fu = SANSB(int(54 * s))
