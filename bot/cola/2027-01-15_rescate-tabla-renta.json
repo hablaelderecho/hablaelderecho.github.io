@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-15_rescate-tabla-renta",
+ "publicar_en": "2027-01-15T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "La Ley de Rescate Económico cambió la tabla del impuesto de renta de las personas naturales (Ley 2646 de 2026, art. 48, art. 241 del Estatuto Tributario). Antes no se pagaba nada hasta 1.090 UVT de renta líquida gravable; ahora hay una tarifa del 9 % entre 720 y 1.090 UVT, y de ahí en adelante cada tramo suma 33 UVT al impuesto. Con la UVT proyectada para 2027 ($55.673): con una renta gravable de unos $50,1 millones (900 UVT) antes pagabas $0; ahora, unos $902.000. Con unos $83,5 millones (1.500 UVT), pagas lo mismo de antes más unos $1.837.000. Ojo: la renta líquida gravable no es tu salario, sino lo que queda después de restar ingresos no gravados, rentas exentas y deducciones. Como es un impuesto de periodo, aplica a los ingresos de 2027 (Constitución, art. 338). Cada caso es distinto.\n\nMándaselo a quien hace su declaración de renta cada año.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#DeclaracionDeRenta #Impuestos #DIAN #LeyDeRescate #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2027-01-15_rescate-tabla-renta/reel.mp4",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 48 (tabla del art. 241: 0 % hasta 720 UVT; 9 % de 720 a 1.090; desde 1.090 cada tramo suma 33 UVT frente a la tabla anterior, que se conserva para la Fuerza Pública en el parágrafo): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "UVT 2027 = $55.673 según el proyecto de resolución de la DIAN (25-nov-2026): confirmar la resolución definitiva antes de producir. Ejemplos: 900 UVT ≈ $50,1 M → 16,2 UVT ≈ $901.903; 1.500 UVT ≈ $83,5 M → +33 UVT ≈ $1.837.209"
+ ],
+ "norma_verificada": false
+}

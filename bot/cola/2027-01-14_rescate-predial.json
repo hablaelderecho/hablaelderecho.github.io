@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-14_rescate-predial",
+ "publicar_en": "2027-01-14T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "Si tu impuesto predial subió por la actualización de avalúos del IGAC, desde 2027 tiene techo. La Ley de Rescate Económico (Ley 2646 de 2026, art. 154) suspendió hacia el futuro los efectos fiscales de las resoluciones del IGAC que aplicaban la metodología para reducir el rezago de los avalúos catastrales. Mientras se expide una nueva metodología, el incremento anual del predial de esos predios no puede superar la inflación (IPC) certificada por el DANE para el año anterior. Ejemplo: si pagabas $1.000.000 y la inflación fuera del 5 %, el máximo sería $1.050.000 (el IPC real lo publica el DANE). Ojo: lo liquidado y pagado en 2025 y 2026 queda en firme; la ley prohíbe devoluciones, compensaciones o reliquidaciones de esos años. Cada caso es distinto.\n\nMándaselo a quien vio subir su predial estos dos años.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Predial #Avaluo #IGAC #LeyDeRescate #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2027-01-14_rescate-predial/reel.mp4",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 154 (desde la vigencia fiscal 2027 se suspenden los efectos fiscales de las resoluciones del IGAC sobre reducción del rezago catastral; el incremento anual del predial de esos predios no puede superar el IPC del año anterior; sin devoluciones ni reliquidaciones de 2025 y 2026): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "El 5 % es un ejemplo: poner el IPC 2026 certificado por el DANE cuando se publique"
+ ],
+ "norma_verificada": true
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-13_rescate-depositos-judiciales",
+ "publicar_en": "2027-01-13T23:30:00Z",
+ "aprobado": true,
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)",
+ "tipo": "reel",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "caption": "Si tienes plata consignada a órdenes de un juzgado, revisa ya. La Ley de Rescate Económico (Ley 2646 de 2026, art. 22) redujo de 10 a 5 años el término para que un depósito judicial se considere 'en condición especial'. Eso pasa cuando no se puede pagar porque el proceso ya no existe, nadie pidió el pago o no se identifica el despacho. Después de ese plazo se publica un listado y hay 20 días hábiles para reclamar ante el juzgado; si nadie lo hace, la plata prescribe a favor de la Nación y va al fondo de la Rama Judicial (Ley 1743 de 2014, art. 4). Ejemplo: el saldo de un embargo que se levantó hace años y que nadie retiró. Cada caso es distinto.\n\nMándaselo a quien tuvo un embargo o un proceso que nunca cerró.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Embargo #Juzgado #DepositosJudiciales #LeyDeRescate #HablaElDerecho",
+ "video": "https://hablaelderecho.github.io/redes/2027-01-13_rescate-depositos-judiciales/reel.mp4",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 22, nuevo art. 34 de la Ley 1743 de 2014 (reduce de 10 a 5 años el término para que los depósitos judiciales se consideren en condición especial; se mantiene el procedimiento de publicación y reclamación): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "Ley 1743 de 2014, art. 4 (condición especial: no hay proceso, no hay solicitud de pago o no se identifica el despacho; publicación única; 20 días hábiles para reclamar; si no, prescriben a favor de la Nación): verificado en el normograma de la Procuraduría el 27-dic-2026"
+ ],
+ "norma_verificada": true
+}
