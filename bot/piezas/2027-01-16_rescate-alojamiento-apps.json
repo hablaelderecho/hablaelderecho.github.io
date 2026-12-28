@@ -38,7 +38,7 @@
  "caption": "Desde el 1 de julio de 2027 empieza el impuesto nacional al consumo sobre el alojamiento turístico intermediado por plataformas digitales (INCAT): 16 % sobre el precio total del alojamiento, incluidos cobros obligatorios como el aseo, cuando el anfitrión es una persona natural no responsable de IVA (Ley 2646 de 2026, art. 66, nuevo art. 512-23 del Estatuto Tributario). Lo paga el huésped y lo cobra la plataforma. Ejemplo: 2 noches a $250.000 más $60.000 de aseo = $560.000; el impuesto es de $89.600. Ojo: no aplica a los arriendos de vivienda, y la comisión que la plataforma te cobra aparte no hace parte de la base. Cada caso es distinto.\n\nMándaselo a quien ya está planeando las vacaciones.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Turismo #Alojamiento #LeyDeRescate #Impuestos #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -72,5 +72,26 @@
    "texto": "No aplica al arriendo de vivienda"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (maleta en la puerta de un apartamento, celular sobre una cama de hotel sin pantalla legible, llaves sobre una mesa, balcón con vista al mar)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/29.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002009_58edc97c-b3ce-4d45-9644-7d8dec83b0ba.3fa570c820a1b26a05672dde0714739c99790e445d86b406daa8c3f672ded90e.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/30.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002010_29cda709-30ea-4d30-9d4b-1f6d2ef998fa.16f6faa7c7b9549ccab2977386fc8812c4cf0371cc897133c3837c39ab0de4f2.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/31.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002010_daf6af7a-e3d6-483b-ac9d-559ad4054a7e.72aaacc447b125166c38faa4e47f2aa31f1d9507de393ae3cf819be7ec3bd378.png",
+   "en": "Ojo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/32.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002011_8e24d57c-a951-41a1-b016-9746a8d793b5.ab6b12b006ce484e9e9597911255d74ef83a228167d4e40e3024c43ebabe0013.png",
+   "en": "Mándaselo"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

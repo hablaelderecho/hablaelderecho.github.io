@@ -39,7 +39,7 @@
  "caption": "Desde el 1 de julio de 2027 se causa una contribución de $25,25 por kilovatio hora en la cadena de la energía: $10,34 la generación, $1,71 la transmisión, $8,37 la distribución y $4,83 la comercialización (Ley 2646 de 2026, art. 67). La pagan las empresas, pero la ley ordena a la CREG reconocerla en lo que cada una cobra, así que llega a la tarifa. Ejemplo: con un consumo de 150 kWh al mes, son unos $3.800; con 300 kWh, unos $7.600. Ojo: las tarifas se reajustan cada 1 de enero con el IPC, y el valor final en tu recibo depende de tu estrato y de cómo lo aplique la CREG. Cada caso es distinto.\n\nMándaselo a quien paga la luz en tu casa.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Energia #ReciboDeLuz #LeyDeRescate #ServiciosPublicos #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -73,5 +73,26 @@
    "texto": "Se reajusta cada enero con el IPC"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (bombillo encendido, contador de luz sin números, cables al atardecer, mano con recibo genérico)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/05.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001955_9db5b0be-4ea7-40ca-a67d-b76132bc0fe6.74f3612dafee4b4e208e9b4b748a3c00203605b3f4590b7e4b2de66f75c65d62.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/06.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001959_091cccc8-dcfe-4607-a184-d5357de3106a.abd911b597e007df66bb4f78db79af847c86c13ee050e2a61dbff85359f9ecb8.png",
+   "en": "contribución"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/07.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001959_47dd94c2-ea41-4e4a-aa92-a48d86de1374.66773a98a1d39d3b7f0a5e2daef152f48b9c1f23e6bb0bf17b37e134f77a194e.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/08.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001955_e770c9a1-86aa-4d19-b11d-d26d7b366586.ad1b2559a62cccf109f9f6408d3013a5b774a6b010458ba3db6bdfa49704f029.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

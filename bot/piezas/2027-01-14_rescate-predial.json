@@ -40,7 +40,7 @@
  "caption": "Si tu impuesto predial subió por la actualización de avalúos del IGAC, desde 2027 tiene techo. La Ley de Rescate Económico (Ley 2646 de 2026, art. 154) suspendió hacia el futuro los efectos fiscales de las resoluciones del IGAC que aplicaban la metodología para reducir el rezago de los avalúos catastrales. Mientras se expide una nueva metodología, el incremento anual del predial de esos predios no puede superar la inflación (IPC) certificada por el DANE para el año anterior. Ejemplo: si pagabas $1.000.000 y la inflación fuera del 5 %, el máximo sería $1.050.000 (el IPC real lo publica el DANE). Ojo: lo liquidado y pagado en 2025 y 2026 queda en firme; la ley prohíbe devoluciones, compensaciones o reliquidaciones de esos años. Cada caso es distinto.\n\nMándaselo a quien vio subir su predial estos dos años.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Predial #Avaluo #IGAC #LeyDeRescate #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -74,5 +74,26 @@
    "texto": "2025 y 2026: sin devolución"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (casa de barrio vista de frente sin números, llaves sobre un recibo en blanco, plano catastral sin textos, calle residencial al atardecer)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/21.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002003_790bba21-13bc-4e47-bf51-2e43b3361481.caf5c848382f1ebdfe870d3c863e8f717d907446050634c957d9ebbf4a2fb88c.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/22.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002003_df461cf0-edb0-4f88-b8de-a68655c2d88b.6e4d9ad038c5756da6eaeda3187ad71a5b0c3b1bdc955d80f96c159273acb43c.png",
+   "en": "IGAC"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/23.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002004_e00a2e9c-ad27-493f-999c-ee7584bed69a.f17b058b72e865c300abf812d60847ca9e1f8238dd285a034475445fc389823d.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/24.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002004_37076b44-82e8-4679-bff0-54434546c82c.843463b9060c6926a9e484ab53d4fe236f4690d380d83e990f5a21845d06ec56.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

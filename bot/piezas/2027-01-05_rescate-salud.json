@@ -40,7 +40,7 @@
  "caption": "Desde el 1 de enero de 2027, el aporte a salud del trabajador ya no es del 4 % para todos. La Ley 2646 de 2026 (art. 25) lo fija por tramos de salario: 4 % hasta 3 salarios mínimos, 4,5 % de 3 a 4, 5,5 % de 4 a 10, 6 % de 10 a 20 y 6,5 % de 20 a 25. Con el mínimo de 2027 ($1.927.746): si ganas $5.000.000 sigues pagando $200.000; con $7.000.000 pagas $315.000 (antes $280.000, +$35.000 al mes); con $10.000.000 pagas $550.000 (antes $400.000, +$150.000 al mes, $1,8 millones al año). Ojo: los independientes pasan del 12,5 % a tarifas del 13 % al 14 % según su ingreso base. Cada caso es distinto.\n\nMándaselo a quien todavía no ha revisado su desprendible de enero.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Salud #Nomina #LeyDeRescate #Salario #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -79,5 +79,26 @@
    "texto": "Independientes: hasta 14 %"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (manos con desprendible de nómina, oficina, calculadora, consultorio genérico sin caras)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/01.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001954_d005f3e4-f45b-42ab-a556-6f8acaf29dac.3db1c9c36119824dfaba96558266481aef40231798da3388eae220e53c0b6d1b.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/02.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001954_37c416be-7c28-4877-9201-7f5c4c6ea851.dce1e5471510b5b8a5e18b0738f30e565f3a16ddd025be01e05d9c549f28acdb.png",
+   "en": "aporte"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/03.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001954_a099f601-a62c-4d55-8aeb-1fa4151c4568.e4238e9a4aa5f4cfd468356a93844267dbdd4947db6c50963da0f280959db2d7.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/04.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001954_62aa6a48-d89a-475e-aad6-b69c02b201a3.5f6f250877ab216b65329c9ad0b5fcc1e41dccdd1f6f7ebe83e50fde3a723f0e.png",
+   "en": "independientes"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

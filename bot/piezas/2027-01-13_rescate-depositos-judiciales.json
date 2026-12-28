@@ -40,7 +40,7 @@
  "caption": "Si tienes plata consignada a órdenes de un juzgado, revisa ya. La Ley de Rescate Económico (Ley 2646 de 2026, art. 22) redujo de 10 a 5 años el término para que un depósito judicial se considere 'en condición especial'. Eso pasa cuando no se puede pagar porque el proceso ya no existe, nadie pidió el pago o no se identifica el despacho. Después de ese plazo se publica un listado y hay 20 días hábiles para reclamar ante el juzgado; si nadie lo hace, la plata prescribe a favor de la Nación y va al fondo de la Rama Judicial (Ley 1743 de 2014, art. 4). Ejemplo: el saldo de un embargo que se levantó hace años y que nadie retiró. Cada caso es distinto.\n\nMándaselo a quien tuvo un embargo o un proceso que nunca cerró.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Embargo #Juzgado #DepositosJudiciales #LeyDeRescate #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -74,5 +74,26 @@
    "texto": "Ley 2646, art. 22"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (carpetas de expedientes apiladas, reloj de pared, sobre con sello de lacre, pasillo genérico de oficina sin personas ni letreros)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/17.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002005_73fa59de-6727-43e9-8153-994439390c59.79935a38a849f695961a56b739f1de08d907533b8a1770dabe49f63f70b8e249.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/18.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002002_58378cdb-3856-456c-b945-56751a38d0a6.f0a0d5f903254c15729f5815ef464b5238f82429d47111dfb1e1acc0905ae979.png",
+   "en": "Cuando"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/19.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002004_6d23d91d-f3ea-4b7d-ab1b-003883c408a8.d3737a8caab648ea58bc0a3a8d234410a5da662920d58d605720522d882f311b.png",
+   "en": "listado"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/20.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002003_70682d42-d60a-44ba-8a4f-f973da61528e.7d2d63ea71e8f9e271d41d4bb8fc1ff1cb2424bf748f49e2503d4298b1103777.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

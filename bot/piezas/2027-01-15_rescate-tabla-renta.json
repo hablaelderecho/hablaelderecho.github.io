@@ -40,7 +40,7 @@
  "caption": "La Ley de Rescate Económico cambió la tabla del impuesto de renta de las personas naturales (Ley 2646 de 2026, art. 48, art. 241 del Estatuto Tributario). Antes no se pagaba nada hasta 1.090 UVT de renta líquida gravable; ahora hay una tarifa del 9 % entre 720 y 1.090 UVT, y de ahí en adelante cada tramo suma 33 UVT al impuesto. Con la UVT proyectada para 2027 ($55.673): con una renta gravable de unos $50,1 millones (900 UVT) antes pagabas $0; ahora, unos $902.000. Con unos $83,5 millones (1.500 UVT), pagas lo mismo de antes más unos $1.837.000. Ojo: la renta líquida gravable no es tu salario, sino lo que queda después de restar ingresos no gravados, rentas exentas y deducciones. Como es un impuesto de periodo, aplica a los ingresos de 2027 (Constitución, art. 338). Cada caso es distinto.\n\nMándaselo a quien hace su declaración de renta cada año.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#DeclaracionDeRenta #Impuestos #DIAN #LeyDeRescate #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -74,5 +74,26 @@
    "texto": "Renta gravable ≠ salario"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (manos con calculadora y formulario sin texto, escritorio con carpetas, persona de espaldas frente a un computador sin pantalla legible, sobre de nómina cerrado)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/25.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002006_65a4cb5e-ad34-44ad-a613-277bae466453.97dad11e25f6d4b911b098370806f4d06ea08b9c95548fc266e6a8afde385133.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/26.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002007_751e5aed-4609-4f26-a118-a01f783501f8.98b5daa64dbfe3ede5bd7beed22f8e9dafa18f7aa3f44214650f6bd53fb7f02d.png",
+   "en": "Ejemplo"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/27.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002008_95698df9-207c-4588-90a4-589ad5eaba27.9920fe7c107df0bba1bca5307d08f8f5cce0d414fd03b93b06f1b6b49f90c9d9.png",
+   "en": "Ojo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/28.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002009_56b4c5c6-11c3-4085-ac41-39bc69f7c4cd.c517ff92bf6d89dcd3320fd2aa875c1c9aac67ea5aee914870a13719de35e481.png",
+   "en": "Aplica"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

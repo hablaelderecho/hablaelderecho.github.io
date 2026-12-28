@@ -40,7 +40,7 @@
  "caption": "Si tienes un CDT, un cheque o unos dividendos sin cobrar, revisa ya. La Ley de Rescate Económico (Ley 2646 de 2026, art. 22) agregó a la Ley 1743 de 2014 una regla nueva: los dineros de CDT, cheques y dividendos no cobrados con más de tres años desde que se podían cobrar, que estén en los bancos, se transfieren al Fondo para la Modernización, Descongestión y Bienestar de la Administración de Justicia. Ejemplo: un CDT de $5 millones que venció en 2023 y nadie renovó ni retiró, o los dividendos de unas acciones heredadas que la familia nunca cobró. Ojo: ese artículo no regula cómo recuperar la plata después de transferida. Lo seguro es revisar hoy tus productos y los de tu familia. Cada caso es distinto.\n\nMándaselo a quien heredó cuentas o acciones de sus papás.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#CDT #Ahorro #Herencia #LeyDeRescate #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -74,5 +74,26 @@
    "texto": "Ley 2646, art. 22"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (cajón con sobres viejos, libreta de ahorros cerrada, fachada genérica de banco sin logos, manos revisando papeles)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/09.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001957_9fc4d667-bf81-42e1-9d40-4c8636d9a485.5e4bd4a26ca065da7f403455be8c2143b5a71e884e5fcaeb84e1db4a8157bb4d.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/10.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001957_94c87e1e-dd40-402c-8b6a-09e967c232f2.aaf3491d037925f9b4604e418b43896466f6fd72e30c6a8ae763bc962acf8353.png",
+   "en": "cheques"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/11.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001958_ea7c673e-e60f-4214-ba06-33a4529c8c98.c1a827b3c2f6ede96fa9a401712de4a831bd27d513abef55612b31947593b9df.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/12.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_001958_b1f8bec1-1c01-480e-8839-1b5689821cf5.dd85134d2d1315e9bbb2bf78efd1ca7ab645dfd99566895b31096dedcf7646c4.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

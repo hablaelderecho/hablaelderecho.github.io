@@ -40,7 +40,7 @@
  "caption": "La Ley de Rescate Económico bajó el tope de ingresos que obliga a declarar renta: no declaran las personas con ingresos brutos inferiores a 1.040 UVT al año (antes 1.400), renta líquida gravable de hasta 720 UVT y patrimonio bruto de hasta 4.500 UVT (Ley 2646 de 2026, art. 54, que modifica el art. 592 del Estatuto Tributario). Con la UVT proyectada para 2027 ($55.673), el tope es de unos $57,9 millones al año, cerca de $4,8 millones al mes. Ejemplo: con $5,5 millones al mes ($66 millones al año) antes no declarabas; ahora sí. Con $4 millones al mes ($48 millones al año), por ingresos no. Como es un impuesto de periodo, aplicaría a los ingresos de 2027, que se declaran en 2028 (Constitución, art. 338). Ojo: declarar no siempre es pagar, y los demás topes siguen contando. Cada caso es distinto.\n\nMándaselo a quien cree que la renta es solo para los que ganan mucho.\n\nInformación general, no asesoría para un caso concreto.\n#DeclaracionDeRenta #DIAN #LeyDeRescate #Impuestos #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): cada pieza con ejemplos en pesos. Formato mixto: carrusel, reels de voz con imágenes y un video en Instadoodle.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "grabado",
  "herramienta": "Instadoodle",
  "nota_formato": "Lo arma Juan Camilo en Instadoodle (vertical 9:16, su voz o la que elija) y se sube a redes/<id>/reel.mp4; el robot no lo produce. Si usa una voz generada, agregar 'Voz generada con IA.' al caption. Confirmar antes que el plan de Instadoodle permita uso comercial y que la música sea de la biblioteca permitida.",
@@ -85,5 +85,6 @@
    "dibujo": "Flecha de compartir hacia un amigo",
    "texto_pantalla": "Mándaselo a quien cree que es solo para ricos"
   }
- ]
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }

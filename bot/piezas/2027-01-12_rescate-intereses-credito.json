@@ -41,7 +41,7 @@
  "caption": "La Ley de Rescate también trae una rebaja. Desde que rige, los intereses de la financiación que te da directamente el vendedor no forman parte de la base del IVA, siempre que correspondan solo al saldo del precio y vayan discriminados aparte del valor del bien (Ley 2646 de 2026, art. 123, que agrega el parágrafo 2 al art. 447 del Estatuto Tributario). Ejemplo: una nevera a crédito con el almacén y $1.000.000 en intereses: antes pagabas $190.000 de IVA sobre esos intereses; ahora, $0. Ojo: el beneficio no puede superar 50 UVT por persona al año, unos $2,8 millones con la UVT proyectada para 2027, y no aplica a los créditos de un banco, que no pagan IVA. Cada caso es distinto.\n\nMándaselo a quien está pagando algo a cuotas.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#IVA #Credito #Consumidor #LeyDeRescate #HablaElDerecho",
  "musica": "institucional",
  "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
- "aprobado": false,
+ "aprobado": true,
  "formato": "voz",
  "edicion": [
   {
@@ -75,5 +75,26 @@
    "texto": "Tope: 50 UVT al año (≈ $2,8 M)"
   }
  ],
- "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (nevera nueva en una cocina, manos firmando un pagaré ilegible, tienda de electrodomésticos sin marcas, calculadora sobre una factura en blanco)"
+ "tomas": [
+  {
+   "imagen": "video/tomas/rescate-2027-01/13.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002001_562f7cd6-fe94-4bb3-9e2d-8a24ec0402db.56b520502df9cf10b4fd024503fdaefa9f4b513b23ae9c821d2475f77aabdd8c.png"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/14.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002002_513789b9-5f37-42a0-be3a-c61d3b3a44fd.747dbcb079dec7f90dab144926bab82e7037b94c5f88ee5790fca2494ffc9a54.png",
+   "en": "Antes,"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/15.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002002_7f050ec4-9531-4688-b7c6-d6fd108348fe.7672fbe00ba4a3b2f66657c02fc39335b854be903b64b9f552467b9c9a1b8484.png",
+   "en": "Ejemplo:"
+  },
+  {
+   "imagen": "video/tomas/rescate-2027-01/16.png",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34UQ7KppdRtvHa7FUJTrzh8Gld1/hf_20261228_002002_018a6b93-72bf-4a5d-b6f4-2eb3073bf8c0.d0725b20f76adbd63e998f5b2e83b86da30ca47001402bf4d84ef69b21ff688b.png",
+   "en": "Ojo:"
+  }
+ ],
+ "aprobado_por": "Juan Camilo (chat, 27-dic-2026)"
 }
