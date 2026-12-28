@@ -57,12 +57,12 @@
   {
    "en": "190",
    "tipo": "numero",
-   "texto": "Antes: $190.000 de IVA"
+   "texto": "$190 mil"
   },
   {
    "en": "cero.",
    "tipo": "numero",
-   "texto": "Ahora: $0"
+   "texto": "$0"
   },
   {
    "en": "123.",
@@ -72,7 +72,7 @@
   {
    "en": "50",
    "tipo": "alerta",
-   "texto": "Tope: 50 UVT al año (≈ $2,8 M)"
+   "texto": "Tope: 50 UVT al año (unos $2,8 M)"
   }
  ],
  "tomas": [

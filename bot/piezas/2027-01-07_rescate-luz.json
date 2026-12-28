@@ -55,12 +55,12 @@
   {
    "en": "3.800",
    "tipo": "numero",
-   "texto": "150 kWh → ≈ $3.800/mes"
+   "texto": "$3.800"
   },
   {
    "en": "7.600.",
    "tipo": "numero",
-   "texto": "300 kWh → ≈ $7.600/mes"
+   "texto": "$7.600"
   },
   {
    "en": "67.",

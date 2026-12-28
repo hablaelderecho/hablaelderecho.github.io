@@ -56,17 +56,17 @@
   {
    "en": "200",
    "tipo": "numero",
-   "texto": "$5 M → $200.000"
+   "texto": "200 mil"
   },
   {
    "en": "315",
    "tipo": "numero",
-   "texto": "$7 M → $315.000 (+$35.000)"
+   "texto": "+35 mil"
   },
   {
    "en": "550",
    "tipo": "numero",
-   "texto": "$10 M → $550.000 (+$150.000)"
+   "texto": "+150 mil"
   },
   {
    "en": "25",

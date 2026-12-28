@@ -46,7 +46,7 @@
   {
    "en": "40",
    "tipo": "alerta",
-   "texto": "Desde ≈ $40 M de renta gravable"
+   "texto": "Desde unos $40 M de renta gravable"
   },
   {
    "en": "9 %",
@@ -56,12 +56,12 @@
   {
    "en": "900",
    "tipo": "numero",
-   "texto": "$50 M → ≈ $900.000 (antes $0)"
+   "texto": "$900 mil"
   },
   {
    "en": "33",
    "tipo": "numero",
-   "texto": "+33 UVT ≈ $1,8 M al año"
+   "texto": "+33 UVT"
   },
   {
    "en": "48.",
@@ -71,7 +71,7 @@
   {
    "en": "gravable",
    "tipo": "alerta",
-   "texto": "Renta gravable ≠ salario"
+   "texto": "Renta gravable no es salario"
   }
  ],
  "tomas": [

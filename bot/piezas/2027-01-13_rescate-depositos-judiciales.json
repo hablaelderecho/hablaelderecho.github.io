@@ -56,12 +56,12 @@
   {
    "en": "diez",
    "tipo": "numero",
-   "texto": "Antes: 10 años"
+   "texto": "10 años"
   },
   {
    "en": "cinco.",
    "tipo": "numero",
-   "texto": "Ahora: 5 años"
+   "texto": "5 años"
   },
   {
    "en": "veinte",
