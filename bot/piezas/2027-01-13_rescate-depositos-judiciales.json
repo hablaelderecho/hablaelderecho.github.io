@@ -1,0 +1,78 @@
+{
+ "id": "2027-01-13_rescate-depositos-judiciales",
+ "tipo": "reel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "titular": [
+  "¿Tienes plata",
+  "consignada en un juzgado?"
+ ],
+ "publicar_en": "2027-01-13T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Si tienes plata consignada en un juzgado, ahora tienes la mitad del tiempo para reclamarla.",
+  "De 10 a 5 años: el plazo para perder la plata de un depósito judicial.",
+  "Ese embargo que levantaron hace años: ¿alguien reclamó el saldo?"
+ ],
+ "tipos_gancho": [
+  "Lo que pierdes",
+  "La cifra o el plazo",
+  "Te pasó a ti"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "mitad",
+  "embargo",
+  "diez",
+  "cinco.",
+  "veinte",
+  "22."
+ ],
+ "guion": "[confidently] Si tienes plata consignada en un juzgado, ahora tienes la mitad del tiempo para reclamarla. [short pause] [seriously] Pasa con el saldo de un embargo que se levantó o con dinero que quedó a órdenes de un despacho. Cuando ese depósito no se puede pagar porque el proceso ya no existe, nadie lo pidió o no se sabe qué juzgado lo tiene, antes esperaban diez años. Ahora, cinco. Luego se publica un listado y hay veinte días hábiles para reclamar. Si nadie aparece, la plata queda para la Nación. Artículo 22. [short pause] Ojo: revisa los procesos viejos con tu abogado. [warmly] Mándaselo a quien tuvo un embargo o un proceso que nunca cerró.",
+ "fuente": "Fuente: Ley 2646 de 2026, art. 22 (art. 34 de la Ley 1743 de 2014) · Ley 1743 de 2014, art. 4 (art. 192A de la Ley 270 de 1996)",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 22, nuevo art. 34 de la Ley 1743 de 2014 (reduce de 10 a 5 años el término para que los depósitos judiciales se consideren en condición especial; se mantiene el procedimiento de publicación y reclamación): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "Ley 1743 de 2014, art. 4 (condición especial: no hay proceso, no hay solicitud de pago o no se identifica el despacho; publicación única; 20 días hábiles para reclamar; si no, prescriben a favor de la Nación): verificado en el normograma de la Procuraduría el 27-dic-2026"
+ ],
+ "norma_verificada": true,
+ "caption": "Si tienes plata consignada a órdenes de un juzgado, revisa ya. La Ley de Rescate Económico (Ley 2646 de 2026, art. 22) redujo de 10 a 5 años el término para que un depósito judicial se considere 'en condición especial'. Eso pasa cuando no se puede pagar porque el proceso ya no existe, nadie pidió el pago o no se identifica el despacho. Después de ese plazo se publica un listado y hay 20 días hábiles para reclamar ante el juzgado; si nadie lo hace, la plata prescribe a favor de la Nación y va al fondo de la Rama Judicial (Ley 1743 de 2014, art. 4). Ejemplo: el saldo de un embargo que se levantó hace años y que nadie retiró. Cada caso es distinto.\n\nMándaselo a quien tuvo un embargo o un proceso que nunca cerró.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#Embargo #Juzgado #DepositosJudiciales #LeyDeRescate #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
+ "aprobado": false,
+ "formato": "voz",
+ "edicion": [
+  {
+   "en": "mitad",
+   "tipo": "alerta",
+   "texto": "La mitad del tiempo para reclamar"
+  },
+  {
+   "en": "embargo",
+   "tipo": "recuadro",
+   "texto": "Saldos de embargos · depósitos judiciales"
+  },
+  {
+   "en": "diez",
+   "tipo": "numero",
+   "texto": "Antes: 10 años"
+  },
+  {
+   "en": "cinco.",
+   "tipo": "numero",
+   "texto": "Ahora: 5 años"
+  },
+  {
+   "en": "veinte",
+   "tipo": "alerta",
+   "texto": "20 días hábiles para reclamar"
+  },
+  {
+   "en": "22.",
+   "tipo": "recuadro",
+   "texto": "Ley 2646, art. 22"
+  }
+ ],
+ "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (carpetas de expedientes apiladas, reloj de pared, sobre con sello de lacre, pasillo genérico de oficina sin personas ni letreros)"
+}

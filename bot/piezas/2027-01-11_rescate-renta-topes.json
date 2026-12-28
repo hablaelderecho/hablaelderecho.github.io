@@ -1,0 +1,72 @@
+{
+ "id": "2027-01-11_rescate-renta-topes",
+ "tipo": "carrusel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "publicar_en": "2027-01-11T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "¿Eliminaron las deducciones de renta? No. Les bajaron el techo",
+  "'Con la reforma ya no se puede deducir nada.' Falso",
+  "Lo que cambia en tu declaración de renta de 2028, en 6 láminas"
+ ],
+ "tipos_gancho": [
+  "Pregunta con respuesta seca",
+  "Mito y falso",
+  "La cifra o el plazo"
+ ],
+ "gancho_elegido": 0,
+ "laminas": [
+  {
+   "portada": true,
+   "titulo": "¿Eliminaron las deducciones de renta? No. Les bajaron el techo",
+   "texto": "Lo que cambia para tus ingresos de 2027."
+  },
+  {
+   "titulo": "La respuesta corta",
+   "texto": "La ley no elimina las deducciones de vivienda, medicina prepagada ni los aportes voluntarios. Lo que cambia es cuánto puedes restar. Aplica a los ingresos de 2027, que declaras en 2028.",
+   "fuente": "Ley 2646 de 2026, arts. 47, 51 y 52 · Constitución, art. 338"
+  },
+  {
+   "titulo": "El 25 % exento de tu salario",
+   "texto": "Ahora tiene un tope de 630 UVT al año (antes 790): unos $35,1 millones. Te toca si tu base laboral pasa de unos $140 millones al año.",
+   "fuente": "Ley 2646 de 2026, art. 47 (art. 206, num. 10, ET)"
+  },
+  {
+   "titulo": "El tope de todo lo que restas",
+   "texto": "Rentas exentas y deducciones juntas: máximo el 40 % y 1.180 UVT al año (antes 1.340). Unos $65,7 millones.",
+   "fuente": "Ley 2646 de 2026, art. 51 (art. 336, num. 3, ET)"
+  },
+  {
+   "titulo": "Dependientes",
+   "texto": "La deducción adicional baja de 72 a 40 UVT por dependiente, hasta 4. Con 2 hijos restas unos $4,5 millones al año. Antes, unos $8 millones.",
+   "fuente": "Ley 2646 de 2026, art. 52"
+  },
+  {
+   "titulo": "Dividendos",
+   "texto": "Van aparte del resto de tu renta: hasta 300 UVT (unos $16,7 millones) no pagan, y el exceso paga el 10 %. Desaparece el descuento del art. 254-1.",
+   "fuente": "Ley 2646 de 2026, arts. 49, 50 y 166, num. 12"
+  },
+  {
+   "titulo": "La tabla",
+   "texto": "La tarifa del 9 % arranca en 720 UVT de renta gravable (unos $40,1 millones). Por encima de 1.090 UVT pagas 33 UVT más: unos $1,84 millones al año.",
+   "fuente": "Ley 2646 de 2026, art. 48 (art. 241 ET)"
+  },
+  {
+   "cierre": true,
+   "titulo": "Guárdalo para tu declaración de 2028",
+   "texto": "Cada caso es distinto."
+  }
+ ],
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 47 (25 % exento limitado a 630 UVT), art. 48 (tabla del art. 241), art. 49 y 50 (dividendos: 0 % hasta 300 UVT, 10 % sobre el exceso; cédula aparte), art. 51 (40 % y 1.180 UVT), art. 52 (40 UVT por dependiente, hasta 4) y art. 166, num. 12 (deroga el art. 254-1 desde el año gravable 2027): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "Topes anteriores (Ley 2277 de 2022): 790 UVT, 1.340 UVT y 72 UVT por dependiente",
+  "UVT 2027 = $55.673 según el proyecto de resolución de la DIAN (25-nov-2026): confirmar la resolución definitiva antes de producir"
+ ],
+ "norma_verificada": false,
+ "caption": "La Ley de Rescate Económico no elimina las deducciones de renta: les baja el techo. Para los ingresos de 2027, que se declaran en 2028: el 25 % exento de los pagos laborales queda limitado a 630 UVT al año, antes 790 (art. 47); el tope conjunto de rentas exentas y deducciones sigue en el 40 %, pero baja a 1.180 UVT, antes 1.340 (art. 51); la deducción adicional por dependiente baja de 72 a 40 UVT, hasta 4 (art. 52); los dividendos van en una cédula aparte, con 0 % hasta 300 UVT y 10 % sobre el exceso, y desaparece el descuento del art. 254-1 (arts. 49, 50 y 166); y la tabla del art. 241 agrega una tarifa del 9 % desde 720 UVT, lo que suma 33 UVT al impuesto de quien pasa de 1.090 UVT (art. 48). Con la UVT proyectada para 2027 ($55.673): 630 UVT ≈ $35,1 millones; 1.180 UVT ≈ $65,7 millones; 300 UVT ≈ $16,7 millones; 33 UVT ≈ $1,84 millones. Cada caso es distinto.\n\nGuárdalo para tu declaración de 2028.\n\nInformación general, no asesoría para un caso concreto.\n#DeclaracionDeRenta #Deducciones #DIAN #LeyDeRescate #HablaElDerecho",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
+ "aprobado": false
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2027-01-08_rescate-cdt-olvidados",
+ "tipo": "reel",
+ "serie": "LEY DE RESCATE EN TU BOLSILLO",
+ "titular": [
+  "¿Tienes un CDT",
+  "olvidado en el banco?"
+ ],
+ "publicar_en": "2027-01-08T23:30:00Z",
+ "redes": [
+  "instagram",
+  "facebook"
+ ],
+ "ganchos": [
+  "Si tienes un CDT olvidado, después de tres años esa plata se va para la Rama Judicial.",
+  "Ese cheque que nunca cobraste puede terminar en un fondo de la Rama Judicial.",
+  "¿Tus papás tenían acciones o CDT que nadie ha cobrado? Revisa ya."
+ ],
+ "tipos_gancho": [
+  "Lo que pierdes",
+  "Te pasó a ti",
+  "Pregunta con respuesta seca"
+ ],
+ "gancho_elegido": 0,
+ "clave": [
+  "olvidado,",
+  "cheques",
+  "Fondo",
+  "2023",
+  "heredadas",
+  "banco."
+ ],
+ "guion": "[confidently] Si tienes un CDT olvidado, después de tres años esa plata se va para la Rama Judicial. [short pause] [seriously] La Ley de Rescate dice que los CDT, los cheques y los dividendos que nadie cobre en más de tres años, contados desde que se podían cobrar, pasan del banco al Fondo para la Modernización de la Justicia. Ejemplo: un CDT de 5 millones que venció en 2023 y nadie renovó ni retiró. O los dividendos de unas acciones heredadas que la familia nunca cobró. [short pause] Ojo: esa norma no dice cómo recuperarla después. Revisa hoy tus productos en el banco. [warmly] Mándaselo a quien heredó cuentas o acciones de sus papás.",
+ "fuente": "Fuente: Ley 2646 de 2026, art. 22 (adiciona el art. 35 a la Ley 1743 de 2014)",
+ "verificar_norma": [
+  "Ley 2646 de 2026, art. 22, nuevo art. 35 de la Ley 1743 de 2014 (CDT, cheques y dividendos no cobrados con antigüedad superior a 3 años desde su exigibilidad, que estén en establecimientos financieros, se transfieren al Fondo para la Modernización, Descongestión y Bienestar de la Administración de Justicia): verificado en el texto de la Ley 2646 de 2026 (PDF enviado por Juan Camilo) el 27-dic-2026",
+  "Ley 1743 de 2014 (texto original, normograma de la Procuraduría): no regulaba CDT, cheques ni dividendos; es una norma nueva"
+ ],
+ "norma_verificada": true,
+ "caption": "Si tienes un CDT, un cheque o unos dividendos sin cobrar, revisa ya. La Ley de Rescate Económico (Ley 2646 de 2026, art. 22) agregó a la Ley 1743 de 2014 una regla nueva: los dineros de CDT, cheques y dividendos no cobrados con más de tres años desde que se podían cobrar, que estén en los bancos, se transfieren al Fondo para la Modernización, Descongestión y Bienestar de la Administración de Justicia. Ejemplo: un CDT de $5 millones que venció en 2023 y nadie renovó ni retiró, o los dividendos de unas acciones heredadas que la familia nunca cobró. Ojo: ese artículo no regula cómo recuperar la plata después de transferida. Lo seguro es revisar hoy tus productos y los de tu familia. Cada caso es distinto.\n\nMándaselo a quien heredó cuentas o acciones de sus papás.\n\nInformación general, no asesoría para un caso concreto. Voz e imágenes de apoyo generadas con IA.\n#CDT #Ahorro #Herencia #LeyDeRescate #HablaElDerecho",
+ "musica": "institucional",
+ "prueba": "Miniserie 'Ley de Rescate en tu bolsillo' (propuesta de Juan Camilo, 27-dic-2026): ejemplos en pesos y puntos poco tratados en prensa.",
+ "aprobado": false,
+ "formato": "voz",
+ "edicion": [
+  {
+   "en": "olvidado,",
+   "tipo": "alerta",
+   "texto": "3 años sin cobrar → Rama Judicial"
+  },
+  {
+   "en": "cheques",
+   "tipo": "recuadro",
+   "texto": "CDT · cheques · dividendos"
+  },
+  {
+   "en": "Fondo",
+   "tipo": "recuadro",
+   "texto": "Fondo para la Modernización de la Justicia"
+  },
+  {
+   "en": "2023",
+   "tipo": "numero",
+   "texto": "CDT de $5 M vencido en 2023"
+  },
+  {
+   "en": "heredadas",
+   "tipo": "alerta",
+   "texto": "Acciones heredadas sin cobrar"
+  },
+  {
+   "en": "banco.",
+   "tipo": "recuadro",
+   "texto": "Ley 2646, art. 22"
+  }
+ ],
+ "tomas_pendientes": "4 imágenes en Higgsfield al aprobar (cajón con sobres viejos, libreta de ahorros cerrada, fachada genérica de banco sin logos, manos revisando papeles)"
+}
