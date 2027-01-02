@@ -54,19 +54,19 @@ if err:
     print("\nLa API de audio no respondió con este token. No se publicó nada.")
     sys.exit(2)
 def mostrar(items):
-    for a in items[:8]:
+    for a in items[:10]:
         seg = round((a.get("duration_in_ms") or 0) / 1000)
         print(f"- {a.get('title')} · {a.get('display_artist')} · {seg} s · id {a.get('audio_id')} · "
               f"anuncios: {a.get('is_ads_eligible')} · {a.get('on_platform_audio_preview_link')}")
-mostrar(datos.get("data", []))
-print("Respuesta cruda (sin token):", json.dumps({k: v for k, v in datos.items() if k != "paging"}, ensure_ascii=False)[:600])
+mostrar((datos.get("audio") or datos.get("data") or []))
+
 datos2, err2 = get("ig_audio", audio_type="original_sound", user_id=ig["id"])
 print("\n== Sonidos originales en tendencia ==")
-print("ERROR:", err2) if err2 else (mostrar(datos2.get("data", [])), print("Respuesta cruda:", json.dumps(datos2, ensure_ascii=False)[:600]))
+print("ERROR:", err2) if err2 else (mostrar((datos2.get("audio") or datos2.get("data") or [])), None)
 for q in BUSQUEDAS:
     datos, err = get("ig_audio", audio_type="music", user_id=ig["id"], search_query=q)
     print(f"\n== Búsqueda: {q} ==")
     if err:
         print("ERROR:", err); continue
-    mostrar(datos.get("data", []))
+    mostrar((datos.get("audio") or datos.get("data") or []))
 print("\nPrueba terminada. No se publicó nada.")
