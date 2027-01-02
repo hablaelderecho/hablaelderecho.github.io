@@ -59,6 +59,10 @@ def mostrar(items):
         print(f"- {a.get('title')} · {a.get('display_artist')} · {seg} s · id {a.get('audio_id')} · "
               f"anuncios: {a.get('is_ads_eligible')} · {a.get('on_platform_audio_preview_link')}")
 mostrar(datos.get("data", []))
+print("Respuesta cruda (sin token):", json.dumps({k: v for k, v in datos.items() if k != "paging"}, ensure_ascii=False)[:600])
+datos2, err2 = get("ig_audio", audio_type="original_sound", user_id=ig["id"])
+print("\n== Sonidos originales en tendencia ==")
+print("ERROR:", err2) if err2 else (mostrar(datos2.get("data", [])), print("Respuesta cruda:", json.dumps(datos2, ensure_ascii=False)[:600]))
 for q in BUSQUEDAS:
     datos, err = get("ig_audio", audio_type="music", user_id=ig["id"], search_query=q)
     print(f"\n== Búsqueda: {q} ==")
